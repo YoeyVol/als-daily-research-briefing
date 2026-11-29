@@ -1,17 +1,127 @@
 {
-  "updated_at": "2026-11-28T08:18:39Z",
+  "updated_at": "2026-11-29T07:51:12Z",
   "new_keys": [
-    "pubmed:43102721",
-    "pubmed:43102653",
-    "pubmed:43102520",
-    "pubmed:43100034",
-    "pubmed:43100834",
-    "pubmed:43100689",
-    "pubmed:43100450",
-    "pubmed:43101019",
-    "pubmed:43101833"
+    "pubmed:43106015",
+    "pubmed:43106181",
+    "pubmed:43104589",
+    "pubmed:43104057",
+    "pubmed:43104715",
+    "pubmed:43104703",
+    "pubmed:43103047",
+    "pubmed:43105419",
+    "pubmed:43105043",
+    "pubmed:43103161"
   ],
   "items": [
+    {
+      "id": "43106181",
+      "event_key": "pubmed:43106181",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Improving Reliability of Nerve Excitability Using a Standardized Warming Procedure-Implications for Early-Phase Clinical Trials.",
+      "authors": [
+        "Isabelle A M Busman",
+        "Diederik J L Stikvoort García",
+        "H Stephan Goedee",
+        "Ruben P A van Eijk",
+        "Leonard H van den Berg",
+        "Boudewijn T H M Sleutjes"
+      ],
+      "journal": "Clinical and translational science",
+      "publication_date": "2026-12-01",
+      "pmid": "43106181",
+      "doi": "10.1111/cts.70790",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106181/",
+      "abstract": "Nerve excitability testing (NET) allows non-invasive assessment of target engagement of compounds that modulate membrane excitability in early-phase clinical trials for neurological diseases, including amyotrophic lateral sclerosis (ALS). However, as NET is temperature dependent, unwanted variability in temperature could affect reliability and subsequently sample sizes needed for clinical trials. Therefore, the aim of this study was to assess the effects of a standardized warming procedure on the reliability of NET markers. In a test-retest design, motor NET was performed in 30 healthy participants with and without a standardized warming procedure. We assessed within-subject and between-subject variance of NET markers and translated these findings to sample size estimates. The impact of a standardized warming procedure on within-subject variance differed between excitability markers with a significant decrease in refractoriness at 2.5 ms, relative refractory period (RRP), superexcitability, and S2 half-time, and an increase for minimal I/V slope and rheobase. Standardized warming had a differential impact on the between-subject variance without significant changes, except for RRP. Standardized warming yielded the largest reductions in required sample size for RRP and superexcitability under both an additive and relative treatment effect (median decrease of -344 and -118 participants; -89.1% to -31.2%). Our study findings show that smaller sample sizes could be achieved with application of a standardized warming procedure, especially for markers that are sensitive to fast membrane dynamics. Applying a standardized warming procedure could improve the sensitivity to detect modulation of nerve excitability, facilitating timely identification of target engagement for compounds in ALS clinical trials.",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Male",
+        "Reproducibility of Results",
+        "Adult",
+        "Amyotrophic Lateral Sclerosis",
+        "Middle Aged",
+        "Sample Size",
+        "Nerve Conduction Studies",
+        "Young Adult",
+        "Clinical Trials as Topic",
+        "Neural Conduction"
+      ],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "axonal excitability",
+        "early‐phase clinical trials",
+        "nerve excitability testing",
+        "sample size requirements",
+        "temperature control"
+      ],
+      "collected_at": "2026-11-29T07:51:11Z",
+      "first_seen_at": "2026-11-29T07:51:11Z",
+      "last_seen_at": "2026-11-29T07:51:11Z"
+    },
+    {
+      "id": "43104589",
+      "event_key": "pubmed:43104589",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Transcriptomic and Epigenomic Profiling Uncovers Shared Muscle-Intrinsic Remodelling Pathways in Spinal Muscular Atrophy and Amyotrophic Lateral Sclerosis.",
+      "authors": [
+        "Rasya Gokul-Nath",
+        "Lidia Matias-Valiente",
+        "Catherine Collins",
+        "Panos Katsikis",
+        "Paula Llarch-Cegarra",
+        "Alberto de Lorenzo",
+        "Cinta Lleixa",
+        "José Verdú-Díaz",
+        "Álvaro Carbayo",
+        "Janina Turón",
+        "Esther Fernández-Simón",
+        "Rafiqul Hussain",
+        "Jonathan Coxhead",
+        "Eduard Gallardo",
+        "Rachel Queen",
+        "Michela Guglieri",
+        "Giorgio Tasca",
+        "Volker Straub",
+        "Chiara Marini-Bettolo",
+        "Ricard Rojas-García",
+        "Luis Querol",
+        "Jordi Díaz-Manera"
+      ],
+      "journal": "Journal of cachexia, sarcopenia and muscle",
+      "publication_date": "2026-12-01",
+      "pmid": "43104589",
+      "doi": "10.1002/jcsm.70433",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104589/",
+      "abstract": "BACKGROUND: Motor neuron diseases are characterized by progressive loss of motor neurons leading to muscle wasting. Although neuronal mechanisms have been extensively studied, the molecular programmes activated within skeletal muscle remain poorly understood. We aimed to characterize the cellular and molecular landscape of human skeletal muscle in spinal muscular atrophy (SMA) and sporadic amyotrophic lateral sclerosis (ALS), and to determine how muscle transcriptional changes relate to histological severity.\n\nMETHODS: Single-nucleus RNA sequencing was performed in muscle biopsies from seven individuals with SMA, four with ALS and six healthy controls, yielding 79 496 nuclei after quality control. Biopsies were classified as mild, moderate or severe according to histopathological criteria. In a subset of SMA and control samples, single-nucleus ATAC-seq was performed to assess chromatin accessibility changes. Differential expression, pathway enrichment, principal component analysis (PCA) and pseudotemporal inference were used to define severity-associated transcriptional programmes. Selected candidates were validated by immunofluorescence and motor neuron neurite-outgrowth assays.\n\nRESULTS: Pseudobulk analysis identified 982 upregulated and 1355 downregulated genes in SMA and 899 upregulated and 608 downregulated genes in ALS, with 449 upregulated genes shared between diseases. Both disorders showed coordinated activation of pathways related to NMJ remodelling, axon guidance, calcium signalling and stress signalling, together with downregulation of mitochondrial respiration and protein synthesis genes. PCA separated disease from control samples and correlated strongly with histological severity (PC1 explaining 76.8% of variance; Spearman R = 0.8, p < 0.01). Early stages were characterized by activation of stress responses, calcium-handling genes and NMJ remodelling, whereas later stages showed extracellular matrix expansion and adipogenic signatures. Reclustering of myonuclei identified a disease-enriched population of NMJ-remodelling myonuclei expressing synaptic structural genes and axon guidance factors, in which the HDAC4-myogenin denervation programme was selectively active. COL19A1 and netrin-1 protein levels were significantly increased in muscle tissue (p < 0.01), and netrin-1 and BDNF significantly enhanced motor neuron survival and neurite outgrowth in vitro. In SMA, snATAC-seq identified 3633 differentially accessible regions, with increased promoter and enhancer accessibility at axon guidance loci and enrichment of MYOG and GABPA binding motifs in regions differentially accessible in NMJ-remodelling myonuclei.\n\nCONCLUSION: These findings support a model in which early denervation-associated calcium disturbances activate stress signalling pathways that drive metabolic reprogramming and coordinated NMJ remodelling. Skeletal muscle emerges as an active participant in disease progression, engaging compensatory synaptic and neurotrophic programmes that precede fibro-adipogenic remodelling, thereby identifying potential therapeutic targets complementary to neuron-directed strategies.",
+      "mesh_terms": [
+        "Humans",
+        "Muscular Atrophy, Spinal",
+        "Amyotrophic Lateral Sclerosis",
+        "Female",
+        "Male",
+        "Muscle, Skeletal",
+        "Epigenomics",
+        "Gene Expression Profiling",
+        "Middle Aged",
+        "Transcriptome",
+        "Aged",
+        "Adult"
+      ],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "chromatin accessibility",
+        "neuromuscular junction",
+        "skeletal muscle remodelling",
+        "spinal muscular atrophy"
+      ],
+      "collected_at": "2026-11-29T07:51:11Z",
+      "first_seen_at": "2026-11-29T07:51:11Z",
+      "last_seen_at": "2026-11-29T07:51:11Z"
+    },
     {
       "id": "43095914",
       "event_key": "pubmed:43095914",
@@ -56,7 +166,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43078795",
@@ -192,6 +302,130 @@
       "last_seen_at": "2026-11-21T07:37:10Z"
     },
     {
+      "id": "43104715",
+      "event_key": "pubmed:43104715",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Intraindividual Fluctuations of Neurofilament Light Chain in Amyotrophic Lateral Sclerosis: Implications for Repeated Measurements.",
+      "authors": [
+        "Philipp Schmitt",
+        "Peggy Schumann",
+        "Torsten Grehl",
+        "Ute Weyen",
+        "Annekathrin Rödiger",
+        "Uta Smesny",
+        "Benjamin Ilse",
+        "Robert Steinbach",
+        "Patrick Weydt",
+        "Sarah Bernsen",
+        "Bettina Göricke",
+        "Susanne Petri",
+        "Rea Lumi",
+        "Bogdan Bjelica",
+        "Julian Grosskreutz",
+        "Hakan Cetin",
+        "Omar Keritam",
+        "Friedrich Haimberger",
+        "Catharina Korsukewitz",
+        "Wolfgang Löscher",
+        "Zacharias Kohl",
+        "Martin Regensburger",
+        "Petra Baum",
+        "Moritz Metelmann",
+        "Dagmar Kettemann",
+        "Jenny Norden",
+        "Matthias Boentert",
+        "Paul Schmidt",
+        "Christoph Münch",
+        "André Maier",
+        "Péter Körtvélyessy",
+        "Thomas Meyer"
+      ],
+      "journal": "Annals of neurology",
+      "publication_date": "2026-11-27",
+      "pmid": "43104715",
+      "doi": "10.1002/ana.78410",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104715/",
+      "abstract": "OBJECTIVE: Neurofilament light chain (NfL) is increasingly used for prognostication, trial stratification, and pharmacodynamic monitoring in amyotrophic lateral sclerosis (ALS). We sought to quantify intraindividual serum NfL fluctuation, estimate individual base NfL levels, and evaluate prediction intervals for distinguishing natural fluctuation from treatment-related change.\n\nMETHODS: Three complementary cohorts were analyzed: a multicenter longitudinal cohort from 18 centers (cohort A, 2,548 patients with 9,274 NfL measurements), a prospective high-frequency sampling cohort (cohort B, 18 patients with 77 measurements), and a validation cohort of patients with superoxide dismutase 1-associated ALS receiving tofersen (cohort C, 19 patients with 581 measurements).\n\nRESULTS: In cohort A (n = 2,548), intraindividual NfL fluctuations of >30%, >50%, and >100% occurred in 40.2%, 17.1%, and 3.2% of consecutive repeat measurements, respectively. Increasing the number of measurements from 2 to 4 reduced the model-based standard error from 14.6 pg/ml (95% credible interval 13.4-15.9) with 2 measurements to 9.7 pg/ml (95% credible interval 8.8-10.6) with 3 measurements, and 6.6 pg/ml (95% credible interval 5.9-7.4) with 4 measurements. Faster ALS progression was associated with greater NfL fluctuation. In cohort B, 26.8% of weekly paired measurements differed by >30%. In cohort C, standard error-based prediction intervals distinguished intraindividual fluctuation from tofersen-related NfL reductions.\n\nINTERPRETATION: Intraindividual NfL fluctuation is common in ALS and may confound interpretation of single NfL measurements. Repeated NfL measurements improve estimation of the individual base NfL level, whereas patient-specific prediction intervals provide a practical framework for interpreting NfL measurements in both clinical practice and ALS trials. ANN NEUROL 2026 ANN NEUROL 2026.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-11-29T07:51:11Z",
+      "first_seen_at": "2026-11-29T07:51:11Z",
+      "last_seen_at": "2026-11-29T07:51:11Z"
+    },
+    {
+      "id": "43104703",
+      "event_key": "pubmed:43104703",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Combination Antiretroviral Therapy in Amyotrophic Lateral Sclerosis Targeting HML-2: Non-randomized Clinical Trial.",
+      "authors": [
+        "Marta Garcia-Montojo",
+        "Darshan Pandya",
+        "Bryan R Smith",
+        "Justin Kwan",
+        "Amanda Wiebold",
+        "Gina Norato",
+        "Melina Jones",
+        "Julia Stone",
+        "Samuel Darko",
+        "Erez Eitan",
+        "Sara Rau",
+        "Saeed Fathi",
+        "Tanya Lehky",
+        "Ajay Verma",
+        "Avindra Nath"
+      ],
+      "journal": "Annals of neurology",
+      "publication_date": "2026-11-27",
+      "pmid": "43104703",
+      "doi": "10.1002/ana.78414",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104703/",
+      "abstract": "OBJECTIVE: A subset of individuals with amyotrophic lateral sclerosis (ALS) have activation of an endogenous retrovirus, HML-2, which has been implicated in the pathogenesis of the disease. Antiretroviral therapies (ART) developed against human immunodeficiency virus (HIV) have some efficacy against HML-2 in vitro. We used combination ART (tenofovir alafenamide, darunavir, ritonavir, and dolutegravir) to determine their safety in ALS and impact on HML-2. Effects on several pathogenic markers and clinical outcome measures were explored.\n\nMETHODS: A total of 122 individuals with ALS were screened, 34 were enrolled, 30 were treated and 20 completed 24 weeks of treatment. HML-2 levels and markers of neurodegeneration and immune dysfunction were measured in serum and/or neuron-derived extracellular vesicles (NDEs) isolated from serum. Clinical assessments were performed using the ALS Functional Rating Scale, Revised (ALSFRS-R). Individuals with ≥20% decrease in HML-2 levels were considered a virological responder.\n\nRESULTS: There were no serious adverse events. Transient gastrointestinal upset was common. HML-2 levels decreased at 12 and 24 weeks (30.7% ± 28.7%; p = 0.0001) but rebounded 4 weeks after stopping therapy. NDEs showed a decrease of HML-2 RNA (p = 0.02) and TDP-43 levels (p = 0.03) at 24 weeks. There was no significant change in levels of neurofilament light chain, glial fibrillary acidic protein, cytokines, or rate of change of ALSFRS-R scores. Proteomics analysis at baseline identified 5 proteins from which a composite score was developed that predicted individuals who showed a virological treatment response. This should be considered hypothesis generating.\n\nINTERPRETATION: The study identifies challenges in conducting clinical trials with ART in ALS. We have developed several bioassays for monitoring effects of treatment and identifying individuals likely to show a virological response to ART. ANN NEUROL 2026.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-11-29T07:51:11Z",
+      "first_seen_at": "2026-11-29T07:51:11Z",
+      "last_seen_at": "2026-11-29T07:51:11Z"
+    },
+    {
+      "id": "43104057",
+      "event_key": "pubmed:43104057",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Genetic analysis of the X chromosome in neurological disorders.",
+      "authors": [
+        "Bryan J Traynor",
+        "Ece Bayram",
+        "Anindita Ray",
+        "Ruth Chia",
+        "Sonja W Scholz"
+      ],
+      "journal": "Nature reviews. Neurology",
+      "publication_date": "2026-11-27",
+      "pmid": "43104057",
+      "doi": "10.1038/s41582-026-01264-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43104057/",
+      "abstract": "Sex differences are observed in the prevalence and clinical symptoms of various neurological diseases. Conditions such as Lewy body dementia, autism spectrum disorder and amyotrophic lateral sclerosis are more prevalent in male individuals, possibly owing to greater resilience in females. Conversely, Alzheimer disease and multiple sclerosis occur more frequently among females. Despite these patterns, the X chromosome, which comprises approximately 5% of the human genome and contains many genes that are active in immune and brain tissues, has been understudied in genome-wide association studies because of analytical challenges such as sex-specific inheritance, hemizygosity, dosage compensation and X chromosome inactivation. In this Perspective, we present findings from X chromosome-wide association studies (XWASs) in various neurological disorders, demonstrating how they identify sex-specific and shared X-linked genetic factors that are related to disease susceptibility and resilience. Integration of XWAS findings with functional genomic mapping that considers sex, including colocalization with sex-stratified expression quantitative trait loci, helps us to pinpoint causal genes, regulatory pathways and the cell types involved. Uncovering the X-linked loci and pathways that influence sex differences in disease risk enhances our mechanistic understanding and improves sex-specific risk prediction, paving the way for tailored therapeutic strategies.",
+      "mesh_terms": [
+        "Humans",
+        "Nervous System Diseases",
+        "Chromosomes, Human, X",
+        "Genome-Wide Association Study",
+        "Genetic Predisposition to Disease",
+        "Male",
+        "Female",
+        "Sex Characteristics"
+      ],
+      "keywords": [],
+      "collected_at": "2026-11-29T07:51:11Z",
+      "first_seen_at": "2026-11-29T07:51:11Z",
+      "last_seen_at": "2026-11-29T07:51:11Z"
+    },
+    {
       "id": "43102721",
       "event_key": "pubmed:43102721",
       "source_id": "pubmed",
@@ -231,7 +465,7 @@
       ],
       "collected_at": "2026-11-28T08:18:38Z",
       "first_seen_at": "2026-11-28T08:18:38Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43102653",
@@ -277,7 +511,7 @@
       ],
       "collected_at": "2026-11-28T08:18:38Z",
       "first_seen_at": "2026-11-28T08:18:38Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43102520",
@@ -317,7 +551,7 @@
       ],
       "collected_at": "2026-11-28T08:18:38Z",
       "first_seen_at": "2026-11-28T08:18:38Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43100034",
@@ -352,7 +586,7 @@
       ],
       "collected_at": "2026-11-28T08:18:38Z",
       "first_seen_at": "2026-11-28T08:18:38Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43098724",
@@ -388,7 +622,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43098244",
@@ -419,7 +653,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43096161",
@@ -454,7 +688,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43095897",
@@ -486,7 +720,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43085940",
@@ -557,7 +791,7 @@
       "keywords": [],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43086515",
@@ -597,7 +831,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43085525",
@@ -873,7 +1107,7 @@
       "keywords": [],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43071990",
@@ -990,6 +1224,40 @@
       "last_seen_at": "2026-11-25T08:59:43Z"
     },
     {
+      "id": "43103047",
+      "event_key": "pubmed:43103047",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Direct quantification of L-kynurenine in urine by angular sweep total fluorescence spectroscopy coupled with MCR-ALS.",
+      "authors": [
+        "Anupama Vijayan",
+        "Arjun Subhash",
+        "Bignya Rani Dash",
+        "Ashok Kumar Mishra",
+        "John Prakash"
+      ],
+      "journal": "Spectrochimica acta. Part A, Molecular and biomolecular spectroscopy",
+      "publication_date": "2026-11-20",
+      "pmid": "43103047",
+      "doi": "10.1016/j.saa.2026.129203",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103047/",
+      "abstract": "Quantitative detection of L-kynurenine (KYN) in urine is inherently challenging due to pronounced matrix interference and its weak native emission in aqueous media. Here, we establish an analytically robust strategy that exploits solvent-enhanced KYN fluorescence, combined with angular sweep total fluorescence spectroscopy (ASTFS) and multivariate curve resolution-alternating least squares (MCR-ALS), to enable KYN's quantitative determination in urine. Solvent polarity modulation using dioxane suppresses non-radiative relaxation pathways, vibrational and hydrogen bonding interactions, thereby stabilizing the excited state and significantly amplifying KYN emission. ASTFS enables comprehensive acquisition of the multidimensional fluorescence signatures, capturing subtle variations in emission-intensity-angular space and preserving discriminative spectral features of both KYN and endogenous fluorophores in urine matrix. This enriched dataset is resolved using an eight component MCR-ALS model, which successfully isolates the KYN spectral signature from complex urine background fluorescence. Incorporation of a background correction factor further compensates for inter-sample variability, enabling accurate and matrix independent quantification (RMSEC = 1.51 μM, R2 = 0.9778). The predictive reliability of the model is confirmed through independent validation (RMSEP = 1.53 μM), demonstrating strong generalizability. Also, we introduce a fluorescence based ratiometric parameter normalized to endogenous tryptophan (TRP) to enhance the physiological relevance of the study by providing a direct representation of the TRP-KYN metabolic axis while minimizing variability due to urine concentration and dilution effects. Together, this study demonstrates how mechanistic control of excited state behaviour, combined with multidimensional fluorescence acquisition and chemometric resolution, enables sensitive and reliable metabolic biomarker quantification in complex biological fluids.",
+      "mesh_terms": [],
+      "keywords": [
+        "ASTFS",
+        "Biomarker",
+        "Diagnostic monitoring",
+        "Kynurenine",
+        "Synchronous fluorescence spectroscopy",
+        "Tryptophan",
+        "Urine"
+      ],
+      "collected_at": "2026-11-29T07:51:11Z",
+      "first_seen_at": "2026-11-29T07:51:11Z",
+      "last_seen_at": "2026-11-29T07:51:11Z"
+    },
+    {
       "id": "43092100",
       "event_key": "pubmed:43092100",
       "source_id": "pubmed",
@@ -1028,7 +1296,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43090786",
@@ -1065,7 +1333,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43087651",
@@ -1098,7 +1366,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43064600",
@@ -1318,7 +1586,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43088388",
@@ -1340,7 +1608,7 @@
       "keywords": [],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43061696",
@@ -1521,7 +1789,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43091974",
@@ -1561,7 +1829,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43051945",
@@ -1759,7 +2027,7 @@
       "keywords": [],
       "collected_at": "2026-11-28T08:18:38Z",
       "first_seen_at": "2026-11-28T08:18:38Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43100689",
@@ -1782,7 +2050,7 @@
       "keywords": [],
       "collected_at": "2026-11-28T08:18:38Z",
       "first_seen_at": "2026-11-28T08:18:38Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43100450",
@@ -1816,7 +2084,7 @@
       "keywords": [],
       "collected_at": "2026-11-28T08:18:38Z",
       "first_seen_at": "2026-11-28T08:18:38Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43091924",
@@ -1865,7 +2133,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43088373",
@@ -1897,7 +2165,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43045628",
@@ -2354,6 +2622,38 @@
       "last_seen_at": "2026-11-19T07:47:34Z"
     },
     {
+      "id": "43105419",
+      "event_key": "pubmed:43105419",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Increased ultrasound-detected fasciculation frequency in adults with attention-deficit/hyperactivity disorder receiving stimulant medication.",
+      "authors": [
+        "Jana Roth",
+        "Melina Anina Brandenberger",
+        "David Czell"
+      ],
+      "journal": "Clinical neurophysiology practice",
+      "publication_date": "2026-11-14",
+      "pmid": "43105419",
+      "doi": "10.1016/j.cnp.2026.11.003",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105419/",
+      "abstract": "OBJECTIVE: Fasciculations are commonly detected by muscle ultrasound and may raise concern for lower motor neuron disorders. Stimulant medications are prescribed for attention-deficit/hyperactivity disorder (ADHD), but their association with fasciculations has not been investigated. This study compared fasciculation frequency and distribution in adults with ADHD receiving stimulants, adults with ADHD without stimulant treatment, and healthy controls.\n\nMETHODS: In this cross-sectional study, muscle ultrasound was performed in 27 adults with ADHD receiving stimulants, 12 adults with ADHD without stimulants, and 26 healthy controls. Six muscles were examined for 120 s each. Fasciculations were identified from recorded ultrasound videos and quantified for each muscle. Fasciculation frequency and distribution were compared between groups using non-parametric statistical analyses.\n\nRESULTS: Significant differences in fasciculation frequency were observed. Participants receiving stimulants demonstrated higher fasciculation counts than both healthy controls and unmedicated adults with ADHD (both p < 0.001). No significant difference was found between unmedicated ADHD participants and healthy controls (p = 0.740). Fasciculations in healthy controls occurred predominantly in muscles below the knee, whereas stimulant-treated participants additionally exhibited fasciculations above the knee.\n\nCONCLUSIONS: Stimulant-treated adults with ADHD exhibited increased fasciculation frequencies. These findings suggest that stimulants should be considered a potential explanation for otherwise unexplained fasciculations. Further studies are warranted to investigate dose-response relationships and underlying mechanisms.\n\nSIGNIFICANCE: Clinicians performing neuromuscular ultrasound should consider stimulant exposure as a factor associated with increased ultrasound-detected fasciculation counts. Recognition of this association may help avoid unnecessary concern regarding motor neuron disease in otherwise neurologically normal individuals. (Words 245).",
+      "mesh_terms": [],
+      "keywords": [
+        "ADHD",
+        "Fasciculations",
+        "Lisdexamfetamine",
+        "Methylphenidate",
+        "Muscle ultrasound",
+        "Neuromuscular ultrasound",
+        "Stimulant medication"
+      ],
+      "collected_at": "2026-11-29T07:51:11Z",
+      "first_seen_at": "2026-11-29T07:51:11Z",
+      "last_seen_at": "2026-11-29T07:51:11Z"
+    },
+    {
       "id": "43050726",
       "event_key": "pubmed:43050726",
       "source_id": "pubmed",
@@ -2628,6 +2928,42 @@
       "collected_at": "2026-11-14T06:54:34Z",
       "first_seen_at": "2026-11-14T06:54:34Z",
       "last_seen_at": "2026-11-17T08:20:26Z"
+    },
+    {
+      "id": "43105043",
+      "event_key": "pubmed:43105043",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Stress granule assembly is a trigger for tumor necrosis factor alpha production in SH-SY5Y neuroblastoma cells.",
+      "authors": [
+        "Anna A Valina",
+        "Evgeniy I Sysoev",
+        "Tatyana A Belashova",
+        "Vladimir A Mitkevich",
+        "Alexander A Makarov",
+        "Alexey P Galkin"
+      ],
+      "journal": "Frontiers in molecular neuroscience",
+      "publication_date": "2026-11-13",
+      "pmid": "43105043",
+      "doi": "10.3389/fnmol.2026.1959410",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43105043/",
+      "abstract": "Tumor necrosis factor alpha (TNF-α) is a key pro-inflammatory cytokine that orchestrates innate immune responses to infections and other cellular stressors. Chronic inflammation causes persistent TNF-α overproduction, which promotes apoptosis and necroptosis. Excessive production of TNF-α contributes to neurodegeneration in Alzheimer's disease, Parkinson's disease, amyotrophic lateral sclerosis, and multiple sclerosis. Although anti-TNF-α antibodies are effective in treating autoimmune diseases such as rheumatoid arthritis, they cannot penetrate the brain and reduce TNF-α levels in neuronal cells. Here, we investigate the role of stress granule formation in regulating TNF-α production in human SH-SY5Y neuroblastoma cells. Stress granules are dynamic membraneless ribonucleoprotein complexes that assemble in response to various stress stimuli. They contain RNAs, RNA-binding proteins, and ribosomal components. In particular, the RNA-binding proteins TIA-1, TIAR, and FXR1, which negatively regulate TNF mRNA translation, are incorporated into stress granules under stress. Using immunocytochemistry, we show that FXR1 is progressively recruited to stress granules during sodium arsenite-induced stress in SH-SY5Y cells. Sequestration of FXR1 into stress granules disrupts its interaction with TNF mRNA, resulting in increased TNF-α production. Furthermore, pharmacological inhibition of stress granule assembly by the integrated stress response inhibitor (ISRIB) prevents stress-induced excessive TNF-α production in SH-SY5Y cells. Thus, our findings indicate that stress granule assembly triggers TNF-α production. Given that some known stress granule inhibitors can cross the blood-brain barrier, we propose that they may be promising agents for reducing the excessive neurotoxic production of TNF-α during neuroinflammation, provided that our findings are confirmed in other cell cultures and in vivo.",
+      "mesh_terms": [],
+      "keywords": [
+        "FXR1",
+        "ISRIB",
+        "RNA-binding proteins",
+        "TNF-α",
+        "neuroinflammation",
+        "post-transcriptional regulation",
+        "stress granule inhibitors",
+        "stress granules"
+      ],
+      "collected_at": "2026-11-29T07:51:11Z",
+      "first_seen_at": "2026-11-29T07:51:11Z",
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43038501",
@@ -2923,7 +3259,7 @@
       ],
       "collected_at": "2026-11-28T08:18:38Z",
       "first_seen_at": "2026-11-28T08:18:38Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43091768",
@@ -2962,7 +3298,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43088506",
@@ -2994,7 +3330,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43088502",
@@ -3024,7 +3360,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43088350",
@@ -3060,7 +3396,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43061545",
@@ -3587,7 +3923,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43080407",
@@ -4345,7 +4681,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43073920",
@@ -4678,7 +5014,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43004989",
@@ -6200,6 +6536,45 @@
       "last_seen_at": "2026-11-28T08:18:38Z"
     },
     {
+      "id": "43106015",
+      "event_key": "pubmed:43106015",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Aptamers in neurodegenerative disease: Systematic review and computational analysis of aptamer-protein interactions.",
+      "authors": [
+        "Alexander T Jackson",
+        "Fergal M Waldron",
+        "Alexandros Armaos",
+        "Elsa Zacco",
+        "Jenna M Gregory",
+        "Gian Gaetano Tartaglia"
+      ],
+      "journal": "Molecular therapy. Nucleic acids",
+      "publication_date": "2026-10-30",
+      "pmid": "43106015",
+      "doi": "10.1016/j.omtn.2026.103162",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43106015/",
+      "abstract": "Aptamers are short single-stranded nucleic acids or peptides that bind molecular targets with high affinity and specificity, making them promising tools for diagnostics and therapeutics. In neurodegenerative diseases, including Alzheimer's disease, Parkinson's disease, and amyotrophic lateral sclerosis, there is an urgent need for sensitive biomarkers and effective disease-modifying therapies. Here, we present a systematic review and meta-analysis of aptamer technologies in neurodegenerative diseases and evaluate trends in aptamer design, molecular targets, chemical modifications, and applications. We identified 139 studies comprising more than 177 aptamers targeting diverse disease-associated molecules. Systematic evolution of ligands by exponential enrichment (SELEX)-based approaches predominated, with DNA aptamers substantially more common than RNA, peptide, or synthetic xeno nucleic acid (XNA) aptamers. The most frequently targeted proteins were amyloid-β, α-synuclein, prion protein, and tau. We further integrated catRAPID-based analyses and aggregation-aware structural modeling to assess published aptamer-protein interactions. These analyses indicate that several aptamers preferentially recognize oligomeric and aggregated protein conformations rather than monomeric species, providing a rationale for selective targeting of disease-associated states. Together, our findings highlight emerging opportunities for computationally guided aptamer discovery and support the development of next-generation diagnostics and therapeutics for neurodegenerative disease.",
+      "mesh_terms": [],
+      "keywords": [
+        "Alzheimer’s disease",
+        "Huntington’s disease",
+        "MT: Special Issue: Innovations in Aptamer Technology",
+        "Parkinson’s disease",
+        "SELEX",
+        "amyotrophic lateral sclerosis",
+        "aptamer",
+        "catRAPID",
+        "diagnostics",
+        "theranostics",
+        "therapeutics"
+      ],
+      "collected_at": "2026-11-29T07:51:11Z",
+      "first_seen_at": "2026-11-29T07:51:11Z",
+      "last_seen_at": "2026-11-29T07:51:11Z"
+    },
+    {
       "id": "43031658",
       "event_key": "pubmed:43031658",
       "source_id": "pubmed",
@@ -6871,7 +7246,7 @@
       "keywords": [],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43085805",
@@ -7400,7 +7775,7 @@
       ],
       "collected_at": "2026-11-28T08:18:38Z",
       "first_seen_at": "2026-11-28T08:18:38Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43093809",
@@ -7443,7 +7818,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43090628",
@@ -7479,7 +7854,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43011830",
@@ -8508,7 +8883,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "43088270",
@@ -8544,7 +8919,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "42924853",
@@ -8854,7 +9229,7 @@
       ],
       "collected_at": "2026-11-27T08:57:50Z",
       "first_seen_at": "2026-11-27T08:57:50Z",
-      "last_seen_at": "2026-11-28T08:18:38Z"
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "42995797",
@@ -10879,6 +11254,53 @@
       "collected_at": "2026-10-15T05:01:49Z",
       "first_seen_at": "2026-10-15T05:01:49Z",
       "last_seen_at": "2026-10-17T04:52:22Z"
+    },
+    {
+      "id": "43103161",
+      "event_key": "pubmed:43103161",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Identification of the therapeutic effects and potential bioactive compounds of Shenrong Qiwei particles in amyotrophic lateral sclerosis via multiple disease models.",
+      "authors": [
+        "Jiangli Yang",
+        "Jianyu Pang",
+        "Wenyan Li",
+        "Limin Xu",
+        "Yu Wang",
+        "Hao Zhang",
+        "Chenshi Xi",
+        "Zepeng Liu",
+        "Yuxue Zhang",
+        "Mingye Wang",
+        "Jingjing Liu",
+        "Weijian Xu",
+        "Guoqing Zheng",
+        "Shuang Chen",
+        "Xiaodong Liu",
+        "Junqing Liang",
+        "Kai Lei",
+        "Zhenhua Jia",
+        "Lei Gao",
+        "Chong Gao"
+      ],
+      "journal": "Phytomedicine : international journal of phytotherapy and phytopharmacology",
+      "publication_date": "2026-10-14",
+      "pmid": "43103161",
+      "doi": "10.1016/j.phymed.2026.158864",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43103161/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disease characterized by progressive motor neuron degeneration, leading to muscle weakness, atrophy, fasciculations, stiffness or flaccidity, and impaired speech. Traditional Chinese Medicine associates these symptoms with deficiencies in vitality and muscle support. Shenrong Qiwei (SRQW), a formula mainly composed of Ginseng and Cistanche deserticola, has shown clinical potential for ALS, but its underlying biological mechanisms remain unclear.\n\nPURPOSE: To evaluate the therapeutic effects of SRQW across multiple ALS models and to identify its bioactive compounds responsible for neuroprotection and neuromuscular preservation.\n\nSTUDY DESIGN: Preclinical study combining transgenic ALS mouse models, patient-derived induced pluripotent stem cell (iPSC) neuromuscular organoids (NMOs), and iPSC-derived induced motor neurons (iMNs).\n\nMETHODS: SRQW was administered to SOD1 and TDP43 transgenic mice to assess motor function and neuromuscular junction (NMJ) integrity. NMOs derived from ALS patient iPSCs were treated with SRQW to evaluate muscle contraction, NMJ structure, and proteinopathy. Single-nuclei RNA sequencing (snRNA-seq) was performed to assess axonal growth, synaptic activity, and ALS-related gene modulation. iMNs were used for high-throughput screening of SRQW components to identify active compounds.\n\nRESULTS: SRQW significantly improved motor performance and NMJ morphology in both SOD1 and TDP43 mice. In NMOs, SRQW enhanced muscle contraction, preserved NMJ architecture, and reduced abnormal protein accumulation. snRNA-seq indicated upregulation of genes related to axonal growth and synaptic function, along with modulation of ALS-associated genes in motor neurons. Screening in iMNs identified Ginsenoside Rg2 as the most potent bioactive component, which also ameliorated proteinopathies and restored NMJ integrity in NMOs.\n\nCONCLUSION: SRQW exerts neuroprotective and neuromuscular benefits across multiple ALS models, with Ginsenoside Rg2 emerging as a key active compound. These findings provide mechanistic insights into the multi-component efficacy of SRQW and support its potential for translational application in ALS therapy.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Animal model",
+        "Induced motor neurons",
+        "Neuromuscular organoids",
+        "Shenrong Qiwei particle"
+      ],
+      "collected_at": "2026-11-29T07:51:11Z",
+      "first_seen_at": "2026-11-29T07:51:11Z",
+      "last_seen_at": "2026-11-29T07:51:11Z"
     },
     {
       "id": "42999187",
