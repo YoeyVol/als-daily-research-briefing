@@ -1,7 +1,132 @@
 {
-  "updated_at": "2026-11-30T08:53:30Z",
-  "new_keys": [],
+  "updated_at": "2026-12-01T16:29:39Z",
+  "new_keys": [
+    "clinicaltrials:NCT06219759:2026-12-01",
+    "clinicaltrials:NCT06596746:2026-12-01",
+    "clinicaltrials:NCT07142291:2026-12-01",
+    "clinicaltrials:NCT07572838:2026-12-01",
+    "clinicaltrials:NCT07865260:2026-11-30"
+  ],
   "items": [
+    {
+      "id": "NCT07572838",
+      "event_key": "clinicaltrials:NCT07572838:2026-12-01",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07572838",
+      "title": "Alter-Ego as an Assistive Robotic Device.",
+      "sponsor": "Antonio Bicchi",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "COMPLETED",
+      "intervention": [
+        "Not provided"
+      ],
+      "start_date": "2026-06-01",
+      "last_update_date": "2026-12-01",
+      "url": "https://clinicaltrials.gov/study/NCT07572838",
+      "collected_at": "2026-12-01T16:29:39Z",
+      "first_seen_at": "2026-11-06T07:12:53Z",
+      "last_seen_at": "2026-12-01T16:29:39Z"
+    },
+    {
+      "id": "NCT07142291",
+      "event_key": "clinicaltrials:NCT07142291:2026-12-01",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07142291",
+      "title": "PHENOGENE-1A (Cromolyn) Treatment in Patients With Mild to Moderate ALS",
+      "sponsor": "PhenoNet, Inc.",
+      "phase": [
+        "PHASE2"
+      ],
+      "recruitment_status": "ACTIVE_NOT_RECRUITING",
+      "intervention": [
+        "Drug: Cromolyn Sodium (34.2 mg BID)",
+        "Drug: Cromolyn Sodium (17.1 mg BID)",
+        "Drug: Placebo",
+        "Drug: Riluzole (100 mg)"
+      ],
+      "start_date": "2025-11-25",
+      "last_update_date": "2026-12-01",
+      "url": "https://clinicaltrials.gov/study/NCT07142291",
+      "collected_at": "2026-12-01T16:29:39Z",
+      "first_seen_at": "2026-12-01T16:29:39Z",
+      "last_seen_at": "2026-12-01T16:29:39Z"
+    },
+    {
+      "id": "NCT06596746",
+      "event_key": "clinicaltrials:NCT06596746:2026-12-01",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT06596746",
+      "title": "Neurodegenerative Diseases Progression Markers (MARKERS-NDD)",
+      "sponsor": "Casa di Cura San Raffaele Cassino",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Other: Observation"
+      ],
+      "start_date": "2024-09-09",
+      "last_update_date": "2026-12-01",
+      "url": "https://clinicaltrials.gov/study/NCT06596746",
+      "collected_at": "2026-12-01T16:29:39Z",
+      "first_seen_at": "2026-12-01T16:29:39Z",
+      "last_seen_at": "2026-12-01T16:29:39Z"
+    },
+    {
+      "id": "NCT06219759",
+      "event_key": "clinicaltrials:NCT06219759:2026-12-01",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT06219759",
+      "title": "Reinnervation and Neuromuscular Transmission in ALS",
+      "sponsor": "University of Aarhus",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Other: Observational study"
+      ],
+      "start_date": "2024-05-17",
+      "last_update_date": "2026-12-01",
+      "url": "https://clinicaltrials.gov/study/NCT06219759",
+      "collected_at": "2026-12-01T16:29:39Z",
+      "first_seen_at": "2026-12-01T16:29:39Z",
+      "last_seen_at": "2026-12-01T16:29:39Z"
+    },
+    {
+      "id": "NCT07865260",
+      "event_key": "clinicaltrials:NCT07865260:2026-11-30",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07865260",
+      "title": "PhiCube for Bilateral Upper Limb Neuromotor and Cognitive Rehabilitation in Adults",
+      "sponsor": "Istituto di Sistemi e Tecnologie Industriali Intelligenti per il Manifatturiero Avanzato",
+      "phase": [
+        "NA"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Device: PhiCube",
+        "Other: Conventional rehabilitation"
+      ],
+      "start_date": "2026-11-23",
+      "last_update_date": "2026-11-30",
+      "url": "https://clinicaltrials.gov/study/NCT07865260",
+      "collected_at": "2026-12-01T16:29:39Z",
+      "first_seen_at": "2026-10-09T06:32:43Z",
+      "last_seen_at": "2026-12-01T16:29:39Z"
+    },
     {
       "id": "NCT07204977",
       "event_key": "clinicaltrials:NCT07204977:2026-11-27",
@@ -1167,29 +1292,6 @@
       "last_seen_at": "2026-11-09T07:02:08Z"
     },
     {
-      "id": "NCT07572838",
-      "event_key": "clinicaltrials:NCT07572838:2026-11-05",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT07572838",
-      "title": "Alter-Ego as an Assistive Robotic Device.",
-      "sponsor": "University of Pisa",
-      "phase": [
-        "NOT_APPLICABLE"
-      ],
-      "recruitment_status": "COMPLETED",
-      "intervention": [
-        "Not provided"
-      ],
-      "start_date": "2026-06-01",
-      "last_update_date": "2026-11-05",
-      "url": "https://clinicaltrials.gov/study/NCT07572838",
-      "collected_at": "2026-11-06T07:12:53Z",
-      "first_seen_at": "2026-11-06T07:12:53Z",
-      "last_seen_at": "2026-11-08T06:32:47Z"
-    },
-    {
       "id": "NCT07543367",
       "event_key": "clinicaltrials:NCT07543367:2026-11-05",
       "source_id": "clinicaltrials_gov",
@@ -1858,30 +1960,6 @@
       "collected_at": "2026-10-10T06:15:26Z",
       "first_seen_at": "2026-10-10T06:15:26Z",
       "last_seen_at": "2026-10-12T06:21:56Z"
-    },
-    {
-      "id": "NCT07865260",
-      "event_key": "clinicaltrials:NCT07865260:2026-10-08",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT07865260",
-      "title": "PhiCube for Bilateral Upper Limb Neuromotor and Cognitive Rehabilitation in Adults",
-      "sponsor": "Istituto di Sistemi e Tecnologie Industriali Intelligenti per il Manifatturiero Avanzato",
-      "phase": [
-        "NA"
-      ],
-      "recruitment_status": "NOT_YET_RECRUITING",
-      "intervention": [
-        "Device: PhiCube",
-        "Other: Conventional rehabilitation"
-      ],
-      "start_date": "2026-09",
-      "last_update_date": "2026-10-08",
-      "url": "https://clinicaltrials.gov/study/NCT07865260",
-      "collected_at": "2026-10-09T06:32:43Z",
-      "first_seen_at": "2026-10-09T06:32:43Z",
-      "last_seen_at": "2026-10-11T06:14:38Z"
     },
     {
       "id": "NCT07454733",

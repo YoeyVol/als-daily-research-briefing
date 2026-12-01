@@ -1,7 +1,73 @@
 {
-  "updated_at": "2026-11-30T08:53:30Z",
-  "new_keys": [],
+  "updated_at": "2026-12-01T16:29:39Z",
+  "new_keys": [
+    "pubmed:43108579",
+    "pubmed:43114632",
+    "pubmed:43113298",
+    "pubmed:43112548",
+    "pubmed:43112173",
+    "pubmed:43109361",
+    "pubmed:43109346",
+    "pubmed:43110317",
+    "pubmed:43108604",
+    "pubmed:43111012",
+    "pubmed:43110820",
+    "pubmed:43111168",
+    "pubmed:43115104",
+    "pubmed:43109723",
+    "pubmed:43114285"
+  ],
   "items": [
+    {
+      "id": "43108579",
+      "event_key": "pubmed:43108579",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Alterations of Brain Iron and Myelination in Amyotrophic Lateral Sclerosis: A Susceptibility Source Separation Imaging Study.",
+      "authors": [
+        "Jia-Hui Lin",
+        "Zi-Wei Cai",
+        "Zhe-Yi Huang",
+        "Hong-Yu Lin",
+        "Jia-Ning Kang",
+        "Sheng Chen",
+        "Zhang-Yu Zou",
+        "Gai-Ying Li",
+        "Jian-Qi Li",
+        "Hua-Jun Chen"
+      ],
+      "journal": "CNS neuroscience & therapeutics",
+      "publication_date": "2026-12-01",
+      "pmid": "43108579",
+      "doi": "10.1002/cns.71295",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108579/",
+      "abstract": "BACKGROUND: This study performed susceptibility source separation on quantitative susceptibility mapping (QSM) images in amyotrophic lateral sclerosis (ALS) to investigate brain iron and myelination alterations and evaluate their associations with disease severity and discriminative value.\n\nMETHODS: Fifty-three ALS patients and 69 healthy controls were enrolled. Global susceptibility ( χ ) and its paramagnetic ( χ para , reflecting iron deposition) and diamagnetic ( χ dia , reflecting myelin content) components were extracted via susceptibility source separation approach, with voxel-wise and region-of-interest (ROI)-wise intergroup comparisons. These metrics were further correlated with disease severity and tested for discriminative efficacy.\n\nRESULTS: Voxel-wise analysis revealed increased χ , increased χ para , and decreased χ dia (absolute value of χ dia ) values in ALS patients, involving motor-related areas, sensory-related areas, visual cortex, auditory cortex, cognition-related regions, subcortical regions, and the cerebellum (FWE-corrected p < 0.01), and revealed the positive correlations between disease severity and χ dia in the left precentral and postcentral gyri (FDR-corrected p < 0.01). ROI-wise analysis showed that ALS patients had significantly increased χ values in the bilateral precentral gyri and right thalamus, while reduced χ dia in the bilateral precentral gyri, right thalamus, and right corticospinal tract (FDR-corrected p < 0.05). χ dia in the bilateral precentral gyri was positively correlated with disease severity (left: r = 0.359, p = 0.008; right: r = 0.333, p = 0.015). Susceptibility source separation outperformed conventional χ measurement in distinguishing ALS patients from healthy controls.\n\nCONCLUSION: Susceptibility source separation reveals cerebral paramagnetic and diamagnetic susceptibility alterations in ALS and may aid discrimination between patients with ALS and healthy controls.",
+      "mesh_terms": [
+        "Humans",
+        "Amyotrophic Lateral Sclerosis",
+        "Female",
+        "Male",
+        "Iron",
+        "Brain",
+        "Magnetic Resonance Imaging",
+        "Myelin Sheath",
+        "Middle Aged",
+        "Aged",
+        "Adult",
+        "Brain Mapping"
+      ],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "iron deposition",
+        "magnetic susceptibility source separation",
+        "myelin damage",
+        "quantitative susceptibility mapping"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
     {
       "id": "43106181",
       "event_key": "pubmed:43106181",
@@ -24,18 +90,18 @@
       "url": "https://pubmed.ncbi.nlm.nih.gov/43106181/",
       "abstract": "Nerve excitability testing (NET) allows non-invasive assessment of target engagement of compounds that modulate membrane excitability in early-phase clinical trials for neurological diseases, including amyotrophic lateral sclerosis (ALS). However, as NET is temperature dependent, unwanted variability in temperature could affect reliability and subsequently sample sizes needed for clinical trials. Therefore, the aim of this study was to assess the effects of a standardized warming procedure on the reliability of NET markers. In a test-retest design, motor NET was performed in 30 healthy participants with and without a standardized warming procedure. We assessed within-subject and between-subject variance of NET markers and translated these findings to sample size estimates. The impact of a standardized warming procedure on within-subject variance differed between excitability markers with a significant decrease in refractoriness at 2.5 ms, relative refractory period (RRP), superexcitability, and S2 half-time, and an increase for minimal I/V slope and rheobase. Standardized warming had a differential impact on the between-subject variance without significant changes, except for RRP. Standardized warming yielded the largest reductions in required sample size for RRP and superexcitability under both an additive and relative treatment effect (median decrease of -344 and -118 participants; -89.1% to -31.2%). Our study findings show that smaller sample sizes could be achieved with application of a standardized warming procedure, especially for markers that are sensitive to fast membrane dynamics. Applying a standardized warming procedure could improve the sensitivity to detect modulation of nerve excitability, facilitating timely identification of target engagement for compounds in ALS clinical trials.",
       "mesh_terms": [
-        "Humans",
-        "Female",
-        "Male",
-        "Reproducibility of Results",
         "Adult",
-        "Amyotrophic Lateral Sclerosis",
+        "Female",
+        "Humans",
+        "Male",
         "Middle Aged",
-        "Sample Size",
-        "Nerve Conduction Studies",
         "Young Adult",
+        "Amyotrophic Lateral Sclerosis",
         "Clinical Trials as Topic",
-        "Neural Conduction"
+        "Nerve Conduction Studies",
+        "Neural Conduction",
+        "Reproducibility of Results",
+        "Sample Size"
       ],
       "keywords": [
         "amyotrophic lateral sclerosis",
@@ -47,7 +113,7 @@
       ],
       "collected_at": "2026-11-29T07:51:11Z",
       "first_seen_at": "2026-11-29T07:51:11Z",
-      "last_seen_at": "2026-11-30T08:53:30Z"
+      "last_seen_at": "2026-12-01T16:29:38Z"
     },
     {
       "id": "43104589",
@@ -109,7 +175,7 @@
       ],
       "collected_at": "2026-11-29T07:51:11Z",
       "first_seen_at": "2026-11-29T07:51:11Z",
-      "last_seen_at": "2026-11-30T08:53:30Z"
+      "last_seen_at": "2026-12-01T16:29:38Z"
     },
     {
       "id": "43095914",
@@ -291,6 +357,343 @@
       "last_seen_at": "2026-11-21T07:37:10Z"
     },
     {
+      "id": "43114632",
+      "event_key": "pubmed:43114632",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Peri-procedural management for gastrostomy in patients with Amyotrophic Lateral Sclerosis (ALS): a scoping literature review.",
+      "authors": [
+        "Hella Rieg",
+        "Annekathrin Roediger",
+        "Uta Smesny",
+        "Benjamin Ilse",
+        "Robert Steinbach"
+      ],
+      "journal": "Neurological research and practice",
+      "publication_date": "2026-11-30",
+      "pmid": "43114632",
+      "doi": "10.1186/s42466-026-00557-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114632/",
+      "abstract": "BACKGROUND: Dysphagia, weight loss and malnutrition are common in Amyotrophic Lateral Sclerosis (ALS) and associated with poorer prognosis and quality of life. Gastrostomy represents an established intervention to maintain enteral nutrition but remains invasive with procedure-related morbidity and mortality. However, evidence-based recommendations for peri-procedural management in patients with ALS (pALS) are lacking.\n\nMETHODS: To summarise current evidence regarding peri-procedural management and risk-stratification for gastrostomy in pALS a scoping literature review was conducted according to PRISMA-ScR guidelines. PubMed, Cochrane Library and Google Scholar were searched for studies published between 2000 - 01/Nov/2025 evaluating respiratory management, sedation/analgesia, gastrostomy techniques, antibiotic prophylaxis, setting, decision-making and prognostic factors in pALS undergoing gastrostomy.\n\nRESULTS: 40 studies were included. Gastrostomy was generally safe, even in pALS experiencing advanced respiratory impairment, when performed within multidisciplinary pathways using individualised ventilatory support. Multiple studies challenged rigid forced vital capacity thresholds and emphasised comprehensive respiratory assessment. Percutaneous endoscopic, radiologically inserted and modified gastrostomy techniques showed comparable procedural safety. Early intervention before advanced dysphagia and weight loss was associated with improved outcomes. Minimal sedation, non-invasive ventilation-assisted procedures and regional anaesthesia demonstrated favourable respiratory safety. However, evidence was predominantly retrospective and heterogeneous.\n\nCONCLUSIONS: Current evidence supports a risk-adapted, patient-centred, multidisciplinary approach rather than rigid procedural algorithms. Early nutritional intervention and individualised respiratory management appear more important than gastrostomy technique. Standardised multi-centre studies are required to enable recommendations with individualised applicability.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic Lateral Sclerosis",
+        "Complications",
+        "Gastrostomy",
+        "Peri-procedural"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
+    {
+      "id": "43113298",
+      "event_key": "pubmed:43113298",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "ALS, FTD, and parkinsonism in a single OPTN frameshift pedigree: intrafamilial heterogeneity in OPTN-associated neurodegeneration.",
+      "authors": [
+        "Prashant Bhatele",
+        "Thenral S Geetha",
+        "Ritoprova Sen",
+        "Varun Bhaskar",
+        "Ravi Manjithaya",
+        "Ramprasad V L",
+        "Prashanth Lingappa Kukkle"
+      ],
+      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+      "publication_date": "2026-11-30",
+      "pmid": "43113298",
+      "doi": "10.1080/21678421.2026.2769749",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43113298/",
+      "abstract": "Background and objectives: Pathogenic variants in optineurin (OPTN) are increasingly linked to a broad neurodegenerative spectrum extending beyond amyotrophic lateral sclerosis (ALS) to include frontotemporal dementia (FTD) and atypical parkinsonian syndromes. We report a novel OPTN frameshift variant in a multigenerational family exhibiting ALS, FTD, ALS-FTD and parkinsonism, highlighting marked phenotypic heterogeneity and pleiotropy. Methods: Clinical evaluation, pedigree analysis and segregation-based genetic testing were performed in available family members. Whole-exome sequencing with copy-number analysis from read depth was undertaken, and published reports of OPTN-associated FTD-spectrum disorders were reviewed for clinicogenetic comparison. Results: Affected individuals showed ALS, FTD, ALS-FTD and CBS/PSP-like parkinsonism, with onset ranging from early adulthood to late life. A novel OPTN frameshift insertion, c.1317_1318insAAACAGCTGCAAATGGA (p.Asp445GlufsTer9), was identified; it is absent from population databases and classified as pathogenic (PVS1, PM2_Supporting, PP1_Supporting). The two most severely affected sisters were homozygous, while five currently unaffected relatives were heterozygous. DNA was unavailable from the three relatives with an isolated ALS phenotype, so segregation with the motor neuron phenotype could not be tested. No other pathogenic variants or copy number variants were identified. Discussion: Most phenotypes here have previously been reported with OPTN variants, supporting the expanded spectrum; however, FTD, ALS and PSP-like parkinsonism combined in one homozygous individual have not, to our knowledge, been described. The family shows marked intrafamilial heterogeneity across motor neuron, frontotemporal and extrapyramidal systems. The risk conferred by the heterozygous state remains undetermined and cannot yet be quantified for counseling.",
+      "mesh_terms": [],
+      "keywords": [
+        "Optineurin",
+        "amyotrophic lateral sclerosis",
+        "atypical parkinsonism",
+        "frameshift variant",
+        "frontotemporal dementia"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
+    {
+      "id": "43112548",
+      "event_key": "pubmed:43112548",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "A DEP-Concentrated AuNP-RT-LAMP EIS Platform with MCR-ALS-Based Impedimetric-Optical Fusion and Decomposition for Specific Clinical HCV Diagnosis.",
+      "authors": [
+        "Ranamay Saha",
+        "Sagnik Sarma Choudhury",
+        "Priyanka Sharma",
+        "Ekta Gupta",
+        "Shantanu Bhattacharya"
+      ],
+      "journal": "ACS sensors",
+      "publication_date": "2026-11-30",
+      "pmid": "43112548",
+      "doi": "10.1021/acssensors.6c02984",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112548/",
+      "abstract": "Electrochemical biosensing platforms, while instrumentally simple, often lack acceptable clinical performance due to baseline drift, surface contamination, and nonspecific interactions that generate overlapping signals. Here, we develop an integrated on-chip dielectrophoresis (DEP)-enhanced impedimetric platform utilizing gold nanoparticle (AuNP)-labeled primers for loop-mediated isothermal amplification (DEI-LAMP) as an easy-to-use and cost-effective microfluidic device for HCV detection in 60 min achieving a limit of detection of 10 IU/mL at the point of care. Clinical validation on 73 patient samples yields 96.97% sensitivity and 90% specificity by impedimetric readout alone, across a wide range of viral loads and genotypes. An independent prospective blind validation is carried out on 18 clinical samples at hospital settings, yielding one false negative and zero false positives, meeting the performance guidelines issued by the World Health Organization for HCV detection. To address the residual four false positives obtained during the first set of clinical validation, we introduce a multimodal MCR-ALS diagnostic (MMAD) framework for separation of amplification-specific diagnostic factors from background interference. Multimodal fusion and deconvolution of electrochemical impedance spectroscopy spectra and COBAS reverse transcription polymerase chain reaction fluorescence readouts of a cohort of 73 patient plasma samples elevate the diagnostic sensitivity and specificity to 100% each. The portable DEI-LAMP platform along with the MMAD framework establishes a transferable strategy for eliminating false positives inherent to electrochemical biosensors in clinical settings, with direct implications for point-of-care diagnostic translation.",
+      "mesh_terms": [],
+      "keywords": [
+        "RT-LAMP",
+        "dielectrophoresis",
+        "hepatitis C virus",
+        "impedance spectroscopy",
+        "microfluidic device",
+        "multivariate curve resolution",
+        "point-of-care testing"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
+    {
+      "id": "43112173",
+      "event_key": "pubmed:43112173",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Expert Neural Speech Synthesis Framework for Communication Aids.",
+      "authors": [
+        "Phuong Thi Mai Bui",
+        "Mustapha Deji Dere",
+        "Sarfraz Ali",
+        "Ji-Hun Jo",
+        "Boreom Lee"
+      ],
+      "journal": "IEEE transactions on cybernetics",
+      "publication_date": "2026-11-30",
+      "pmid": "43112173",
+      "doi": "10.1109/TCYB.2026.3756449",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43112173/",
+      "abstract": "Neural speech synthesis offers promising assistance to individuals with severe motor impairments, such as dysarthria resulting from amyotrophic lateral sclerosis (ALS). In this study, we propose a neural speech decoding framework that leverages a diffusion probabilistic model to generate synthetic neural data, addressing limited training samples and enhancing decoding performance. The framework comprises two primary modules: a feature extractor that integrates convolutional neural networks (CNNs) with bidirectional long short-term memory (BiLSTM) networks to capture spatiotemporal neural patterns and a mixture-of-experts (MoEs) Transformer that synthesizes mel-spectrograms from the extracted features. Model training uses a multidomain loss function combining time-domain, frequency-domain, and perceptual components to improve reconstruction fidelity. The framework was evaluated on a 50-word vocabulary using an open-access intracortical dataset recorded from a participant with ALS and a custom electroencephalography (EEG) dataset (EEG2Speech) recorded from a healthy participant. On a fixed data split, the framework achieved word error rates (WERs) of $2.5\\% {\\,}\\pm {\\,}0.7$ % and $3.8\\% {\\,}\\pm {\\,}0.8$ % on the intracortical and EEG2Speech datasets, respectively, demonstrating competitive performance relative to existing neural speech decoding approaches. Under fivefold cross-validation, the WER on the intracortical dataset was $4.3\\% {\\,}\\pm {\\,}1.4$ %. Because the target speech was synthesized from the cue words using Google text-to-speech (gTTS), the framework generates these predefined targets rather than a reconstruction of participants' natural voices. These preliminary findings provide early evidence for neural speech decoding from both invasive and noninvasive recordings. However, further validation in larger cohorts and with participant-specific speech data is necessary to establish the generalizability and clinical applicability of the proposed framework.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
+    {
+      "id": "43109361",
+      "event_key": "pubmed:43109361",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "In vivo effects of coffee containing javamide-I/-II on liver conditions and urine metabolites.",
+      "authors": [
+        "Jae B Park",
+        "Renee Peters",
+        "Thomas T Y Wang"
+      ],
+      "journal": "Food & function",
+      "publication_date": "2026-11-30",
+      "pmid": "43109361",
+      "doi": "10.1039/d6fo02337a",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109361/",
+      "abstract": "Currently, there are many coffee products containing javamide-I/-II (CCJ12) on the market. However, no information is available on the effects of CCJ12 on liver conditions and urine metabolites. Furthermore, there is no information regarding urine differential metabolite changes, KEGG pathway enrichments and potential biomarkers induced by CCJ12. Therefore, CCJ12 effects on liver conditions and urine metabolites were investigated in the control group (NG) and CCJ12 group (CG) of rats. Oil red O/HE stains showed no significant difference between the NG and CG groups. Also, there was no significant difference in ALT and AST levels between the groups. However, OPLS-DA showed a significant difference in urine metabolites between the NG and CG groups. Also, HCA showed a clear pattern of difference between the groups. As anticipated, the differential metabolite analysis showed that 22 metabolites were up-regulated with FC ≥ 2 (p < 0.05) and 33 metabolites were down-regulated with FC ≤ 0.5 (p < 0.05) in the CG group, compared to the NG group. Among them, some metabolites (e.g., 2-HB, 2-HIBA, 1-MH, GABA, L-arginine, L-asparagine, and L-glutamate) were differentially changed in the CG group compared to the NG group, and are considered as potential biomarkers for several diseases including diabetes, neurodegenerative disease and others. Finally, using the KEGG database, some metabolites in several important biological pathways such as ALS, neurodegeneration and central carbon metabolism in cancer pathways were found to be enriched by CCJ12. Altogether, CCJ12 has no significant effects on the levels of ALT and AST but shows significant effects on some urine metabolites in rats, suggesting that these urine metabolites may be used as potential biomarkers to assess the health benefits of CCJ12.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
+    {
+      "id": "43109346",
+      "event_key": "pubmed:43109346",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Quality of dying and death and caregiver's prolonged grief in motor neurone disease: An exploratory study comparing experiences with and without voluntary assisted dying.",
+      "authors": [
+        "Yong Hao Ng",
+        "Julie Brose",
+        "Robert Edis",
+        "Margaret O'Connor",
+        "Samar Aoun"
+      ],
+      "journal": "Palliative medicine",
+      "publication_date": "2026-11-30",
+      "pmid": "43109346",
+      "doi": "10.1177/02692163261507539",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109346/",
+      "abstract": "BACKGROUND: Motor neurone disease is a neurodegenerative disorder imposing substantial caregiver burden. While voluntary assisted dying is increasingly chosen as an end-of-life option by eligible persons with motor neurone disease, no studies have compared grief outcomes between caregivers bereaved through voluntary assisted dying versus conventional progression.\n\nAIM: To compare grief severity and perceived quality of dying and death between caregivers bereaved by voluntary assisted dying and conventional progression.\n\nDESIGN: Cross-sectional survey using Prolonged Grief Disorder-13-Revised and Quality of Dying and Death-Revised Global Version, analyzed using Mann-Whitney-U tests and Spearman correlation.\n\nSETTING/PARTICIPANTS: Fifty bereaved caregivers from three Australian states (twenty-five in each group).\n\nRESULTS: Caregivers bereaved by voluntary assisted dying perceived persons with motor neurone disease had significantly greater concerns about being burdensome, lower life satisfaction, diminished relational peace, and less comfort from religious or spiritual beliefs than caregivers bereaved by conventional progression. Additionally, they demonstrated a statistically significantly higher level of prolonged grief symptoms (M = 29.5, SD = 9.1) than the other caregiver group (M = 23.6, SD = 9.1; p = 0.025). Within the voluntary assisted dying group, higher perceived quality of dying and death was associated with greater grief severity (ρ = 0.632, p = 0.002), in contrast to the inverse association within the other group (ρ = -0.442, p = 0.035).\n\nCONCLUSIONS: Caregivers bereaved by voluntary assisted dying reported elevated prolonged grief disorder symptoms despite perceiving quality dying and death. High-quality voluntary assisted dying care may require integrating systematic bereavement risk screening, caregiver-focused assessment during voluntary assisted dying planning, and structured post-death follow-up. Healthcare professional training is required.",
+      "mesh_terms": [],
+      "keywords": [
+        "bereavement",
+        "caregivers",
+        "death",
+        "euthanasia",
+        "grief",
+        "motor neuron disease",
+        "survey",
+        "voluntary assisted dying"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
+    {
+      "id": "43110317",
+      "event_key": "pubmed:43110317",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Imbalanced skeletal-muscle autophagy covaries with early body weight in an ALS mouse model with inducible cytoplasmic TDP-43.",
+      "authors": [
+        "Makiko Kusui",
+        "Sachiko Hasebe",
+        "Megumi Asada-Utsugi",
+        "Akemi Shodai",
+        "Shunya Kaneko",
+        "Ryota Hikiami",
+        "Yoshitaka Tamaki",
+        "Yoichi Mizukami",
+        "Makoto Urushitani"
+      ],
+      "journal": "Neuroscience research",
+      "publication_date": "2026-11-29",
+      "pmid": "43110317",
+      "doi": "10.1016/j.neures.2026.105159",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110317/",
+      "abstract": "Weight loss is a prognostically important yet mechanistically unclear feature of amyotrophic lateral sclerosis (ALS). To determine whether muscle autophagy is involved, we generated a triple-transgenic mouse coupling doxycycline-controllable human TDP-43ΔNLS under the NFH promoter with the in vivo autophagy-flux reporter GFP-LC3-RFP-LC3ΔG. Induction of TDP-43ΔNLS by doxycycline withdrawal reproduced an ALS-like course, including progressive motor decline and body-weight loss that preceded any reduction in food intake. Muscle autophagic flux increased in vivo, accompanied by myofiber atrophy. Among Tg mice, body weight was significantly associated with muscle autophagic flux at day 10 after TDP-43ΔNLS induction, but not at the later stage. Muscle RNA-sequencing showed an imbalanced autophagy program, with suppressed initiation and nucleation (Ulk2, Atg101, Becn1) but enhanced elongation, cargo capture and lysosomal degradation (Gabarapl1, Atg16l2, Sqstm1, Ctsd, Atp6v1a), together with coordinated downregulation of mitochondrial dynamics and quality-control genes. Immunoblotting revealed a stage-dependent signature: an early increase in GABARAP protein level, then a later rise in AMPK and mTOR phosphorylation and lysosomal cathepsin D. These results imply that TDP-43 proteinopathy may induce an imbalanced skeletal-muscle autophagy program with enhanced flux, which is associated with lower body weight and accompanied by myofiber atrophy. Muscle autophagy should be recognized as a candidate target in ALS-associated wasting.",
+      "mesh_terms": [],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "autophagy",
+        "body-weight",
+        "skeletal muscle"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
+    {
+      "id": "43108604",
+      "event_key": "pubmed:43108604",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Threshold variability in single human motor axons: Insights from low- and high-threshold motor units in amyotrophic lateral sclerosis patients, spinal muscular atrophy patients and controls.",
+      "authors": [
+        "Isabelle A M Busman",
+        "Diederik J L Stikvoort García",
+        "Leandra A A Ros",
+        "Ruben P A van Eijk",
+        "H Stephan Goedee",
+        "Renske I Wadman",
+        "W Ludo van der Pol",
+        "Leonard H van den Berg",
+        "Boudewijn T H M Sleutjes"
+      ],
+      "journal": "The Journal of physiology",
+      "publication_date": "2026-11-29",
+      "pmid": "43108604",
+      "doi": "10.1113/JP291424",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43108604/",
+      "abstract": "Threshold variability holds fundamental single-cell information about axonal excitability properties but remains unexplored in different motor unit (MU) types in non-neurological controls and neurodegenerative diseases. We analysed thenar compound muscle action potential (CMAP) scans, from which individual MU responses were isolated. In total, we isolated 699 MUs ranging from low- to high-threshold and from normal to enlarged sizes from 358 CMAP scans in non-neurological controls, in amyotrophic lateral sclerosis (ALS) patients and in spinal muscular atrophy (SMA) patients. For each MU, we quantified the threshold variability by calculating the relative spread (RS - i.e. SD/mean), its size and threshold relative to the stimulus current range of each CMAP scan (S0-S100, %). RS was significantly increased in SMA (1.7%; 95% CI 1.5%-1.8%) compared to controls (1.4%; 95% CI: 1.2%-1.5%; P = 0.00735) and ALS (1.3%; 95% CI 1.2%-1.3%; P = 0.00162). MU sizes were significantly enlarged in SMA (321 µV; 95% CI 271-379 µV; P < 0.001) and ALS (250 µV; 95% CI 220-284 µV; P = 0.00308) compared to controls (176 µV; 95% CI 149-209 µV). From low- to high-threshold and across all groups, RS decreased significantly [ΔRS/(S100-S0) = -0.003; 95% CI -0.005 to -0.002, P < 0.001], and MU size increased significantly [ΔMU size/(S100-S0) = 0.011 (95% CI 0.009-0.013; P < 0.001]. Our findings indicate substantial variability in RS and MU sizes across low- to high-threshold MUs. This challenges the assumption of a constant threshold variability in certain MU number estimation techniques and provides a basis for future in vivo research on single-cell excitability. KEY POINTS: Amyotrophic lateral sclerosis (ALS) and spinal muscular atrophy (SMA) are devastating neurodegenerative diseases, known to affect motor neurone excitability. Threshold variability holds important information on the excitability of individual human motor units (MUs) but remains unexplored for different MU types in ALS and SMA. Compound muscle action potential (CMAP) scans from non-neurological controls and from ALS and SMA patients enable the study of a wide spectrum of single MUs, from low- to high-threshold and normal- to enlarged-sized units in healthy and diseased states. Threshold variability was higher in SMA compared to non-neurological controls and ALS, and MU sizes were enlarged in ALS and SMA compared to non-neurological controls with a general decreasing trend in threshold variability and an increasing trend in MU size from low- to high-threshold. These findings are important for MU estimation methods that rely on subsets of MUs and indicate differential (patho)physiological neurodegenerative excitability properties.",
+      "mesh_terms": [],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "compound muscle action potential scan",
+        "motor axon excitability",
+        "motor units",
+        "spinal muscular atrophy",
+        "threshold variability",
+        "transcutaneous nerve stimulation"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
+    {
+      "id": "43111012",
+      "event_key": "pubmed:43111012",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Decoding the hierarchical architecture of angiogenin and its allosteric disruption by amyotrophic lateral sclerosis-associated mutations using molecular dynamics and network analyses.",
+      "authors": [
+        "Shaherin Basith",
+        "Gwang Lee"
+      ],
+      "journal": "Neurotherapeutics : the journal of the American Society for Experimental NeuroTherapeutics",
+      "publication_date": "2026-11-28",
+      "pmid": "43111012",
+      "doi": "10.1016/j.neurot.2026.e01128",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111012/",
+      "abstract": "Mutations in angiogenin (ANG), a secreted ribonuclease belonging to the ribonuclease A (RNase A) superfamily, have been implicated in sporadic and familial amyotrophic lateral sclerosis (ALS) and Parkinson's disease. Although several ALS-linked ANG variants have been characterized, the mechanisms by which they disrupt functional sites and drive neurodegeneration remain unclear. Here, we integrated atomistic molecular dynamics with network analyses to quantify the effects of ALS-associated mutations on conformational stability and long-range intramolecular communication. Global and local stability analyses revealed mutation-specific reshaping of the ANG conformational landscape. Flexibility increased primarily at the receptor-binding site (RBS) and, to a lesser extent, at the nuclear localization signal (NLS) site. Covalent and non-covalent analyses revealed selective destabilization of contacts within the catalytic triad (H13, K40, and H114) and NLS, consistent with local unfolding and disrupted long-range coupling. Furthermore, side-chain dihedral analyses showed rotameric shifts in catalytic residues across multiple mutants, including distal mutants, indicating strong allosteric propagation to the catalytic site. Network analyses revealed a modular communication architecture with a shared backbone of corridor and hotspot residues (C26, K40, N43, L69, C81, D116, and Q117) linking the catalytic, NLS, and RBS. Betweenness centrality (BC) highlighted key hubs (H13, K40, I42-T44, V78-C81, and L115-Q117). The change in BC (ΔBC) analyses showed mutation-specific rewiring that redistributes communication away from catalytic hubs toward alternative routes, often distant from the mutation site. The mutation-specific network rewiring provides a structural framework for future studies aimed at elucidating how ALS-associated ANG variants influence ribonucleolytic function and nuclear localization.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Angiogenin",
+        "Betweenness centrality",
+        "Molecular dynamics simulation",
+        "Neurodegenerative disease",
+        "Therapeutic screening"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
+    {
+      "id": "43110820",
+      "event_key": "pubmed:43110820",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Diffusion tensor imaging characterization of global white matter microstructure across cerebrovascular and neurodegenerative diseases.",
+      "authors": [
+        "Dana N Broberg",
+        "Angela C Roberts",
+        "Anthony E Lang",
+        "Aparna Bhan",
+        "Benjamin Lam",
+        "Christopher J M Scott",
+        "Corinne E Fischer",
+        "David F Tang-Wai",
+        "Douglas P Munoz",
+        "Elizabeth Finger",
+        "Joel Ramirez",
+        "Lorne Zinman",
+        "Maria Carmela Tartaglia",
+        "Mario Masellis",
+        "Miracle Ozzoude",
+        "Richard H Swartz",
+        "Sandra E Black",
+        "Sanjeev Kumar",
+        "Sean Symons",
+        "Stephen R Arnott",
+        "ONDRI Investigators",
+        "Robert Bartha"
+      ],
+      "journal": "Journal of the neurological sciences",
+      "publication_date": "2026-11-27",
+      "pmid": "43110820",
+      "doi": "10.1016/j.jns.2026.126273",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43110820/",
+      "abstract": "BACKGROUND: Few studies have used harmonized diffusion tensor imaging (DTI) to simultaneously characterize multiple dementia-related diseases, leaving the relative effects of neurodegenerative and cerebrovascular diseases on white matter microstructure incompletely understood.\n\nMETHODS: Harmonized cross-sectional DTI data from Alzheimer's disease and mild cognitive impairment (n = 117, 48% female, mean age = 71), Parkinson's disease (n = 129, 22% female, mean age = 68), cerebrovascular disease (n = 130, 33% female, mean age = 69), frontotemporal lobar degeneration (n = 44, 32% female, mean age = 68), and amyotrophic lateral sclerosis (n = 40, 40% female, mean age = 62) participants were used to compare average fractional anisotropy (FA), mean diffusivity (MD), axial diffusivity (AxD), and radial diffusivity (RD) in global white matter in these conditions to cognitively normal controls (n = 44, 75% female, mean age = 67 years).\n\nRESULTS: Global FA decreased with age in Parkinson's (P = 0.030) but not in the other cohorts. Global diffusivities increased with age in all cohorts (P < 0.05 for all) except for RD in controls (P = 0.052). After age standardization, Parkinson's had significantly higher FA than all other groups and higher AxD than controls, whereas all other disease cohorts had significantly higher MD and AxD than controls. No significant sex differences were observed in DTI metrics.\n\nCONCLUSION: Parkinson's exhibited a distinct global white matter microstructural profile from other dementia-related diseases. These results can inform the use of DTI for detecting and monitoring neurodegenerative and cerebrovascular disease-related changes in white matter.",
+      "mesh_terms": [],
+      "keywords": [
+        "Alzheimer's disease",
+        "Amyotrophic lateral sclerosis",
+        "Cerebrovascular disease",
+        "Frontotemporal dementia",
+        "Neuroimaging",
+        "Parkinson's disease"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
+    {
       "id": "43104715",
       "event_key": "pubmed:43104715",
       "source_id": "pubmed",
@@ -341,7 +744,7 @@
       "keywords": [],
       "collected_at": "2026-11-29T07:51:11Z",
       "first_seen_at": "2026-11-29T07:51:11Z",
-      "last_seen_at": "2026-11-30T08:53:30Z"
+      "last_seen_at": "2026-12-01T16:29:38Z"
     },
     {
       "id": "43104703",
@@ -377,7 +780,7 @@
       "keywords": [],
       "collected_at": "2026-11-29T07:51:11Z",
       "first_seen_at": "2026-11-29T07:51:11Z",
-      "last_seen_at": "2026-11-30T08:53:30Z"
+      "last_seen_at": "2026-12-01T16:29:38Z"
     },
     {
       "id": "43104057",
@@ -412,7 +815,7 @@
       "keywords": [],
       "collected_at": "2026-11-29T07:51:11Z",
       "first_seen_at": "2026-11-29T07:51:11Z",
-      "last_seen_at": "2026-11-30T08:53:30Z"
+      "last_seen_at": "2026-12-01T16:29:38Z"
     },
     {
       "id": "43102721",
@@ -1172,6 +1575,37 @@
       "last_seen_at": "2026-11-26T08:46:43Z"
     },
     {
+      "id": "43111168",
+      "event_key": "pubmed:43111168",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Triceps selective neurectomy without tendon lengthening for elbow extension spasticity.",
+      "authors": [
+        "Sam J Stuart",
+        "Parhom Towfighi",
+        "Joshua M Adkinson"
+      ],
+      "journal": "Journal of plastic, reconstructive & aesthetic surgery : JPRAS",
+      "publication_date": "2026-11-22",
+      "pmid": "43111168",
+      "doi": "10.1016/j.bjps.2026.11.034",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43111168/",
+      "abstract": "",
+      "mesh_terms": [],
+      "keywords": [
+        "Selective neurectomy",
+        "Spasticity",
+        "Triceps",
+        "Upper extremity",
+        "Upper limb",
+        "Upper motor neuron disease"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
+    {
       "id": "43066866",
       "event_key": "pubmed:43066866",
       "source_id": "pubmed",
@@ -1244,7 +1678,7 @@
       ],
       "collected_at": "2026-11-29T07:51:11Z",
       "first_seen_at": "2026-11-29T07:51:11Z",
-      "last_seen_at": "2026-11-30T08:53:30Z"
+      "last_seen_at": "2026-12-01T16:29:38Z"
     },
     {
       "id": "43092100",
@@ -2291,6 +2725,58 @@
       "last_seen_at": "2026-11-20T07:39:17Z"
     },
     {
+      "id": "43115104",
+      "event_key": "pubmed:43115104",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Clinical facial weakness and multimodal electrophysiology in amyotrophic lateral sclerosis: motor unit number index, nerve conduction, and blink reflex.",
+      "authors": [
+        "Yu Wang",
+        "Yanping Ren",
+        "Ju Zhu",
+        "Na Liu",
+        "Li Tian"
+      ],
+      "journal": "Frontiers in neurology",
+      "publication_date": "2026-11-16",
+      "pmid": "43115104",
+      "doi": "10.3389/fneur.2026.1982458",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43115104/",
+      "abstract": "BACKGROUND: Cheek-puff weakness is clinically recognised in amyotrophic lateral sclerosis (ALS), but its relation to non-invasive facial electrophysiology is uncertain.\n\nOBJECTIVE: The primary objective was to test whether participant-level orbicularis oris motor unit number index (MUNIX) was lower in ALS than in healthy controls after age and sex adjustment. Secondary and exploratory objectives related cheek-puff weakness to facial MUNIX, nerve conduction, blink reflex, and onset phenotype.\n\nMETHODS: In this retrospective cross-sectional study, we analysed 43 patients with ALS, 25 healthy controls (Control A), and 42 peripheral vestibular disease controls (Control B).\n\nRESULTS: The adjusted primary MUNIX difference versus Control A was not significant (β = -7.08; p = 0.153). Cheek-puff weakness was more frequent than eye-closure weakness (21/43 versus 4/43; exact McNemar p < 0.001) and was associated with lower orbicularis oris MUNIX after age and sex adjustment (β = -13.09; p = 0.006). In limb-onset ALS, cheek-puff weakness remained associated with lower MUNIX after additional adjustment (β = -17.40, 95% confidence interval -30.56 to -4.25; p = 0.011); only nine patients had bulbar-onset ALS, limiting comparison between onset groups. Orbicularis oris distal motor latency remained longer after adjustment (p = 0.011), and R2 was abnormal in 11/39 patients versus 0/42 Control B participants (p < 0.001).\n\nCONCLUSION: Assessment of cheek puff and eye closure is relevant irrespective of ALS onset site. Orbicularis oris MUNIX was associated with clinically observed cheek-puff weakness but was not supported as a stand-alone ALS marker. Distal latency and R2 provided additional, largely non-overlapping information. Prospective validation against cranial-muscle electromyography and longitudinal bulbar outcomes is required.",
+      "mesh_terms": [
+        "Humans",
+        "Amyotrophic Lateral Sclerosis",
+        "Female",
+        "Male",
+        "Blinking",
+        "Middle Aged",
+        "Cross-Sectional Studies",
+        "Aged",
+        "Retrospective Studies",
+        "Neural Conduction",
+        "Nerve Conduction Studies",
+        "Electromyography",
+        "Muscle Weakness",
+        "Motor Neurons",
+        "Adult",
+        "Facial Muscles",
+        "Facial Nerve",
+        "Recruitment, Neurophysiological"
+      ],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "blink reflex",
+        "clinical neurophysiology",
+        "facial nerve conduction",
+        "facial weakness",
+        "motor unit number index"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
+    },
+    {
       "id": "43038882",
       "event_key": "pubmed:43038882",
       "source_id": "pubmed",
@@ -2640,7 +3126,7 @@
       ],
       "collected_at": "2026-11-29T07:51:11Z",
       "first_seen_at": "2026-11-29T07:51:11Z",
-      "last_seen_at": "2026-11-30T08:53:30Z"
+      "last_seen_at": "2026-12-01T16:29:38Z"
     },
     {
       "id": "43050726",
@@ -2952,7 +3438,7 @@
       ],
       "collected_at": "2026-11-29T07:51:11Z",
       "first_seen_at": "2026-11-29T07:51:11Z",
-      "last_seen_at": "2026-11-30T08:53:30Z"
+      "last_seen_at": "2026-12-01T16:29:38Z"
     },
     {
       "id": "43038501",
@@ -6561,7 +7047,7 @@
       ],
       "collected_at": "2026-11-29T07:51:11Z",
       "first_seen_at": "2026-11-29T07:51:11Z",
-      "last_seen_at": "2026-11-30T08:53:30Z"
+      "last_seen_at": "2026-12-01T16:29:38Z"
     },
     {
       "id": "43031658",
@@ -11289,7 +11775,7 @@
       ],
       "collected_at": "2026-11-29T07:51:11Z",
       "first_seen_at": "2026-11-29T07:51:11Z",
-      "last_seen_at": "2026-11-30T08:53:30Z"
+      "last_seen_at": "2026-12-01T16:29:38Z"
     },
     {
       "id": "42999187",
@@ -12070,6 +12556,43 @@
       "collected_at": "2026-10-15T05:01:49Z",
       "first_seen_at": "2026-10-15T05:01:49Z",
       "last_seen_at": "2026-10-16T04:51:28Z"
+    },
+    {
+      "id": "43109723",
+      "event_key": "pubmed:43109723",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "History of Head Injury and Risk of Amyotrophic Lateral Sclerosis: An Updated Comprehensive Systematic Review With Meta-Analysis of 5,033,215 Participants.",
+      "authors": [
+        "Yousef Hawas",
+        "Ahmed Abdelmageed",
+        "Mark Messak",
+        "Abdulrahman Ziada",
+        "Mohamed Gamal",
+        "Thoria I Eissa Ghanem",
+        "Maya Magdy Abdelwahab",
+        "Mostafa Meshref",
+        "Muataz Kashbour"
+      ],
+      "journal": "Neuroepidemiology",
+      "publication_date": "2026-10-12",
+      "pmid": "43109723",
+      "doi": "10.1159/ned/adwag050",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43109723/",
+      "abstract": "BACKGROUND: Head injury has been proposed as a potential modifiable risk factor for amyotrophic lateral sclerosis (ALS); however, prior studies have yielded inconsistent findings. We aimed to re-evaluate this association through an updated systematic review and meta-analysis, incorporating the latest evidence and exploring the influence of injury severity, frequency, timing, and definition.\n\nMETHODS: A systematic search of PubMed, Scopus, Web of Science, Embase, EBSCO, and ProQuest from inception to January 2026 was conducted. Observational studies (cohort and case-control) reporting the association between head injury and ALS risk were included. Pooled effect estimates were generated using random-effects models. Subgroup, sensitivity, cumulative, and publication bias analyses were performed.\n\nRESULTS: Twenty-nine studies encompassing 5,033,215 participants were included. These comprised 22 case-control studies and seven cohort studies. Case-control meta-analysis showed that head injury was associated with 36% higher odds of ALS (AOR = 1.36; 95% CI: 1.24-1.48; I2 = 20.4%). Cohort studies showed a positive but non-significant association (RR = 1.59; 95% CI: 0.93-2.71). Subgroup analyses showed significant associations within mild, moderate, and severe injury categories and among studies with clearly defined traumatic brain injury exposure. Single head injury was associated with higher odds of ALS (AOR = 1.22; 95% CI: 1.11-1.34).\n\nCONCLUSION: Head injury was associated with an increased risk of ALS across multiple analyses, including different injury severity levels and exposure definitions. However, the observational nature of available evidence and the possibility of reverse causation and residual confounding limit causal interpretation. Further prospective studies and mechanistic investigations are required to clarify the potential relationship between head injury and ALS development.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Head injury",
+        "Head trauma",
+        "Motor neuron disease",
+        "Risk factor",
+        "Traumatic brain injury"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
     },
     {
       "id": "42999280",
@@ -21189,6 +21712,48 @@
       "collected_at": "2026-09-15T23:48:30Z",
       "first_seen_at": "2026-09-15T23:48:30Z",
       "last_seen_at": "2026-09-15T23:48:30Z"
+    },
+    {
+      "id": "43114285",
+      "event_key": "pubmed:43114285",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Joint analysis of GWAS and blood and brain QTL summary statistics reveals potential therapeutic targets for neuropsychiatric disorders.",
+      "authors": [
+        "Yuanhao Yang",
+        "Yuan Zhou",
+        "Xin Lin",
+        "Yang Wu",
+        "Jacob Gratten"
+      ],
+      "journal": "BMC psychiatry",
+      "publication_date": "2026-09-10",
+      "pmid": "43114285",
+      "doi": "10.1186/s12888-026-08603-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43114285/",
+      "abstract": "Neurological and psychiatric disorders (NPDs) impose a substantial global burden. Many genetic associations have been reported for a range of NPDs, but the specific genes and proteins underlying susceptibility and their tissue- and cell type-specific manifestations remain poorly understood, hindering the development of targeted therapies. We integrated large-scale genome-wide association study (GWAS) summary statistics for 11 common NPDs with tissue- and cell type-specific multi-omics data from blood and brain using a Bayesian-based multi-omics Mendelian randomisation (MR) framework. We further performed pathway enrichment analyses to delineate functional pathways underlying these candidate signatures and used Connectivity Map (CMap) and ExPheWAS to prioritise therapeutic compounds mapping to NPD‑specific gene-protein signatures while systematically screening for potential off‑target side effects. We identified 26 and 60 significant gene-protein associations (posterior probability ≥ 0.7) across nine NPDs in blood and brain, respectively. Among these, 11 associations were resolved to specific brain-based cell types. Notably, we identified three previously unreported brain-specific gene-protein signatures, which to the best of our knowledge, with no prior evidence from GWAS, gene-based association studies or MR findings for the respective disorders: TRMT61B (associated with major depressive disorder [MDD] and Parkinson's disease [PD] in bulk brain), EEFSEC (associated with schizophrenia [SCZ] in bulk brain and excitatory neurons), and SLC25A24 (associated with SCZ in bulk brain and at single-cell resolution across astrocytes, excitatory neurons, oligodendrocytes and oligodendrocyte progenitor cells). The association with TRMT61B implicates mitoribosome remodelling and mitochondrial translation in susceptibility to MDD and PD, whereas findings for EEFSEC and SLC25A24 suggest roles for serotonergic signalling dysregulation and disrupted mitochondrial homeostasis/calcium-sensitive signalling, respectively, in the pathophysiology of SCZ. We additionally delineated novel cell type-specific signals for established NPD-related signatures, including TRAF3 (associated with Alzheimer's disease and multiple sclerosis in excitatory neurons) and SCFD1 (associated with amyotrophic lateral sclerosis in excitatory and inhibitory neurons). Our analyses also identified bortezomib as a potential candidate for drug re-purposing in SCZ. By resolving gene-protein associations at tissue and cell‑type resolution, our study provides new insights into the biological basis of risk for multiple NPDs. These insights provide a framework for advancing mechanistic understanding and therapeutic development, including opportunities for drug re-purposing for NPDs.",
+      "mesh_terms": [
+        "Humans",
+        "Genome-Wide Association Study",
+        "Brain",
+        "Quantitative Trait Loci",
+        "Mental Disorders",
+        "Genetic Predisposition to Disease",
+        "Bayes Theorem",
+        "Mendelian Randomization Analysis",
+        "Nervous System Diseases"
+      ],
+      "keywords": [
+        "Multi-omics",
+        "Neuropsychiatric disorders",
+        "Schizophrenia",
+        "Side effects",
+        "Therapeutic targets"
+      ],
+      "collected_at": "2026-12-01T16:29:38Z",
+      "first_seen_at": "2026-12-01T16:29:38Z",
+      "last_seen_at": "2026-12-01T16:29:38Z"
     },
     {
       "id": "42864345",
