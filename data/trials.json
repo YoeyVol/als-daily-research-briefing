@@ -1,13 +1,105 @@
 {
-  "updated_at": "2026-12-01T16:29:39Z",
+  "updated_at": "2026-12-02T21:55:13Z",
   "new_keys": [
-    "clinicaltrials:NCT06219759:2026-12-01",
-    "clinicaltrials:NCT06596746:2026-12-01",
-    "clinicaltrials:NCT07142291:2026-12-01",
-    "clinicaltrials:NCT07572838:2026-12-01",
-    "clinicaltrials:NCT07865260:2026-11-30"
+    "clinicaltrials:NCT05039099:2026-12-02",
+    "clinicaltrials:NCT06441448:2026-12-02",
+    "clinicaltrials:NCT06820008:2026-12-02",
+    "clinicaltrials:NCT04363684:2026-12-02"
   ],
   "items": [
+    {
+      "id": "NCT06820008",
+      "event_key": "clinicaltrials:NCT06820008:2026-12-02",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT06820008",
+      "title": "Measurement and Impact of Physical Impairment in Amyotrophic Lateral Sclerosis: Use of Digital Technologies - A Precision ALS Project",
+      "sponsor": "University of Dublin, Trinity College",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "ACTIVE_NOT_RECRUITING",
+      "intervention": [
+        "Not provided"
+      ],
+      "start_date": "2024-11-21",
+      "last_update_date": "2026-12-02",
+      "url": "https://clinicaltrials.gov/study/NCT06820008",
+      "collected_at": "2026-12-02T21:55:13Z",
+      "first_seen_at": "2026-12-02T21:55:13Z",
+      "last_seen_at": "2026-12-02T21:55:13Z"
+    },
+    {
+      "id": "NCT06441448",
+      "event_key": "clinicaltrials:NCT06441448:2026-12-02",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT06441448",
+      "title": "potentiALS - Quality of Life Among Patients With Amyotrophic Lateral Sclerosis",
+      "sponsor": "University of Leipzig",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "COMPLETED",
+      "intervention": [
+        "Behavioral: case focus groups"
+      ],
+      "start_date": "2024-01-01",
+      "last_update_date": "2026-12-02",
+      "url": "https://clinicaltrials.gov/study/NCT06441448",
+      "collected_at": "2026-12-02T21:55:13Z",
+      "first_seen_at": "2026-12-02T21:55:13Z",
+      "last_seen_at": "2026-12-02T21:55:13Z"
+    },
+    {
+      "id": "NCT05039099",
+      "event_key": "clinicaltrials:NCT05039099:2026-12-02",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT05039099",
+      "title": "A Study to Evaluate, Safety, Tolerability, and PK of AP-101 in Participants With ALS",
+      "sponsor": "AL-S Pharma",
+      "phase": [
+        "PHASE2"
+      ],
+      "recruitment_status": "COMPLETED",
+      "intervention": [
+        "Drug: AP-101",
+        "Drug: Placebo"
+      ],
+      "start_date": "2021-09-02",
+      "last_update_date": "2026-12-02",
+      "url": "https://clinicaltrials.gov/study/NCT05039099",
+      "collected_at": "2026-12-02T21:55:13Z",
+      "first_seen_at": "2026-10-01T06:24:06Z",
+      "last_seen_at": "2026-12-02T21:55:13Z"
+    },
+    {
+      "id": "NCT04363684",
+      "event_key": "clinicaltrials:NCT04363684:2026-12-02",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT04363684",
+      "title": "ARTFL LEFFTDS Longitudinal Frontotemporal Lobar Degeneration (ALLFTD)",
+      "sponsor": "Mayo Clinic",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Not provided"
+      ],
+      "start_date": "2020-03-01",
+      "last_update_date": "2026-12-02",
+      "url": "https://clinicaltrials.gov/study/NCT04363684",
+      "collected_at": "2026-12-02T21:55:13Z",
+      "first_seen_at": "2026-10-08T06:31:38Z",
+      "last_seen_at": "2026-12-02T21:55:13Z"
+    },
     {
       "id": "NCT07572838",
       "event_key": "clinicaltrials:NCT07572838:2026-12-01",
@@ -29,7 +121,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07572838",
       "collected_at": "2026-12-01T16:29:39Z",
       "first_seen_at": "2026-11-06T07:12:53Z",
-      "last_seen_at": "2026-12-01T16:29:39Z"
+      "last_seen_at": "2026-12-02T21:55:13Z"
     },
     {
       "id": "NCT07142291",
@@ -55,7 +147,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07142291",
       "collected_at": "2026-12-01T16:29:39Z",
       "first_seen_at": "2026-12-01T16:29:39Z",
-      "last_seen_at": "2026-12-01T16:29:39Z"
+      "last_seen_at": "2026-12-02T21:55:13Z"
     },
     {
       "id": "NCT06596746",
@@ -78,7 +170,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06596746",
       "collected_at": "2026-12-01T16:29:39Z",
       "first_seen_at": "2026-12-01T16:29:39Z",
-      "last_seen_at": "2026-12-01T16:29:39Z"
+      "last_seen_at": "2026-12-02T21:55:13Z"
     },
     {
       "id": "NCT06219759",
@@ -101,7 +193,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06219759",
       "collected_at": "2026-12-01T16:29:39Z",
       "first_seen_at": "2026-12-01T16:29:39Z",
-      "last_seen_at": "2026-12-01T16:29:39Z"
+      "last_seen_at": "2026-12-02T21:55:13Z"
     },
     {
       "id": "NCT07865260",
@@ -125,7 +217,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07865260",
       "collected_at": "2026-12-01T16:29:39Z",
       "first_seen_at": "2026-10-09T06:32:43Z",
-      "last_seen_at": "2026-12-01T16:29:39Z"
+      "last_seen_at": "2026-12-02T21:55:13Z"
     },
     {
       "id": "NCT07204977",
@@ -2009,29 +2101,6 @@
       "last_seen_at": "2026-10-10T06:15:26Z"
     },
     {
-      "id": "NCT04363684",
-      "event_key": "clinicaltrials:NCT04363684:2026-10-07",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT04363684",
-      "title": "ARTFL LEFFTDS Longitudinal Frontotemporal Lobar Degeneration (ALLFTD)",
-      "sponsor": "Mayo Clinic",
-      "phase": [
-        "NOT_APPLICABLE"
-      ],
-      "recruitment_status": "RECRUITING",
-      "intervention": [
-        "Not provided"
-      ],
-      "start_date": "2020-03-01",
-      "last_update_date": "2026-10-07",
-      "url": "https://clinicaltrials.gov/study/NCT04363684",
-      "collected_at": "2026-10-08T06:31:38Z",
-      "first_seen_at": "2026-10-08T06:31:38Z",
-      "last_seen_at": "2026-10-10T06:15:26Z"
-    },
-    {
       "id": "NCT06126315",
       "event_key": "clinicaltrials:NCT06126315:2026-10-06",
       "source_id": "clinicaltrials_gov",
@@ -2175,30 +2244,6 @@
       "collected_at": "2026-10-02T06:02:01Z",
       "first_seen_at": "2026-10-02T06:02:01Z",
       "last_seen_at": "2026-10-04T06:12:30Z"
-    },
-    {
-      "id": "NCT05039099",
-      "event_key": "clinicaltrials:NCT05039099:2026-09-30",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT05039099",
-      "title": "A Study to Evaluate, Safety, Tolerability, and PK of AP-101 in Participants With ALS",
-      "sponsor": "AL-S Pharma",
-      "phase": [
-        "PHASE2"
-      ],
-      "recruitment_status": "COMPLETED",
-      "intervention": [
-        "Drug: AP-101",
-        "Drug: Placebo"
-      ],
-      "start_date": "2021-09-02",
-      "last_update_date": "2026-09-30",
-      "url": "https://clinicaltrials.gov/study/NCT05039099",
-      "collected_at": "2026-10-01T06:24:06Z",
-      "first_seen_at": "2026-10-01T06:24:06Z",
-      "last_seen_at": "2026-10-03T05:37:06Z"
     },
     {
       "id": "NCT05163886",

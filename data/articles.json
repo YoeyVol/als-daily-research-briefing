@@ -1,23 +1,405 @@
 {
-  "updated_at": "2026-12-01T16:29:39Z",
+  "updated_at": "2026-12-02T21:55:13Z",
   "new_keys": [
-    "pubmed:43108579",
-    "pubmed:43114632",
-    "pubmed:43113298",
-    "pubmed:43112548",
-    "pubmed:43112173",
-    "pubmed:43109361",
-    "pubmed:43109346",
-    "pubmed:43110317",
-    "pubmed:43108604",
-    "pubmed:43111012",
-    "pubmed:43110820",
-    "pubmed:43111168",
-    "pubmed:43115104",
-    "pubmed:43109723",
-    "pubmed:43114285"
+    "pubmed:43122568",
+    "pubmed:43122489",
+    "pubmed:43121233",
+    "pubmed:43122800",
+    "pubmed:43120690",
+    "pubmed:43120682",
+    "pubmed:43120381",
+    "pubmed:43119956",
+    "pubmed:43119889",
+    "pubmed:43119823",
+    "pubmed:43117623"
   ],
   "items": [
+    {
+      "id": "43122568",
+      "event_key": "pubmed:43122568",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Mitochondrial Dysfunction Precedes Decline in Respiratory Muscle Contractile Function in Amyotrophic Lateral Sclerosis Mice.",
+      "authors": [
+        "Michael T Rua",
+        "Eric M Kunz",
+        "Renjia Zhong",
+        "Erin N Harris",
+        "Kyoungrae Kim",
+        "Kunal Kapur",
+        "Jace Lim",
+        "Terence E Ryan",
+        "Yasin B Seven",
+        "Lan Wei-LaPierre"
+      ],
+      "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+      "publication_date": "2026-12-15",
+      "pmid": "43122568",
+      "doi": "10.1096/fj.202601879RR",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122568/",
+      "abstract": "Amyotrophic Lateral Sclerosis (ALS) is a debilitating motor neuron degenerative disease characterized by progressive motor neuron loss and destruction of the neuromuscular junction (NMJ), eventually leading to muscle paralysis. As the majority of patients with ALS ultimately succumb to respiratory failure, it is essential to understand the mechanisms for the decline in respiratory function during disease. Here, we conducted a longitudinal study using a well characterized hSOD1G93A ALS mouse model to identify early signs of defects and to shed light on potential mechanisms for diaphragm dysfunction. Oxygen consumption of mitochondria isolated from the diaphragm muscles of hSOD1G93A mice was impaired at high energy demands at 12 weeks old, and a further decline in hSOD1G93A diaphragm function was observed at advanced (18 weeks old) and close to end stages (22 weeks old), compared with age-matched littermate controls without ALS. A progressive decrease in mitochondrial content in the diaphragm muscle was also detected. This mitochondrial functional decline parallels the pattern of the dismantlement of NMJ structure and precedes the impairment of diaphragm ex vivo and in vivo contractile function. A decrease in muscle strength in ALS-resistant soleus muscles mirrored the timeline of diaphragm muscles, which did not occur until close to disease end stage. Collectively, these findings demonstrate that mitochondrial bioenergetic dysfunction and a decrease in mitochondrial abundance are early features of diaphragm pathology that precedes overt contractile dysfunction during ALS disease progression, establishing a framework for future mechanistic and therapeutic studies targeting respiratory muscle dysfunction.",
+      "mesh_terms": [
+        "Animals",
+        "Amyotrophic Lateral Sclerosis",
+        "Muscle Contraction",
+        "Mice",
+        "Diaphragm",
+        "Mitochondria",
+        "Mice, Transgenic",
+        "Neuromuscular Junction",
+        "Disease Models, Animal",
+        "Respiratory Muscles",
+        "Oxygen Consumption",
+        "Male",
+        "Humans",
+        "Female",
+        "Mitochondria, Muscle"
+      ],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "diaphragm",
+        "mitochondria bioenergetics",
+        "muscle contraction",
+        "neuromuscular junction"
+      ],
+      "collected_at": "2026-12-02T21:55:12Z",
+      "first_seen_at": "2026-12-02T21:55:12Z",
+      "last_seen_at": "2026-12-02T21:55:12Z"
+    },
+    {
+      "id": "43120690",
+      "event_key": "pubmed:43120690",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Extinguishing the Excitotoxic Fire: A Multistep, Modulatory Hypothesis for Amyotrophic Lateral Sclerosis.",
+      "authors": [
+        "Özgür Zeliha Karaahmet"
+      ],
+      "journal": "Journal of clinical neuromuscular disease",
+      "publication_date": "2026-12-03",
+      "pmid": "43120690",
+      "doi": "10.1097/CND.0000000000000580",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120690/",
+      "abstract": "",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-02T21:55:12Z",
+      "first_seen_at": "2026-12-02T21:55:12Z",
+      "last_seen_at": "2026-12-02T21:55:12Z"
+    },
+    {
+      "id": "43120682",
+      "event_key": "pubmed:43120682",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Early-Onset Pure Motor Neuropathy Associated With a Heterozygous MME Variant: Expanding the Phenotypic Spectrum.",
+      "authors": [
+        "Isabella Dunn",
+        "Mansoureh Mamarabadi"
+      ],
+      "journal": "Journal of clinical neuromuscular disease",
+      "publication_date": "2026-12-03",
+      "pmid": "43120682",
+      "doi": "10.1097/CND.0000000000000578",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120682/",
+      "abstract": "Distal hereditary motor neuropathy (dHMN) is a rare, genetically heterogeneous disorder characterized by progressive distal muscle weakness and atrophy with relative sparing of sensory function. Mutations in MME, which encodes neprilysin, are most commonly associated with autosomal recessive axonal neuropathies, particularly Charcot-Marie-Tooth disease type 2T (CMT2T). Emerging evidence suggests that heterozygous MME variants may also contribute to motor-predominant neuropathies. We report a 27-year-old woman who presented with a 1-year history of progressive distal lower-extremity weakness. Neurologic examination demonstrated weakness (Medical Research Council scale, right/left) in ankle dorsiflexion (3/2), plantar flexion (3/2), foot inversion (3/2), and eversion (3/1). Deep tendon reflexes were brisk (3+) in both upper and lower extremities, whereas sensory examination remained normal. Electrodiagnostic studies demonstrated preserved sensory and motor nerve conduction studies, including normal sural and superficial peroneal sensory responses. Needle electromyography revealed chronic neurogenic changes in distal leg musculature without active denervation. There was no evidence of myopathy, lumbosacral radiculopathy, or generalized motor neuron disease. Whole-exome sequencing identified a heterozygous pathogenic MME variant (c.531del, p.Lys177Asnfs*15). Although MME-related neuropathies are classically associated with biallelic variants, heterozygous pathogenic variants may also contribute to motor-predominant phenotypes. In this patient, preserved sensory nerve conduction studies together with chronic distal neurogenic changes supported a motor-predominant neuropathy within the dHMN spectrum. Recognition of MME variants in patients with progressive distal weakness and preserved sensation may expand the recognized phenotypic spectrum of MME-associated disease. Early genetic testing should be considered in patients with otherwise unexplained distal motor neuropathies, as it may facilitate diagnosis, guide counseling, and reduce unnecessary investigations.",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Adult",
+        "Phenotype",
+        "Heterozygote",
+        "Neprilysin",
+        "Mutation",
+        "Hereditary Sensory and Motor Neuropathy",
+        "Neural Conduction",
+        "Nerve Conduction Studies",
+        "Charcot-Marie-Tooth Disease"
+      ],
+      "keywords": [
+        "Charcot–Marie–Tooth disease type 2T",
+        "MME",
+        "distal hereditary motor neuropathy",
+        "motor-predominant neuropathy",
+        "neprilysin"
+      ],
+      "collected_at": "2026-12-02T21:55:12Z",
+      "first_seen_at": "2026-12-02T21:55:12Z",
+      "last_seen_at": "2026-12-02T21:55:12Z"
+    },
+    {
+      "id": "43122800",
+      "event_key": "pubmed:43122800",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "What Neurologists Should Know About Climate Change and the Brain.",
+      "authors": [
+        "Monica M Diaz",
+        "Ali Saad"
+      ],
+      "journal": "Continuum (Minneapolis, Minn.)",
+      "publication_date": "2026-12-02",
+      "pmid": "43122800",
+      "doi": "10.1212/cont.0000000000001772",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122800/",
+      "abstract": "Climate change contributes to neurologic disease through air pollution, extreme temperatures, and shifting infectious disease patterns. Particulate matter (particles 2.5 µm or less), nitrogen dioxide, and related pollutants are linked to increased stroke, dementia, Parkinson disease, multiple sclerosis, migraine, sleep disruption, neurodevelopmental disorders, and amyotrophic lateral sclerosis risk and severity, largely through inflammation, oxidative stress, and vascular injury. Extreme heat and cold independently raise stroke, dementia-related hospitalization, and mortality, while rising nighttime temperatures impair sleep architecture and glymphatic clearance. Changing temperature and precipitation patterns are also expanding the range of tick, mosquito, and fungal vectors, increasing exposure to neuroinvasive infections such as Lyme disease, West Nile virus, and coccidioidomycosis. Prenatal air pollution exposure is further associated with neurodevelopmental disorders including autism spectrum disorder. These findings support integrating environmental exposure awareness into routine neurologic care and highlight the need for systems-level interventions, including surveillance, clinical decision support, and policy focused on emissions reduction, to address this growing and modifiable driver of neurologic disease burden.",
+      "mesh_terms": [
+        "Humans",
+        "Climate Change",
+        "Nervous System Diseases",
+        "Brain",
+        "Female",
+        "Environmental Exposure"
+      ],
+      "keywords": [],
+      "collected_at": "2026-12-02T21:55:12Z",
+      "first_seen_at": "2026-12-02T21:55:12Z",
+      "last_seen_at": "2026-12-02T21:55:12Z"
+    },
+    {
+      "id": "43122489",
+      "event_key": "pubmed:43122489",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Epidemiology of amyotrophic lateral sclerosis and exploration of potential risk factors: a nationwide nested case-control study.",
+      "authors": [
+        "Yasutaka Ihara",
+        "Noriyuki Miyaue",
+        "Masahiro Nagai"
+      ],
+      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+      "publication_date": "2026-12-02",
+      "pmid": "43122489",
+      "doi": "10.1080/21678421.2026.2769747",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43122489/",
+      "abstract": "OBJECTIVE: Population-based evidence on amyotrophic lateral sclerosis (ALS) in Japan remains limited. We aimed to estimate ALS prevalence and rates of first-recorded diagnoses and explore prediagnostic factors, including differences by sex and age.\n\nMETHODS: We used a Japanese employer-based health insurance claims database from January 2005 through April 2025. A retrospective cohort study estimated point prevalence and diagnosis rates, while a nested case-control study explored associated factors. Each case was matched with three controls by sex, age, and observable period. Multivariable conditional logistic regression used a 2-year lag for primary analyses and a 5-year lag in sensitivity analyses.\n\nRESULTS: During 105,215,475.8 person-years, 1,183 first-recorded ALS diagnoses were identified, corresponding to a rate of 1.12 per 100,000 person-years. In 2025, prevalence was 4.64 per 100,000 persons. Prevalence and diagnosis rates were higher in males, with a male-to-female prevalence ratio of 1.37 (95% CI, 1.16-1.62) and diagnosis rate ratio of 1.67 (95% CI, 1.48-1.89). Diagnosis rates increased with age, reaching 10.59 per 100,000 person-years at 70-75 years. The nested case-control analysis included 774 cases and 2,322 controls. Lower body mass index (BMI) was associated with ALS (adjusted OR per 1-kg/m2 increase, 0.96; 95% CI, 0.94-0.99), whereas depression was positively associated with ALS (adjusted OR, 1.42; 95% CI, 1.01-2.00). Findings were directionally consistent in sensitivity analyses.\n\nCONCLUSIONS: ALS prevalence increased over time, while rates of first-recorded diagnoses rose with age. Lower BMI and depression may characterize the period preceding recorded ALS diagnosis and warrant further investigation.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "body mass index",
+        "depression",
+        "epidemiology",
+        "health insurance claims"
+      ],
+      "collected_at": "2026-12-02T21:55:12Z",
+      "first_seen_at": "2026-12-02T21:55:12Z",
+      "last_seen_at": "2026-12-02T21:55:12Z"
+    },
+    {
+      "id": "43121233",
+      "event_key": "pubmed:43121233",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Amyotrophic lateral sclerosis patient perspectives on healthcare in India: the APPeal study.",
+      "authors": [
+        "Sruthi S Nair",
+        "Anmol Bhatia",
+        "Vineeth Jaison"
+      ],
+      "journal": "Neurodegenerative disease management",
+      "publication_date": "2026-12-02",
+      "pmid": "43121233",
+      "doi": "10.1080/17582024.2026.2769110",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43121233/",
+      "abstract": "BACKGROUND: ALS is a fatal neurodegenerative disease with significant socio-economic impacts. In India, challenges such as diagnostic delays, financial constraints, and limited access to assistive technologies further exacerbate the patient experience. However, there is a paucity of patient-centered data to inform healthcare planning and policy reform.\n\nOBJECTIVE: To investigate the lived experiences of ALS patients attending two tertiary care centers in India regarding diagnostic timelines, healthcare access, and financial burden.\n\nMETHODS: A multi-center, cross-sectional survey (n = 34) was conducted at two tertiary centers. The tool assessed demographics, costs of care, and assistive technology use.\n\nRESULTS: Median diagnostic delay was 7 months (range 1-24 months). Diagnostic expenses were (52.9% incurred ₹1,00,000-₹3,00,000 [1-3 lakh INR; ~USD $1,200-$3,600]; 29.4% exceeded ₹3,00,000 [>3 lakh INR; >USD $3,600]). Only 17.6% reported being employed and 55.9% lacked health insurance. While 35% had speech impairments, only 6% used speech-assisting devices. Psychosocial support was absent for 90% of patients at diagnosis.\n\nCONCLUSION: ALS patients in India face systemic barriers, including delayed diagnosis, financial cost, limited access to assistive technologies, and inadequate psychosocial support. Patient perspectives from this study suggest the need for a more responsive, equitable ALS care framework in India.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic Lateral Sclerosis",
+        "India",
+        "assistive technology",
+        "diagnostic delay",
+        "healthcare access",
+        "multidisciplinary care",
+        "patient perspectives"
+      ],
+      "collected_at": "2026-12-02T21:55:12Z",
+      "first_seen_at": "2026-12-02T21:55:12Z",
+      "last_seen_at": "2026-12-02T21:55:12Z"
+    },
+    {
+      "id": "43120381",
+      "event_key": "pubmed:43120381",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Stressors and Coping in ALS: Insights from Patient-Care Partner Dyads.",
+      "authors": [
+        "Christina L Rush",
+        "Morgan Seward",
+        "Aileen Guo",
+        "Elizabeth Lindenberger",
+        "Ana-Maria Vranceanu"
+      ],
+      "journal": "Journal of palliative medicine",
+      "publication_date": "2026-12-01",
+      "pmid": "43120381",
+      "doi": "10.1177/10966218261511419",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43120381/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative disease that impairs speech, swallowing, breathing, and muscle control. Diagnosis and disease progression can create substantial emotional distress for individuals with ALS and their care partners.\n\nOBJECTIVE: This study explored dyadic stressors and coping processes to inform future dyadic behavioral health interventions for ALS.\n\nMETHODS: Twenty dyads were recruited through the Sean M. Healey and AMG Center for ALS at Massachusetts General Hospital, USA. Eligible participants had a documented ALS diagnosis, could communicate by speech, writing, or assistive device, were English-fluent, and lived with a care partner. Exclusion criteria included another terminal illness, severe psychiatric or cognitive impairment limiting participation, or inability to use videoconferencing. After consent, participants completed a demographic survey and a 90-minute semistructured qualitative interview exploring stressors, coping, and intervention development. Data were analyzed using a hybrid deductive-inductive thematic approach guided by the Framework Method, with an iteratively developed codebook.\n\nRESULTS: Within the deductive domains of Program Structure and Program Content, three inductive themes emerged: stressors, emotional responses, and coping and illness management. Dyads described distress related to disease progression, caregiving demands, and uncertainty, along with varied emotional reactions and coping strategies.\n\nCONCLUSIONS: Findings demonstrate the emotional impact of ALS on both patients and care partners and emphasize the dyadic nature of coping. Results can inform development of a theory- and data-driven dyadic coping skills intervention to improve outcomes for individuals with ALS and their care partners.",
+      "mesh_terms": [],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "coping",
+        "dyad",
+        "qualitative",
+        "stress"
+      ],
+      "collected_at": "2026-12-02T21:55:12Z",
+      "first_seen_at": "2026-12-02T21:55:12Z",
+      "last_seen_at": "2026-12-02T21:55:12Z"
+    },
+    {
+      "id": "43119956",
+      "event_key": "pubmed:43119956",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Neuronal pentraxin 2 is reduced in the cerebrospinal fluid of patients with amyotrophic lateral sclerosis.",
+      "authors": [
+        "Nick Tilahun",
+        "Svenja Neuhoff",
+        "Markus Leo",
+        "Linda-Isabell Schmitt",
+        "Kai Christine Liebig",
+        "Stefanie Hezel",
+        "Christoph Kleinschnitz",
+        "Tim Hagenacker"
+      ],
+      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+      "publication_date": "2026-12-01",
+      "pmid": "43119956",
+      "doi": "10.1080/21678421.2026.2768180",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119956/",
+      "abstract": "OBJECTIVE: Amyotrophic lateral sclerosis (ALS) lacks disease-specific biomarkers for diagnosis and prognosis. Neuronal pentraxin 2 (NPTX2), a synaptic protein implicated in excitatory synapse integrity, has emerged as a potential biomarker in ALS. This study investigated NPTX2 levels in patients with ALS and evaluated its relationship with clinical characteristics and disease progression.\n\nMETHODS: In a prospective cohort at University Hospital Essen, NPTX2 levels were quantified by enzyme-linked immunosorbent assay in paired cerebrospinal fluid (CSF) and serum samples from ALS patients (n = 41) and in unpaired control samples (n = 21; 11 CSF and 10 serum). NPTX2 levels were analyzed in relation to clinical measures, including the Amyotrophic Lateral Sclerosis Functional Rating Scale - Revised (ALSFRS-R), ALSFRS-R slope, and phosphorylated neurofilament heavy chain (pNf-H) levels.\n\nRESULTS: CSF NPTX2 levels were reduced in ALS patients compared to controls but were not associated with disease severity or progression. In contrast, CSF pNf-H levels were higher in fast progressors and correlated with ALSFRS-R slope and disease duration. Serum NPTX2 levels correlated with age, and no independent association with ALS status was observed after adjustment. NPTX2 did not improve prediction of disease progression beyond pNf-H. Dilution experiments showed sample-dependent variability in serum and limited quantifiability in CSF.\n\nCONCLUSIONS: Reduced CSF NPTX2 levels in ALS may reflect synaptic dysfunction and support its biomarker potential. However, NPTX2 was not associated with disease progression and did not improve prognostic assessment beyond pNf-H. Longitudinal studies including disease mimics are required to clarify disease specificity and value beyond neurofilaments.",
+      "mesh_terms": [],
+      "keywords": [
+        "ALS",
+        "NPTX2",
+        "Synaptic dysfunction",
+        "neurodegenerative disease",
+        "neurofilament"
+      ],
+      "collected_at": "2026-12-02T21:55:12Z",
+      "first_seen_at": "2026-12-02T21:55:12Z",
+      "last_seen_at": "2026-12-02T21:55:12Z"
+    },
+    {
+      "id": "43119889",
+      "event_key": "pubmed:43119889",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Duropathy-related upper-limb motor syndrome (DRUMS): a unified framework for an underrecognized flail-arm ALS mimic.",
+      "authors": [
+        "V Fabry",
+        "G Bellanger",
+        "F Lerebours",
+        "B Acket",
+        "P Cintas",
+        "F Bonneville",
+        "J C Sol",
+        "C Gollion"
+      ],
+      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+      "publication_date": "2026-12-01",
+      "pmid": "43119889",
+      "doi": "10.1080/21678421.2026.2768176",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119889/",
+      "abstract": "OBJECTIVE: To characterize the clinical phenotype, diagnostic pathway, electrophysiologic, and neuroradiologic findings of an upper-limb lower motor neuron syndrome associated with a spinal longitudinal extradural cerebrospinal fluid collection (SLEC), and to propose a unified descriptive clinical-radiologic framework.\n\nMETHODS: We conducted a retrospective consecutive case series at a tertiary neuromuscular referral center. Consecutive patients with clinical and/or electrophysiologic evidence of upper-limb lower motor neuron involvement and a SLEC on spinal magnetic resonance imaging (MRI) were included. Clinical, electrophysiologic, neuroradiologic, treatment, and outcome data were collected.\n\nRESULTS: Eight men were included. Median age at onset was 54.5 years (range, 33-68), and median diagnostic delay was 30 months (range, 10-174). Weakness predominantly involved C5-C6 myotomes (6/8), was bilateral in seven and asymmetric in five. Nerve conduction studies showed preserved sensory responses and no conduction block. Needle electromyography demonstrated chronic multimyotomal cervical neurogenic changes in all patients, with active denervation in five. No patient showed clinical or electrophysiologic evidence of generalized motor neuron disease. Five patients initially received an alternative diagnosis, including amyotrophic lateral sclerosis (ALS). A dural defect was localized in all eight patients. Clinical stabilization or improvement was observed after surgical dural defect closure in patients with available follow-up.\n\nCONCLUSION: Upper-limb lower motor neuron syndromes associated with a SLEC constitute an underrecognized but treatable manifestation of spinal duropathy that should be considered in the differential diagnosis of flail-arm ALS. We propose the term duropathy-related upper-limb motor syndrome (DRUMS) as a unified descriptive framework to facilitate recognition and investigation of a dural defect.",
+      "mesh_terms": [],
+      "keywords": [
+        "Spinal duropathy",
+        "amyotrophic lateral sclerosis",
+        "brachial amyotrophy",
+        "differential diagnosis"
+      ],
+      "collected_at": "2026-12-02T21:55:12Z",
+      "first_seen_at": "2026-12-02T21:55:12Z",
+      "last_seen_at": "2026-12-02T21:55:12Z"
+    },
+    {
+      "id": "43119823",
+      "event_key": "pubmed:43119823",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Managing Pain in Amyotrophic Lateral Sclerosis Via Targeting the Endocannabinoid System.",
+      "authors": [
+        "Shannon Baptist",
+        "Mathew Geevarghese",
+        "Megha Aju Mathai",
+        "Bill S Rosen",
+        "Gregory T Carter",
+        "Travis T Denton"
+      ],
+      "journal": "Pain management nursing : official journal of the American Society of Pain Management Nurses",
+      "publication_date": "2026-12-01",
+      "pmid": "43119823",
+      "doi": "10.1016/j.pmn.2026.10.018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43119823/",
+      "abstract": "SPECIFIC CLINICAL ISSUE: Pain, including neuropathic pain, is common in patients with amyotrophic lateral sclerosis (ALS) and can substantially impair quality of life. However, ALS-specific evidence to guide pain assessment and treatment remains limited. This clinical consultation examines whether targeting the endocannabinoid system (ECS) may provide an alternative or adjunctive approach to managing neuropathic pain in patients with ALS. Current treatment options, emerging therapeutic strategies and the limitations of available evidence are discussed in the context of a clinical case.\n\nMAJOR PRACTICE RECOMMENDATIONS BASED ON BEST EVIDENCE: Pain management nurses should assess neuropathic pain symptoms, distinguish them from cramps, spasticity and immobility-related musculoskeletal pain and monitor treatment response, adverse effects and functional outcomes. Cannabinoid-based therapies may be considered through individualized, interdisciplinary discussions when conventional treatments provide inadequate relief or are poorly tolerated. However, evidence supporting their efficacy specifically for neuropathic pain in ALS remains limited. Nurses play an important role in patient education, ongoing assessment and shared decision-making regarding these emerging therapeutic approaches.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis (ALS)",
+        "Cannabinoids",
+        "Cannabis-based medicine",
+        "Endocannabinoid system (ECS)",
+        "Neuropathic pain",
+        "Pain management nursing"
+      ],
+      "collected_at": "2026-12-02T21:55:12Z",
+      "first_seen_at": "2026-12-02T21:55:12Z",
+      "last_seen_at": "2026-12-02T21:55:12Z"
+    },
+    {
+      "id": "43117623",
+      "event_key": "pubmed:43117623",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "A third independently ascertained Turkish family with the ALS2 c.4573dup allele, in trans with a canonical intron 7 splice-donor variant.",
+      "authors": [
+        "Adnan Deniz",
+        "Funda Kökali",
+        "İsmihan Merve Tekin"
+      ],
+      "journal": "Neurogenetics",
+      "publication_date": "2026-12-01",
+      "pmid": "43117623",
+      "doi": "10.1007/s10048-026-00958-4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43117623/",
+      "abstract": "Biallelic loss-of-function variants in ALS2, which encodes alsin, cause a continuum of juvenile motor neuron disorders spanning infantile-onset ascending hereditary spastic paralysis, juvenile primary lateral sclerosis and juvenile amyotrophic lateral sclerosis. Most reported patients are homozygous and consanguineous. We report an 18-month-old girl, the only child of healthy non-consanguineous Turkish parents, who presented with progressive lower-limb spasticity and toe-walking, with normal upper limbs, preserved cognition and no lower motor neuron signs. A 64-gene hereditary spastic paraplegia panel, which did not include ALS2, was non-informative. Exome sequencing of the proband identified compound heterozygous ALS2 variants (NM_020919.4), with parental origin established by targeted Sanger sequencing: the paternally inherited c.4573dup, p.(Val1525Glyfs*17), classified as pathogenic, and the maternally inherited c.1737+1G>A at the exon 7/intron 7 junction, classified as likely pathogenic because the transcript it produces is undetermined. The paternal allele has been reported twice before, both times homozygous and in Turkish families; ours is the third independently ascertained Turkish family and the first in which it is carried in trans with a second variant. This recurrence is compatible with a founder allele, but the haplotype data needed to test it are not available. We also compare our patient with all twelve published compound heterozygous ALS2 families.",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Turkey",
+        "Pedigree",
+        "Introns",
+        "Alleles",
+        "Guanine Nucleotide Exchange Factors",
+        "Infant",
+        "Amyotrophic Lateral Sclerosis",
+        "RNA Splice Sites",
+        "Spastic Paraplegia, Hereditary"
+      ],
+      "keywords": [
+        "ALS2",
+        "Alsin",
+        "Compound heterozygosity",
+        "Exome sequencing",
+        "Founder allele",
+        "Splice-donor variant"
+      ],
+      "collected_at": "2026-12-02T21:55:12Z",
+      "first_seen_at": "2026-12-02T21:55:12Z",
+      "last_seen_at": "2026-12-02T21:55:12Z"
+    },
     {
       "id": "43108579",
       "event_key": "pubmed:43108579",
@@ -66,7 +448,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43106181",
@@ -385,7 +767,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43113298",
@@ -419,7 +801,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43112548",
@@ -453,7 +835,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43112173",
@@ -479,7 +861,7 @@
       "keywords": [],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43109361",
@@ -503,7 +885,7 @@
       "keywords": [],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43109346",
@@ -538,7 +920,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43110317",
@@ -573,7 +955,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43108604",
@@ -611,7 +993,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43111012",
@@ -641,7 +1023,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43110820",
@@ -691,7 +1073,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43104715",
@@ -1603,7 +1985,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43066866",
@@ -2774,7 +3156,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "43038882",
@@ -12592,7 +12974,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "42999280",
@@ -21753,7 +22135,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-01T16:29:38Z"
+      "last_seen_at": "2026-12-02T21:55:12Z"
     },
     {
       "id": "42864345",
