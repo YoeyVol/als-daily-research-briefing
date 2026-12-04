@@ -1,17 +1,16 @@
 {
-  "updated_at": "2026-12-02T21:55:13Z",
+  "updated_at": "2026-12-04T01:22:15Z",
   "new_keys": [
-    "pubmed:43122568",
-    "pubmed:43122489",
-    "pubmed:43121233",
-    "pubmed:43122800",
-    "pubmed:43120690",
-    "pubmed:43120682",
-    "pubmed:43120381",
-    "pubmed:43119956",
-    "pubmed:43119889",
-    "pubmed:43119823",
-    "pubmed:43117623"
+    "pubmed:43131498",
+    "pubmed:43131458",
+    "pubmed:43126216",
+    "pubmed:43126131",
+    "pubmed:43123409",
+    "pubmed:43129556",
+    "pubmed:43129058",
+    "pubmed:43124613",
+    "pubmed:43124233",
+    "pubmed:43127488"
   ],
   "items": [
     {
@@ -65,7 +64,54 @@
       ],
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
+    },
+    {
+      "id": "43131498",
+      "event_key": "pubmed:43131498",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Expanding Access to Genetic Diagnosis in Amyotrophic Lateral Sclerosis in the Age of Gene-Targeted Therapy.",
+      "authors": [
+        "Jennifer Roggenbuck",
+        "Juan Peng",
+        "Laynie Dratch"
+      ],
+      "journal": "Neurology. Clinical practice",
+      "publication_date": "2026-12-03",
+      "pmid": "43131498",
+      "doi": "10.1212/CPJ.0000000000200692",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131498/",
+      "abstract": "BACKGROUND AND OBJECTIVES: We aimed to determine the proportion of people with amyotrophic lateral sclerosis (ALS) who had genetic testing and counseling in a nationwide sample and identify factors associated with testing completion.\n\nMETHODS: Adults with ALS were recruited from the US Centers for Disease Control and Prevention National ALS Registry for an online survey.\n\nRESULTS: Most respondents (250/309, 80.9%) reported completing genetic testing; 32.0% reported meeting with a genetic counselor. Those who met with a genetic counselor were significantly more likely to have testing, as were those with a more recent diagnosis. Genetic testing and counseling completion did not differ significantly by family history or by rural, suburban, or urban location.\n\nDISCUSSION: Our finding that most people with ALS in a nationwide survey have completed genetic testing represents a major shift in clinical practice in a relatively short time frame. Several important milestones, culminating in the approval of a gene targeted therapy and publication of genetic testing guidelines, likely contributed to this rapid shift. We explore these developments and implications for the successful application of genetic testing in other genetically heterogenous neurologic diseases.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-04T01:22:14Z",
+      "first_seen_at": "2026-12-04T01:22:14Z",
+      "last_seen_at": "2026-12-04T01:22:14Z"
+    },
+    {
+      "id": "43131458",
+      "event_key": "pubmed:43131458",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Teaching NeuroImage: Wine Glass Sign on Brain MRI in Amyotrophic Lateral Sclerosis.",
+      "authors": [
+        "Shang-Ching Joy Tang",
+        "Yi-Chung Lee"
+      ],
+      "journal": "Neurology",
+      "publication_date": "2026-12-03",
+      "pmid": "43131458",
+      "doi": "10.1212/WNL.0000000000218868",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43131458/",
+      "abstract": "",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-04T01:22:14Z",
+      "first_seen_at": "2026-12-04T01:22:14Z",
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43120690",
@@ -87,7 +133,7 @@
       "keywords": [],
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43120682",
@@ -128,7 +174,115 @@
       ],
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
+    },
+    {
+      "id": "43126216",
+      "event_key": "pubmed:43126216",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Lipid metabolic dysregulation in amyotrophic lateral sclerosis: mechanisms, biomarkers, and therapeutic opportunities.",
+      "authors": [
+        "Jingxiu Huang",
+        "Mingkang Liu",
+        "Jiancheng Tang",
+        "Yingli Zhu"
+      ],
+      "journal": "Ageing research reviews",
+      "publication_date": "2026-12-02",
+      "pmid": "43126216",
+      "doi": "10.1016/j.arr.2026.103463",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126216/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disorder characterized by the progressive loss of upper and lower motor neurons. Despite extensive efforts to elucidate its molecular basis, effective disease-modifying therapies remain limited, highlighting a persistent translational gap. Although ALS pathogenesis involves diverse cellular disturbances, including impaired proteostasis, mitochondrial dysfunction, neuroinflammation, and altered inter-organelle communication, the mechanisms that coordinate these processes at a systems level remain incompletely understood. Accumulating evidence suggests that dysregulation of lipid metabolism is a recurrent feature of ALS pathology, with potential links to alterations in energy homeostasis, membrane composition, and inter-organelle communication. Advances in lipidomics have revealed recurring, but not uniform, lipid patterns across patient-derived biofluids, post-mortem tissues, experimental animal models, and human pluripotent stem cell (hPSC)-based systems. Collectively, these findings suggest that the contribution of lipid dysregulation to ALS pathogenesis remains uncertain, as many observations are correlative and require further mechanistic validation. In this Review, we integrate evidence from human clinical samples, experimental models, and hPSC-derived systems to provide a cross-level synthesis of lipid metabolic alterations in ALS. We summarize recurrent and divergent lipid alterations across biological compartments and examine how disrupted lipid homeostasis may interact with mitochondrial dysfunction, oxidative stress, neuroinflammation, impaired proteostasis, and dysregulated mitochondria-associated membranes. Finally, we discuss the potential translational implications of lipid dysregulation, including opportunities for biomarker discovery, disease stratification, and the identification of lipid-associated pathways that warrant further investigation as therapeutic targets.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Glycerophospholipids",
+        "Lipid metabolism dysregulation",
+        "Lipidomics",
+        "Mitochondria-associated membranes",
+        "Sphingolipids"
+      ],
+      "collected_at": "2026-12-04T01:22:14Z",
+      "first_seen_at": "2026-12-04T01:22:14Z",
+      "last_seen_at": "2026-12-04T01:22:14Z"
+    },
+    {
+      "id": "43126131",
+      "event_key": "pubmed:43126131",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "TDP43 dysfunction and mitochondrial ATAD3A loss form a neurodegenerative feedback loop in amyotrophic lateral sclerosis.",
+      "authors": [
+        "Rihua Wang",
+        "Cassandra Barone",
+        "Sarah Cooke",
+        "Di Hu",
+        "Evan J Wang",
+        "Quanqiu Wang",
+        "Rong Xu",
+        "Xiaoyan Sun",
+        "Rodolfo S Ferreira",
+        "Qiuye Li",
+        "Helen C Miranda",
+        "Witold K Surewicz",
+        "Sami J Barmada",
+        "Andrew A Pieper",
+        "Xin Qi"
+      ],
+      "journal": "Neuron",
+      "publication_date": "2026-12-02",
+      "pmid": "43126131",
+      "doi": "10.1016/j.neuron.2026.11.002",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43126131/",
+      "abstract": "TDP43 pathology and mitochondrial dysfunction are hallmarks of amyotrophic lateral sclerosis (ALS), but their mechanistic relationship remains unclear. Here, we uncover a noncanonical feedback loop between TDP43 and mitochondrial protein ATPase family AAA domain-containing 3A (ATAD3A), which drives mitochondrial dysfunction and neuroinflammation in ALS, leading to neuronal death. Pathological TDP43 accumulation destabilizes ATAD3A mRNA, reducing ATAD3A and causing mitochondrial disruption and mitochondrial DNA release. This intensifies TDP43 aggregation and activates the cGAS-STING signaling, escalating neuronal death. We report reduced ATAD3A in human ALS motor neurons and demonstrate that ATAD3A deficiency in neurons accelerates TDP43 cytoplasmic accumulation and ALS-like symptoms in mice. Restoring ATAD3A in ALS mice alleviates TDP43 pathology, neuroinflammation, neurodegeneration, and motor deficits, and restoring ATAD3A in human iPSC-derived motor neurons with TARDBP mutations enhances their function. Thus, we identify an ATAD3A-TDP43 axis as a promising therapeutic target in ALS.",
+      "mesh_terms": [],
+      "keywords": [
+        "ATAD3A",
+        "TDP43",
+        "amyotrophic lateral sclerosis",
+        "cGAS-STING",
+        "mitochondria",
+        "motor neurons",
+        "protein aggregation"
+      ],
+      "collected_at": "2026-12-04T01:22:14Z",
+      "first_seen_at": "2026-12-04T01:22:14Z",
+      "last_seen_at": "2026-12-04T01:22:14Z"
+    },
+    {
+      "id": "43123409",
+      "event_key": "pubmed:43123409",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "AFTG-Net: A Deep Attention-Based Fusion Framework of Topological and Gradient Features for Pathological Image Analysis.",
+      "authors": [
+        "Taymaz Akan",
+        "Sait Alp",
+        "Richa Aishwarya",
+        "Md Shenuarin Bhuiyan",
+        "Fatih Gelir",
+        "Mohammad Alfrad Nobel Bhuiyan"
+      ],
+      "journal": "Journal of imaging informatics in medicine",
+      "publication_date": "2026-12-02",
+      "pmid": "43123409",
+      "doi": "10.1007/s10278-026-02585-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43123409/",
+      "abstract": "Skeletal muscle pathology is characterized by structural abnormalities in sarcomeres, an increase in central nuclei, and alterations in the cross-sectional area of myofibers. In order to classify amyotrophic lateral sclerosis (ALS), diabetes, and healthy controls, pathologists examine the changes in myofiber size using wheat germ agglutinin (WGA)-stained histopathological images of various skeletal muscles (quadriceps, gastrocnemius, tibialis anterior, extensor digitorum longus, and soleus). Histological image analysis of skeletal muscle pathology is a time-consuming process that is dependent on inter- and intrauser variability, which can impact the consistency and accuracy of the diagnosis. Conventional techniques like ImageJ-based tools are time-consuming and produce varying outcomes due to their manual cell counting, segmentation, and thresholding. This study introduces AFTG-Net, an attention-based machine learning framework that classifies skeletal muscle histopathological images using complementary geometric and topological descriptors. The model uses globally structural information from topological data analysis (TDA) based on persistent homology and local edge and texture patterns from the histogram of oriented gradients. The two descriptors are scaled by a per-sample weight, concatenated, and passed to an attention-based classifier. This integration enables the model to effectively distinguish pathological changes associated with amyotrophic lateral sclerosis (ALS) and type I diabetes from healthy muscle tissue. We conducted comprehensive comparisons with various state-of-the-art and baseline methods, such as traditional feature-based and deep learning models. We assessed all models by analyzing WGA-stained skeletal muscle images from wild-type and disease models (G93A*SOD1 for ALS and Akita for type 1 diabetes). Under image-level stratified cross-validation, AFTG-Net achieved 92% accuracy in distinguishing diseased from healthy muscle images and 90% accuracy in the three-class task, exceeding all traditional feature-based models evaluated, whereas the best deep learning baseline (InceptionV3) achieved 96% and 94%, respectively. Because images from the same animal could appear in both training and validation folds, these estimates are expected to be optimistic, and subject-level validation is required.",
+      "mesh_terms": [],
+      "keywords": [
+        "Feature fusion",
+        "Histogram of oriented gradients",
+        "Muscle disease diagnosis",
+        "Topological data analysis"
+      ],
+      "collected_at": "2026-12-04T01:22:14Z",
+      "first_seen_at": "2026-12-04T01:22:14Z",
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43122800",
@@ -158,7 +312,7 @@
       "keywords": [],
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43122489",
@@ -188,7 +342,7 @@
       ],
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43121233",
@@ -220,7 +374,7 @@
       ],
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43120381",
@@ -252,7 +406,7 @@
       ],
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43119956",
@@ -287,7 +441,7 @@
       ],
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43119889",
@@ -321,7 +475,7 @@
       ],
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43119823",
@@ -355,7 +509,7 @@
       ],
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43117623",
@@ -398,7 +552,7 @@
       ],
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43108579",
@@ -448,7 +602,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43106181",
@@ -767,7 +921,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43113298",
@@ -801,7 +955,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43112548",
@@ -835,7 +989,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43112173",
@@ -861,7 +1015,7 @@
       "keywords": [],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43109361",
@@ -885,7 +1039,7 @@
       "keywords": [],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43109346",
@@ -920,7 +1074,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43110317",
@@ -955,7 +1109,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43108604",
@@ -993,7 +1147,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43111012",
@@ -1023,7 +1177,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43110820",
@@ -1073,7 +1227,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43104715",
@@ -1985,7 +2139,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43066866",
@@ -2552,6 +2706,71 @@
       "collected_at": "2026-11-19T07:47:34Z",
       "first_seen_at": "2026-11-19T07:47:34Z",
       "last_seen_at": "2026-11-21T07:37:10Z"
+    },
+    {
+      "id": "43129556",
+      "event_key": "pubmed:43129556",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Brain-computer interfaces and neuromodulation in neurodegenerative disorders: What constitutes clinical benefit?",
+      "authors": [
+        "Hui Huang",
+        "Chao Wang",
+        "Liming Zhang",
+        "Kenji Karako"
+      ],
+      "journal": "Intractable & rare diseases research",
+      "publication_date": "2026-11-18",
+      "pmid": "43129556",
+      "doi": "10.5582/irdr.2026.01076",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129556/",
+      "abstract": "Advances in neural recording and stimulation are creating opportunities to aid everyday functioning in people with neurodegenerative disorders. This Perspective examines how the clinical value of brain-computer interfaces and neuromodulation should be judged across interventions with different therapeutic goals and levels of evidence. Parkinson's disease, amyotrophic lateral sclerosis, and Alzheimer's disease provide contrasting settings for motor symptom control, assistive communication, and preservation of cognition. The studies considered range from adaptive stimulation in clinical use and sustained communication in selected individuals to exploratory interventions in cognitive impairment. Clinical evaluation should establish the safety and reliability of these systems and determine whether they improve activities that matter to patients, such as spontaneous conversation or walking without assistance. Follow-up should determine whether these functional benefits are sustained under the conditions of everyday life. Device management, caregiver time, and access to continuing technical and clinical support form part of that assessment, particularly as disability progresses. Claims of disease modification require controlled longitudinal evidence of an altered disease course. Clinical studies should therefore define the intended functional benefit and assess who benefits, for how long, and with what continuing demands on patients, families and health services.",
+      "mesh_terms": [],
+      "keywords": [
+        "adaptive deep brain stimulation",
+        "amyotrophic lateral sclerosis",
+        "assistive communication",
+        "cognitive impairment",
+        "patient-centered outcomes"
+      ],
+      "collected_at": "2026-12-04T01:22:14Z",
+      "first_seen_at": "2026-12-04T01:22:14Z",
+      "last_seen_at": "2026-12-04T01:22:14Z"
+    },
+    {
+      "id": "43129058",
+      "event_key": "pubmed:43129058",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Psychological experiences and information needs of patients awaiting eligibility assessment for an implantable brain-computer interface in a clinical trial: a qualitative study.",
+      "authors": [
+        "Xiaohui Kang",
+        "Huixin Zhang",
+        "Tingting Zhang",
+        "Yue Qin",
+        "Hong Li"
+      ],
+      "journal": "Frontiers in human neuroscience",
+      "publication_date": "2026-11-18",
+      "pmid": "43129058",
+      "doi": "10.3389/fnhum.2026.1965618",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43129058/",
+      "abstract": "OBJECTIVE: To explore the psychological experiences and information needs of patients awaiting eligibility assessment for an implantable brain-computer interface (BCI) and to provide a basis for developing targeted nursing interventions and health education strategies.\n\nMETHODS: A descriptive phenomenological study analysed with Colaizzi (1978) seven-step method was conducted from March to May 2026 at a tertiary hospital in Beijing. Using purposive sampling, 12 patients awaiting eligibility assessment for an implantable brain-computer interface were recruited: 10 men and 2 women aged 35-60 years, with motor impairment attributable to stroke (n = 7), spinal cord injury (n = 3), amyotrophic lateral sclerosis (n = 1), or hyperphenylalaninemia (n = 1). Semistructured, in-depth individual interviews were conducted, audio-recorded, transcribed verbatim in Mandarin, and analysed on the Chinese transcripts. Trustworthiness was addressed through reflexive bracketing, independent coding by two researchers with team-based resolution of discrepancies, an audit trail of analytic decisions, member checking, and reporting guided by the Consolidated Criteria for Reporting Qualitative Research (COREQ).\n\nRESULTS: The essential structure of the experience was a state of \"suspended anticipation\": participants anchored their hopes for a better future in a technology they could not fully understand while simultaneously confronting the possibility that they would never reach it. Five interrelated themes described constituents of this experience: (1) positive expectations regarding treatment; (2) multifaceted concerns; (3) concurrent physical and psychological distress; (4) information gaps and unmet informational needs; and (5) coping responses and support needs. Hope and fear coexisted within the same participants rather than alternating between them.\n\nCONCLUSION: Patients awaiting BCI eligibility assessment experienced a complex interplay of hope and anxiety, persistent physical and psychological distress, and resilience. They also reported limited access to reliable information, misconceptions regarding the eligibility assessment and treatment process, and diverse support needs. A coordinated support system integrating psychological care, tailored health education, ongoing follow-up, and family involvement may improve patients' well-being, care experience, and engagement with the assessment and rehabilitation process.",
+      "mesh_terms": [],
+      "keywords": [
+        "brain–computer interface",
+        "eligibility assessment",
+        "implantable neural device",
+        "informed consent",
+        "patient experience",
+        "phenomenology",
+        "qualitative research"
+      ],
+      "collected_at": "2026-12-04T01:22:14Z",
+      "first_seen_at": "2026-12-04T01:22:14Z",
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43093769",
@@ -3156,7 +3375,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43038882",
@@ -5134,6 +5353,34 @@
       "last_seen_at": "2026-11-13T07:05:23Z"
     },
     {
+      "id": "43124613",
+      "event_key": "pubmed:43124613",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Structural Insights into the Coaggregation Mechanism of TTR and TDP.",
+      "authors": [
+        "Xiaoyu Li",
+        "Yuanming Cao",
+        "Keqing Zhan",
+        "Yanyan Zhu",
+        "Qingjie Zhao",
+        "Yujie Chen",
+        "Huiyu Li"
+      ],
+      "journal": "Journal of chemical information and modeling",
+      "publication_date": "2026-11-09",
+      "pmid": "43124613",
+      "doi": "10.1021/acs.jcim.6c02386",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124613/",
+      "abstract": "The self-aggregation of TTR and TDP proteins is closely associated with the treatment of TDP-43 proteinopathies. Recent experimental evidence suggests that TTR and TDP-43 can coaggregate in the cytoplasm of Amyotrophic lateral sclerosis (ALS) patients and disease models. However, their coaggregation molecular mechanisms are unknown. Herein, we investigated the conformational ensembles of TTR, TDP, and TTR-TDP systems, respectively, employing all-atom replica exchange molecular dynamics (REMD), molecular dynamics (MD), and coarse grain (CG) MD simulation methods. Analyses reveal that TTR-TDP heterohexamer can assemble into closed/open β-barrel structures, but TTR/TDP homohexamer can form bilayer structures, implying the distinct coaggregation property of the TTR-TDP heterohexamer. Compared to TTR/TDP systems, the TTR-TDP system has a higher β-sheet content, longer β-strands and larger β-sheets, suggesting the stronger coaggregation ability of the TTR-TDP heterohexamer. Further analyses reveal that the hydrophobic interactions play the pivotal role in driving the coaggregation of TTR and TDP. These findings may provide a deeper understanding of the pathogenesis of related amyloid diseases and prove the development of novel therapeutic strategies.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-04T01:22:14Z",
+      "first_seen_at": "2026-12-04T01:22:14Z",
+      "last_seen_at": "2026-12-04T01:22:14Z"
+    },
+    {
       "id": "43082591",
       "event_key": "pubmed:43082591",
       "source_id": "pubmed",
@@ -5843,6 +6090,29 @@
       "collected_at": "2026-11-07T06:27:20Z",
       "first_seen_at": "2026-11-07T06:27:20Z",
       "last_seen_at": "2026-11-09T07:02:08Z"
+    },
+    {
+      "id": "43124233",
+      "event_key": "pubmed:43124233",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Protonation-Coupled Rewiring of the Hydrogen-Bond Network Underlies Allosteric Dysfunction in the ALS-Linked K76E Mutant of Cyclophilin A.",
+      "authors": [
+        "Sutanu Mukhopadhyay",
+        "Suman Chakrabarty"
+      ],
+      "journal": "The journal of physical chemistry. B",
+      "publication_date": "2026-11-04",
+      "pmid": "43124233",
+      "doi": "10.1021/acs.jpcb.6c03685",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43124233/",
+      "abstract": "The recently discovered K76E mutation in cyclophilin A (PPIA) is associated with amyotrophic lateral sclerosis (ALS), yet the atomic-level mechanism driving its dysfunction remains elusive. Using constant pH molecular dynamics (CpHMD) simulations, we find that the distal K76E substitution is accompanied by changes in the protonation states of key histidine residues and in their local conformational environment. Because these protonation populations derive from a single 100 ns CpHMD trajectory per system, they may be sensitive to limited conformational sampling, and we treat them as provisional assignments rather than as converged equilibrium properties. In microsecond-scale fixed-charge simulations with these assignments, the hydrogen-bonding network around the active site is reorganized and the occupancy of contacts near the catalytic site is altered. The catalytic gatekeeper loops become more flexible and the correlation-based communication pathway linking the mutation site to the catalytic center is altered, without large-scale structural change. Our results suggest that coupled protonation-conformational changes, rather than direct active-site disruption, may contribute to the reduced activity of the K76E variant, underscoring the often-overlooked role of variable protonation states in disease-associated mutations; establishing this mechanism will require more extensive CpHMD sampling.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-04T01:22:14Z",
+      "first_seen_at": "2026-12-04T01:22:14Z",
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "43097758",
@@ -12974,7 +13244,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "42999280",
@@ -21598,6 +21868,45 @@
       "keywords": []
     },
     {
+      "id": "43127488",
+      "event_key": "pubmed:43127488",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Facing inevitable decline: a systematic review and thematic synthesis of progression-related fears in amyotrophic lateral sclerosis.",
+      "authors": [
+        "Tong Wu",
+        "Xueying Yao",
+        "Jingying Gu",
+        "Pei Li",
+        "Yanjun Mao"
+      ],
+      "journal": "BMC palliative care",
+      "publication_date": "2026-09-14",
+      "pmid": "43127488",
+      "doi": "10.1186/s12904-026-02330-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43127488/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis (ALS) is characterised by inevitable and continuous deterioration, yet the psychological experience of anticipating future decline has not been systematically synthesised. Although qualitative studies have described loss, uncertainty, and adaptation in ALS, how these experiences reflect progression-related fears and their implications for palliative care remain unclear.\n\nMETHODS: Eight electronic databases were searched from inception to 20 May 2026. Qualitative and mixed-methods studies reporting progression-related fears among people with ALS were eligible. Two reviewers independently screened records. Included studies were appraised using the Critical Appraisal Skills Programme Qualitative Studies Checklist and integrated using thematic synthesis.\n\nRESULTS: Seventeen studies involving 285 people with ALS were included. Three themes comprising nine subthemes were identified. Future-oriented fears of inevitable loss in ALS progression captured fears of functional decline, loss of control, dependence, becoming a burden, and uncertainty about dying. Present disruptions to self, relationships and personhood reflected embodied changes, altered roles, relational burden, and threats to dignity and self-worth. Preserving agency while preparing for further decline described patients' efforts to maintain control through adaptation, family and healthcare support, and meaning reconstruction.\n\nCONCLUSION: Progression-related fears in ALS extend beyond anticipated deterioration and are embedded in changing experiences of self, relationships and everyday life. Recognising progression-related fears may help multidisciplinary teams identify concerns that are not fully captured by conventional symptom assessment, particularly during transitions involving loss of communication, increasing dependence, and end-of-life decision-making.",
+      "mesh_terms": [
+        "Humans",
+        "Amyotrophic Lateral Sclerosis",
+        "Disease Progression",
+        "Fear",
+        "Adaptation, Psychological",
+        "Qualitative Research"
+      ],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Fear of progression",
+        "Meaning reconstruction",
+        "Motor neurone disease",
+        "Psychological adaptation"
+      ],
+      "collected_at": "2026-12-04T01:22:14Z",
+      "first_seen_at": "2026-12-04T01:22:14Z",
+      "last_seen_at": "2026-12-04T01:22:14Z"
+    },
+    {
       "id": "42779744",
       "event_key": "pubmed:42779744",
       "source_id": "pubmed",
@@ -22135,7 +22444,7 @@
       ],
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
-      "last_seen_at": "2026-12-02T21:55:12Z"
+      "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
       "id": "42864345",

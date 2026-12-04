@@ -1,12 +1,82 @@
 {
-  "updated_at": "2026-12-02T21:55:13Z",
+  "updated_at": "2026-12-04T01:22:15Z",
   "new_keys": [
-    "clinicaltrials:NCT05039099:2026-12-02",
-    "clinicaltrials:NCT06441448:2026-12-02",
-    "clinicaltrials:NCT06820008:2026-12-02",
-    "clinicaltrials:NCT04363684:2026-12-02"
+    "clinicaltrials:NCT04562831:2026-12-03",
+    "clinicaltrials:NCT07660614:2026-12-03",
+    "clinicaltrials:NCT07479017:2026-12-03"
   ],
   "items": [
+    {
+      "id": "NCT07660614",
+      "event_key": "clinicaltrials:NCT07660614:2026-12-03",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07660614",
+      "title": "A Study of LTX-002 in Adult Participants With Amyotrophic Lateral Sclerosis",
+      "sponsor": "Leal Therapeutics, Inc",
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Drug: LTX-002",
+        "Other: Placebo (aCSF)"
+      ],
+      "start_date": "2026-04-29",
+      "last_update_date": "2026-12-03",
+      "url": "https://clinicaltrials.gov/study/NCT07660614",
+      "collected_at": "2026-12-04T01:22:15Z",
+      "first_seen_at": "2026-12-04T01:22:15Z",
+      "last_seen_at": "2026-12-04T01:22:15Z"
+    },
+    {
+      "id": "NCT07479017",
+      "event_key": "clinicaltrials:NCT07479017:2026-12-03",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07479017",
+      "title": "Characterization of Platelet Molecular Profiles in ALS for the Identification of Specific Diagnostic Biomarkers - A Pilot Study",
+      "sponsor": "University Hospital, Tours",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "NOT_YET_RECRUITING",
+      "intervention": [
+        "Not provided"
+      ],
+      "start_date": "2027-03",
+      "last_update_date": "2026-12-03",
+      "url": "https://clinicaltrials.gov/study/NCT07479017",
+      "collected_at": "2026-12-04T01:22:15Z",
+      "first_seen_at": "2026-12-04T01:22:15Z",
+      "last_seen_at": "2026-12-04T01:22:15Z"
+    },
+    {
+      "id": "NCT04562831",
+      "event_key": "clinicaltrials:NCT04562831:2026-12-03",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT04562831",
+      "title": "The NO-ALS Study: A Trial of Nicotinamide/Pterostilbene Supplement in ALS.",
+      "sponsor": "Haukeland University Hospital",
+      "phase": [
+        "NA"
+      ],
+      "recruitment_status": "ACTIVE_NOT_RECRUITING",
+      "intervention": [
+        "Dietary_Supplement: EH301 (Nicotinamide Riboside/Pterostilbene)"
+      ],
+      "start_date": "2020-10-07",
+      "last_update_date": "2026-12-03",
+      "url": "https://clinicaltrials.gov/study/NCT04562831",
+      "collected_at": "2026-12-04T01:22:15Z",
+      "first_seen_at": "2026-10-06T06:44:30Z",
+      "last_seen_at": "2026-12-04T01:22:15Z"
+    },
     {
       "id": "NCT06820008",
       "event_key": "clinicaltrials:NCT06820008:2026-12-02",
@@ -28,7 +98,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06820008",
       "collected_at": "2026-12-02T21:55:13Z",
       "first_seen_at": "2026-12-02T21:55:13Z",
-      "last_seen_at": "2026-12-02T21:55:13Z"
+      "last_seen_at": "2026-12-04T01:22:15Z"
     },
     {
       "id": "NCT06441448",
@@ -51,7 +121,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06441448",
       "collected_at": "2026-12-02T21:55:13Z",
       "first_seen_at": "2026-12-02T21:55:13Z",
-      "last_seen_at": "2026-12-02T21:55:13Z"
+      "last_seen_at": "2026-12-04T01:22:15Z"
     },
     {
       "id": "NCT05039099",
@@ -75,7 +145,7 @@
       "url": "https://clinicaltrials.gov/study/NCT05039099",
       "collected_at": "2026-12-02T21:55:13Z",
       "first_seen_at": "2026-10-01T06:24:06Z",
-      "last_seen_at": "2026-12-02T21:55:13Z"
+      "last_seen_at": "2026-12-04T01:22:15Z"
     },
     {
       "id": "NCT04363684",
@@ -98,7 +168,7 @@
       "url": "https://clinicaltrials.gov/study/NCT04363684",
       "collected_at": "2026-12-02T21:55:13Z",
       "first_seen_at": "2026-10-08T06:31:38Z",
-      "last_seen_at": "2026-12-02T21:55:13Z"
+      "last_seen_at": "2026-12-04T01:22:15Z"
     },
     {
       "id": "NCT07572838",
@@ -121,7 +191,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07572838",
       "collected_at": "2026-12-01T16:29:39Z",
       "first_seen_at": "2026-11-06T07:12:53Z",
-      "last_seen_at": "2026-12-02T21:55:13Z"
+      "last_seen_at": "2026-12-04T01:22:15Z"
     },
     {
       "id": "NCT07142291",
@@ -147,7 +217,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07142291",
       "collected_at": "2026-12-01T16:29:39Z",
       "first_seen_at": "2026-12-01T16:29:39Z",
-      "last_seen_at": "2026-12-02T21:55:13Z"
+      "last_seen_at": "2026-12-04T01:22:15Z"
     },
     {
       "id": "NCT06596746",
@@ -170,7 +240,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06596746",
       "collected_at": "2026-12-01T16:29:39Z",
       "first_seen_at": "2026-12-01T16:29:39Z",
-      "last_seen_at": "2026-12-02T21:55:13Z"
+      "last_seen_at": "2026-12-04T01:22:15Z"
     },
     {
       "id": "NCT06219759",
@@ -193,7 +263,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06219759",
       "collected_at": "2026-12-01T16:29:39Z",
       "first_seen_at": "2026-12-01T16:29:39Z",
-      "last_seen_at": "2026-12-02T21:55:13Z"
+      "last_seen_at": "2026-12-04T01:22:15Z"
     },
     {
       "id": "NCT07865260",
@@ -2150,29 +2220,6 @@
       "collected_at": "2026-10-07T06:20:13Z",
       "first_seen_at": "2026-10-07T06:20:13Z",
       "last_seen_at": "2026-10-09T06:32:43Z"
-    },
-    {
-      "id": "NCT04562831",
-      "event_key": "clinicaltrials:NCT04562831:2026-10-05",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT04562831",
-      "title": "The NO-ALS Study: A Trial of Nicotinamide/Pterostilbene Supplement in ALS.",
-      "sponsor": "Haukeland University Hospital",
-      "phase": [
-        "NA"
-      ],
-      "recruitment_status": "ACTIVE_NOT_RECRUITING",
-      "intervention": [
-        "Dietary_Supplement: EH301 (Nicotinamide Riboside/Pterostilbene)"
-      ],
-      "start_date": "2020-10-07",
-      "last_update_date": "2026-10-05",
-      "url": "https://clinicaltrials.gov/study/NCT04562831",
-      "collected_at": "2026-10-06T06:44:30Z",
-      "first_seen_at": "2026-10-06T06:44:30Z",
-      "last_seen_at": "2026-10-08T06:31:38Z"
     },
     {
       "id": "NCT03081338",
