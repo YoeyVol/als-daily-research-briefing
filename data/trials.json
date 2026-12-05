@@ -1,11 +1,57 @@
 {
-  "updated_at": "2026-12-04T01:22:15Z",
+  "updated_at": "2026-12-05T08:15:40Z",
   "new_keys": [
-    "clinicaltrials:NCT04562831:2026-12-03",
-    "clinicaltrials:NCT07660614:2026-12-03",
-    "clinicaltrials:NCT07479017:2026-12-03"
+    "clinicaltrials:NCT07571174:2026-12-04",
+    "clinicaltrials:NCT06643481:2026-12-04"
   ],
   "items": [
+    {
+      "id": "NCT07571174",
+      "event_key": "clinicaltrials:NCT07571174:2026-12-04",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07571174",
+      "title": "A Substudy of LY4256984 in Participants With Sporadic Amyotrophic Lateral Sclerosis",
+      "sponsor": "Eli Lilly and Company",
+      "phase": [
+        "PHASE1"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Drug: LY4256984"
+      ],
+      "start_date": "2026-05-14",
+      "last_update_date": "2026-12-04",
+      "url": "https://clinicaltrials.gov/study/NCT07571174",
+      "collected_at": "2026-12-05T08:15:40Z",
+      "first_seen_at": "2026-09-23T05:02:12Z",
+      "last_seen_at": "2026-12-05T08:15:40Z"
+    },
+    {
+      "id": "NCT06643481",
+      "event_key": "clinicaltrials:NCT06643481:2026-12-04",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT06643481",
+      "title": "A Clinical Trial to Learn About the Effects of VHB937 in People With Amyotrophic Lateral Sclerosis (ALS)",
+      "sponsor": "Novartis Pharmaceuticals",
+      "phase": [
+        "PHASE2"
+      ],
+      "recruitment_status": "TERMINATED",
+      "intervention": [
+        "Biological: VHB937",
+        "Other: Placebo"
+      ],
+      "start_date": "2024-10-17",
+      "last_update_date": "2026-12-04",
+      "url": "https://clinicaltrials.gov/study/NCT06643481",
+      "collected_at": "2026-12-05T08:15:40Z",
+      "first_seen_at": "2026-12-05T08:15:40Z",
+      "last_seen_at": "2026-12-05T08:15:40Z"
+    },
     {
       "id": "NCT07660614",
       "event_key": "clinicaltrials:NCT07660614:2026-12-03",
@@ -29,7 +75,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07660614",
       "collected_at": "2026-12-04T01:22:15Z",
       "first_seen_at": "2026-12-04T01:22:15Z",
-      "last_seen_at": "2026-12-04T01:22:15Z"
+      "last_seen_at": "2026-12-05T08:15:40Z"
     },
     {
       "id": "NCT07479017",
@@ -52,7 +98,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07479017",
       "collected_at": "2026-12-04T01:22:15Z",
       "first_seen_at": "2026-12-04T01:22:15Z",
-      "last_seen_at": "2026-12-04T01:22:15Z"
+      "last_seen_at": "2026-12-05T08:15:40Z"
     },
     {
       "id": "NCT04562831",
@@ -75,7 +121,7 @@
       "url": "https://clinicaltrials.gov/study/NCT04562831",
       "collected_at": "2026-12-04T01:22:15Z",
       "first_seen_at": "2026-10-06T06:44:30Z",
-      "last_seen_at": "2026-12-04T01:22:15Z"
+      "last_seen_at": "2026-12-05T08:15:40Z"
     },
     {
       "id": "NCT06820008",
@@ -98,7 +144,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06820008",
       "collected_at": "2026-12-02T21:55:13Z",
       "first_seen_at": "2026-12-02T21:55:13Z",
-      "last_seen_at": "2026-12-04T01:22:15Z"
+      "last_seen_at": "2026-12-05T08:15:40Z"
     },
     {
       "id": "NCT06441448",
@@ -121,7 +167,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06441448",
       "collected_at": "2026-12-02T21:55:13Z",
       "first_seen_at": "2026-12-02T21:55:13Z",
-      "last_seen_at": "2026-12-04T01:22:15Z"
+      "last_seen_at": "2026-12-05T08:15:40Z"
     },
     {
       "id": "NCT05039099",
@@ -145,7 +191,7 @@
       "url": "https://clinicaltrials.gov/study/NCT05039099",
       "collected_at": "2026-12-02T21:55:13Z",
       "first_seen_at": "2026-10-01T06:24:06Z",
-      "last_seen_at": "2026-12-04T01:22:15Z"
+      "last_seen_at": "2026-12-05T08:15:40Z"
     },
     {
       "id": "NCT04363684",
@@ -168,7 +214,7 @@
       "url": "https://clinicaltrials.gov/study/NCT04363684",
       "collected_at": "2026-12-02T21:55:13Z",
       "first_seen_at": "2026-10-08T06:31:38Z",
-      "last_seen_at": "2026-12-04T01:22:15Z"
+      "last_seen_at": "2026-12-05T08:15:40Z"
     },
     {
       "id": "NCT07572838",
@@ -379,29 +425,6 @@
       "start_date": "2026-05-14",
       "last_update_date": "2026-11-25",
       "url": "https://clinicaltrials.gov/study/NCT07571200",
-      "collected_at": "2026-11-26T08:46:43Z",
-      "first_seen_at": "2026-09-23T05:02:12Z",
-      "last_seen_at": "2026-11-28T08:18:39Z"
-    },
-    {
-      "id": "NCT07571174",
-      "event_key": "clinicaltrials:NCT07571174:2026-11-25",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT07571174",
-      "title": "A Substudy of LY4256984 in Participants With Sporadic Amyotrophic Lateral Sclerosis",
-      "sponsor": "Eli Lilly and Company",
-      "phase": [
-        "PHASE1"
-      ],
-      "recruitment_status": "RECRUITING",
-      "intervention": [
-        "Drug: LY4256984"
-      ],
-      "start_date": "2026-05-14",
-      "last_update_date": "2026-11-25",
-      "url": "https://clinicaltrials.gov/study/NCT07571174",
       "collected_at": "2026-11-26T08:46:43Z",
       "first_seen_at": "2026-09-23T05:02:12Z",
       "last_seen_at": "2026-11-28T08:18:39Z"
