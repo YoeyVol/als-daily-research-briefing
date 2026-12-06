@@ -1,40 +1,13 @@
 {
-  "updated_at": "2026-12-05T08:15:40Z",
+  "updated_at": "2026-12-06T08:00:14Z",
   "new_keys": [
-    "pubmed:43138521",
-    "pubmed:43138533",
-    "pubmed:43139656",
-    "pubmed:43138918",
-    "pubmed:43136203",
-    "pubmed:43132976",
-    "pubmed:43132888",
-    "pubmed:43132231",
-    "pubmed:43132196",
-    "pubmed:43138836",
-    "pubmed:43138139",
-    "pubmed:43138119",
-    "pubmed:43137388",
-    "pubmed:43137252",
-    "pubmed:43137248",
-    "pubmed:43137174",
-    "pubmed:43137114",
-    "pubmed:43137087",
-    "pubmed:43136908",
-    "pubmed:43136896",
-    "pubmed:43136834",
-    "pubmed:43136816",
-    "pubmed:43136726",
-    "pubmed:43136620",
-    "pubmed:43136572",
-    "pubmed:43136491",
-    "pubmed:43136440",
-    "pubmed:43136432",
-    "pubmed:43136429",
-    "pubmed:43136403",
-    "pubmed:43136327",
-    "pubmed:43136291",
-    "pubmed:43131836",
-    "pubmed:43134676"
+    "pubmed:43143226",
+    "pubmed:43140270",
+    "pubmed:43139831",
+    "pubmed:43142979",
+    "pubmed:43141441",
+    "pubmed:43141878",
+    "pubmed:43142880"
   ],
   "items": [
     {
@@ -91,6 +64,106 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43143226",
+      "event_key": "pubmed:43143226",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "ZNF598-regulated FAT10ylation drives stress granules-like collidosome formation in poly(GR) induced ALS/FTD pathogenesis.",
+      "authors": [
+        "Ishaq Tantray",
+        "Tanjin P Jome",
+        "Meena Yadav",
+        "Shouryarudra Banerjee",
+        "Uttam K Mete",
+        "Bingwei Lu",
+        "Rani Ojha"
+      ],
+      "journal": "Neurobiology of disease",
+      "publication_date": "2026-12-05",
+      "pmid": "43143226",
+      "doi": "10.1016/j.nbd.2026.107706",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43143226/",
+      "abstract": "Poly(Glycine-Arginine) dipeptide repeat proteins (poly(GR) generated from C9ORF72 repeat expansions drive neurotoxicity in amyotrophic lateral sclerosis and frontotemporal dementia (ALS/FTD), yet how cells respond to poly(GR)-induced translational stress remains unclear. Here, we show that a poly(GR) (GR80) induces translational stalling of nascent peptide chains and ribosome collisions, thereby activating the ribosome-associated quality control (RQC) pathway. GR80 drives ZNF598-dependent formation of an integrated stress response (ISR)-independent stress granule-like structure that we term stress granule (SG)-like collidosome. GR80 induced SG-like collidosomes are enriched in stalled nascent polypeptides, small ribosomal subunits, large ribosomal subunits, core stress granule markers, and RQC proteins. Interestingly, we identify FAT10 modification (FAT10ylation) as a previously unrecognized modulator of poly(GR) proteostasis. Mechanistically, ZNF598 mediates FAT10 conjugation to GR80, enhancing its stability and SG-like collidosome assembly. Silencing the ZNF598-FAT10 axis suppresses GR80 expression level and SG-like collidosome formation during poly(GR) toxicity. Depletion of FAT10 or G3BP1 inhibits poly(GR)-induced SG-like collidosome formation and abrogates neuronal toxicity. Together, these findings highlight a novel ZNF598-FAT10 axis as a promising therapeutic target for improving neuroprotection in C9ORF72-associated ALS/FTD.",
+      "mesh_terms": [],
+      "keywords": [
+        "ALS/FTD",
+        "FAT10",
+        "Poly(GR)",
+        "Ribosome-associated quality control (RQC)",
+        "Stress granules, collidosome",
+        "Translational stress",
+        "ZNF598"
+      ],
+      "collected_at": "2026-12-06T08:00:14Z",
+      "first_seen_at": "2026-12-06T08:00:14Z",
+      "last_seen_at": "2026-12-06T08:00:14Z"
+    },
+    {
+      "id": "43140270",
+      "event_key": "pubmed:43140270",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Behavior on the Amyotrophic Lateral Sclerosis-Frontotemporal Dementia Spectrum.",
+      "authors": [
+        "Caroline McHutchison",
+        "Ratko Radakovic"
+      ],
+      "journal": "Muscle & nerve",
+      "publication_date": "2026-12-04",
+      "pmid": "43140270",
+      "doi": "10.1002/mus.70474",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43140270/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative condition and can co-occur with frontotemporal dementia (FTD), known as the ALS-FTD spectrum. In ALS, behavioral symptoms and features are common, range from mild to severe (ALS-FTD), and are captured by various measures and diagnostic criteria. Apathy is the most widely reported behavioral symptom, but others (disinhibition, loss of sympathy or empathy, rigidity, hyperorality or altered food preferences, as well as psychosis and loss of insight) are also reported at varying prevalences. Several measures exist to capture behavioral symptoms, but these differ in terms of what is measured (e.g., which behaviors, presence vs. absence, frequency vs. severity, time period covered), how they are measured (e.g., interview vs. questionnaire, quantitative vs. qualitative), and who reports them (e.g., close-other, self, clinician). There are multiple factors that might influence the assessment and interpretation of behavioral features. Biological understanding and diagnostic labeling of behavior are commonplace, with an emphasis on pathologizing behavior. However, psychological, social and cultural drivers of behavior across the lifespan are important to consider, as they can influence why someone might behave in a certain way as well as how others may perceive these behaviors. Consideration towards these non-biological factors can provide a person-centered and contextual interpretation of behavior across the ALS-FTD spectrum. This review describes commonly reported behavioral symptoms and how they are measured in ALS. Recommendations to help conceptualize behavioral presentations in the context of psychological, cultural, and social factors are provided.",
+      "mesh_terms": [],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "behavior",
+        "dementia",
+        "measurement"
+      ],
+      "collected_at": "2026-12-06T08:00:14Z",
+      "first_seen_at": "2026-12-06T08:00:14Z",
+      "last_seen_at": "2026-12-06T08:00:14Z"
+    },
+    {
+      "id": "43139831",
+      "event_key": "pubmed:43139831",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Disrupted interaction between TDP-43 and the translational machinery causes progressive TDP-43 proteinopathy resembling ALS and FTD.",
+      "authors": [
+        "Ju Gao",
+        "Siyue Qin",
+        "Fan Tang",
+        "Mao Ding",
+        "Jiawei Xu",
+        "Evan J Wang",
+        "Hongling Li",
+        "Devanshi Shukla",
+        "Lauren Vicuna",
+        "Evelyn Guerrero",
+        "Leon Deng",
+        "Masaru Miyagi",
+        "Jingjing Liang",
+        "Pan P Li",
+        "Xinglong Wang"
+      ],
+      "journal": "Nature neuroscience",
+      "publication_date": "2026-12-04",
+      "pmid": "43139831",
+      "doi": "10.1038/s41593-026-02516-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43139831/",
+      "abstract": "TAR-DNA binding protein 43 (TDP-43) proteinopathies are neurodegenerative diseases, including amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), defined by the cytoplasmic accumulation of hyperphosphorylated TDP-43 aggregates. TDP-43 interacts with proteins involved in translation, but the pathogenic relevance of this is unclear. In this study, we found reduced TDP-43-translation protein interaction in spinal cord tissue from individuals with ALS and FTD and in cells expressing disease-associated TDP-43 mutations. Mice lacking the translation-related protein-binding motif (TBM) in endogenous TDP-43 (TardbpΔTBM/+ mice) developed progressive cognitive and motor deficits, neuronal loss and neuroinflammation in the brain and spinal cord. These changes were preceded by TDP-43 pathology, including cytoplasmic mislocalization, hyperphosphorylation and aggregation in neurons and glial cells. TardbpΔTBM/+ mice and human induced pluripotent stem cell (iPSC)-derived neurons showed transcriptomic programs characteristic of human TDP-43 proteinopathies, and, similarly, TardbpΔTBM/+ mice exhibited conserved disease-associated proteomic signatures. Our findings establish that disrupted interaction between TDP-43 and the translational machinery is sufficient to drive progressive TDP-43 proteinopathy.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-06T08:00:14Z",
+      "first_seen_at": "2026-12-06T08:00:14Z",
+      "last_seen_at": "2026-12-06T08:00:14Z"
+    },
+    {
       "id": "43139656",
       "event_key": "pubmed:43139656",
       "source_id": "pubmed",
@@ -116,7 +189,7 @@
       ],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43138918",
@@ -145,7 +218,7 @@
       ],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43138533",
@@ -168,7 +241,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43138521",
@@ -194,7 +267,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136203",
@@ -228,7 +301,7 @@
       ],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43132976",
@@ -265,7 +338,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43132888",
@@ -287,7 +360,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43132231",
@@ -329,7 +402,7 @@
       ],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43132196",
@@ -361,7 +434,7 @@
       ],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43131498",
@@ -385,7 +458,7 @@
       "keywords": [],
       "collected_at": "2026-12-04T01:22:14Z",
       "first_seen_at": "2026-12-04T01:22:14Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43131458",
@@ -408,7 +481,7 @@
       "keywords": [],
       "collected_at": "2026-12-04T01:22:14Z",
       "first_seen_at": "2026-12-04T01:22:14Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43120690",
@@ -500,7 +573,7 @@
       ],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43138139",
@@ -532,7 +605,7 @@
       ],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43138119",
@@ -568,7 +641,7 @@
       ],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43126216",
@@ -771,6 +844,37 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43142979",
+      "event_key": "pubmed:43142979",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Selective muscle vulnerability in spinal and bulbar muscular atrophy compared with amyotrophic lateral sclerosis on abdominal CT.",
+      "authors": [
+        "Minsung Kang",
+        "Byoung Je Kim",
+        "Youngji Han",
+        "Jin-Sung Park"
+      ],
+      "journal": "Journal of the neurological sciences",
+      "publication_date": "2026-12-01",
+      "pmid": "43142979",
+      "doi": "10.1016/j.jns.2026.126274",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142979/",
+      "abstract": "BACKGROUND: Spinal and bulbar muscular atrophy (SBMA) and amyotrophic lateral sclerosis (ALS) share overlapping lower motor neuron signs, complicating their clinical differentiation. This study aimed to characterize the pattern of axial and pelvic muscle involvement in SBMA compared with ALS using abdominal computed tomography (CT).\n\nMETHODS: We retrospectively analyzed 25 patients with SBMA and 41 male patients with ALS who underwent abdominal CT. Skeletal muscle indices (SMIs, cm2/m2) were measured for the total musculature at the third lumbar vertebral (L3) level, bilateral paraspinal and psoas muscles, and gluteal muscles. SMIs were compared between groups, and their associations with functional rating scales were evaluated.\n\nRESULTS: Despite similar age, body mass index, and ALSFRS-R scores, patients with SBMA had significantly lower total L3 SMI (37.29 vs. 45.69, p = 0.001), psoas SMI (3.86 vs. 5.83, p < 0.001), and gluteal SMI (34.89 vs. 48.56, p < 0.001) than patients with ALS. In contrast, paraspinal SMI did not differ significantly between groups. The differences in psoas and gluteal SMIs remained significant after adjustment for disease duration. None of the correlations between SMIs and functional scores in SBMA remained significant after correction for multiple comparisons.\n\nCONCLUSION: Abdominal CT revealed a characteristic pattern of muscle involvement in SBMA, with preferential psoas and gluteal muscle atrophy and relative preservation of the paraspinal muscles compared with ALS. Clinically acquired abdominal CT may provide a valuable complementary information on selective muscle involvement in SBMA.",
+      "mesh_terms": [],
+      "keywords": [
+        "Differential diagnosis",
+        "Imaging marker",
+        "Motor neuron disease",
+        "Muscle selectivity",
+        "Spinal and bulbar muscular atrophy"
+      ],
+      "collected_at": "2026-12-06T08:00:14Z",
+      "first_seen_at": "2026-12-06T08:00:14Z",
+      "last_seen_at": "2026-12-06T08:00:14Z"
+    },
+    {
       "id": "43137388",
       "event_key": "pubmed:43137388",
       "source_id": "pubmed",
@@ -795,7 +899,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43137252",
@@ -817,7 +921,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43137248",
@@ -843,7 +947,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43137174",
@@ -873,7 +977,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43137114",
@@ -896,7 +1000,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43137087",
@@ -919,7 +1023,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136908",
@@ -945,7 +1049,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136896",
@@ -977,7 +1081,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136834",
@@ -1011,7 +1115,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136816",
@@ -1035,7 +1139,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136726",
@@ -1065,7 +1169,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136620",
@@ -1097,7 +1201,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136572",
@@ -1125,7 +1229,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136491",
@@ -1156,7 +1260,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136440",
@@ -1180,7 +1284,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136432",
@@ -1219,7 +1323,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136429",
@@ -1243,7 +1347,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136403",
@@ -1286,7 +1390,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136327",
@@ -1313,7 +1417,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43136291",
@@ -1348,7 +1452,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43131836",
@@ -1383,7 +1487,7 @@
       ],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43120381",
@@ -2916,6 +3020,60 @@
       "last_seen_at": "2026-11-28T08:18:38Z"
     },
     {
+      "id": "43141441",
+      "event_key": "pubmed:43141441",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "The nature of memory impairment in amyotrophic lateral sclerosis.",
+      "authors": [
+        "Barbara Poletti",
+        "Edoardo N Aiello",
+        "Monica Consonni",
+        "Barbara Iazzolino",
+        "Silvia Torre",
+        "Veronica Faltracco",
+        "Alessandra Telesca",
+        "Francesca Palumbo",
+        "Beatrice Curti",
+        "Giulia De Luca",
+        "Arianna Moreschi",
+        "Eleonora Dalla Bella",
+        "Enrica Bersano",
+        "Nilo Riva",
+        "Federico Verde",
+        "Stefano Messina",
+        "Alberto Doretti",
+        "Alessio Maranzano",
+        "Claudia Morelli",
+        "Stefano F Cappa",
+        "Andrea Calvo",
+        "Michael J Strong",
+        "Sharon Abrahams",
+        "Vincenzo Silani",
+        "Giuseppe Lauria",
+        "Adriano Chiò",
+        "Nicola Ticozzi"
+      ],
+      "journal": "Brain communications",
+      "publication_date": "2026-11-24",
+      "pmid": "43141441",
+      "doi": "10.1093/braincomms/fcag458",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141441/",
+      "abstract": "This cross-sectional study aimed to explore the determinants of memory impairment (MI) in non-demented amyotrophic lateral sclerosis (ALS) patients, as well as its interplay with executive dysfunction (ED). Data on N = 808 non-demented ALS patients and N = 341 healthy controls (HCs) assessed with the Edinburgh Cognitive and Behavioural ALS Screen (ECAS) were retrospectively retrieved. Logistic models were run to predict defective performance across ECAS-Memory subtests (Immediate recall, Retention score and Recognition) based on demographic, motor-functional, behavioural and extra-mnestic cognitive variables, and to predict MI based on group belonging (ALS versus HCs). The percentage of patients displaying MI with versus without ED across the three ECAS-Memory subtests was computed. Immediate recall, Retention score and Recognition tasks were failed by 6%, 19% and 11% of patients, respectively. Lower ECAS-Executive scores predicted a higher probability of abnormal Immediate recall performance (P < 0.001), with no other predictors surviving Bonferroni's correction on either the Immediate recall or the other outcomes. Impaired Immediate recall, Retention score and Recognition performances were more likely in patients than HCs (P ≤ 0.001). MI classifications based on the presence versus absence of ED were as follows: (i) Immediate recall deficits with versus without ED: 58% versus 42%; (ii) Retention score deficits with versus without ED and/or Immediate recall deficits: 48% versus 52%; (iii) Retention score deficits with versus without ED and/or Immediate recall deficits: 51% versus 49%. When present, MI in ALS is not associated with ED, and should be considered separately when stratifying patients for their cognitive status.",
+      "mesh_terms": [],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "memory",
+        "mild cognitive impairment",
+        "neuropsychology",
+        "psychometrics"
+      ],
+      "collected_at": "2026-12-06T08:00:14Z",
+      "first_seen_at": "2026-12-06T08:00:14Z",
+      "last_seen_at": "2026-12-06T08:00:14Z"
+    },
+    {
       "id": "43078335",
       "event_key": "pubmed:43078335",
       "source_id": "pubmed",
@@ -3016,7 +3174,7 @@
       "keywords": [],
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43087054",
@@ -3215,6 +3373,38 @@
       "collected_at": "2026-11-22T07:18:25Z",
       "first_seen_at": "2026-11-22T07:18:25Z",
       "last_seen_at": "2026-11-25T08:59:43Z"
+    },
+    {
+      "id": "43141878",
+      "event_key": "pubmed:43141878",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "The role of clusterin in amyotrophic lateral sclerosis.",
+      "authors": [
+        "Jinhui Zhang",
+        "Teng Zhang",
+        "Yuchen Ma",
+        "Zhen Xu",
+        "Dairong Feng"
+      ],
+      "journal": "Frontiers in molecular biosciences",
+      "publication_date": "2026-11-20",
+      "pmid": "43141878",
+      "doi": "10.3389/fmolb.2026.2029417",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43141878/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative disorder characterized by progressive motor neuron degeneration, with pathological mechanisms involving protein aggregation, impaired proteostasis, neuroinflammation, complement activation, and axonal dysfunction. Clusterin (CLU) is a multifunctional chaperone involved in extracellular protein quality control, complement regulation, stress responses, cell survival, and lipid homeostasis. Although CLU has been extensively investigated in Alzheimer's disease, its pathogenic roles in ALS remain incompletely defined. Increasing evidence suggests that CLU may link several pathological processes relevant to ALS. Altered CLU expression has been reported in the motor cortex, spinal cord, cerebrospinal fluid (CSF), and plasma of ALS patients, although its expression differs between central and peripheral compartments. CLU can interact with aggregation-prone proteins and contribute to their clearance and protection against proteotoxicity. CLU also modulates complement-mediated neuroinflammation and influences motor neuron survival and axonal regeneration. These findings suggest potential roles for CLU as both a biomarker and a modulator of ALS pathogenesis. This review summarizes the structural characteristics and biological functions of CLU and discusses its roles in protein homeostasis, complement activation, neuroinflammation, motor neuron injury, and axonal regeneration in ALS. We further discuss the potential and limitations of CLU as a biomarker and therapeutic target and highlight priorities for future mechanistic and translational studies.",
+      "mesh_terms": [],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "clusterin",
+        "complement system",
+        "neuroinflammation",
+        "protein homeostasis"
+      ],
+      "collected_at": "2026-12-06T08:00:14Z",
+      "first_seen_at": "2026-12-06T08:00:14Z",
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43103047",
@@ -3770,7 +3960,7 @@
       ],
       "collected_at": "2026-12-04T01:22:14Z",
       "first_seen_at": "2026-12-04T01:22:14Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43129058",
@@ -3804,7 +3994,7 @@
       ],
       "collected_at": "2026-12-04T01:22:14Z",
       "first_seen_at": "2026-12-04T01:22:14Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43093769",
@@ -4730,6 +4920,46 @@
       "collected_at": "2026-11-17T08:20:26Z",
       "first_seen_at": "2026-11-17T08:20:26Z",
       "last_seen_at": "2026-11-19T07:47:34Z"
+    },
+    {
+      "id": "43142880",
+      "event_key": "pubmed:43142880",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Opportunistic muscle biomarkers derived from dual-energy computed tomography in amyotrophic lateral sclerosis.",
+      "authors": [
+        "Alice Cappello",
+        "Federico Zaottini",
+        "Maria Elena Susi",
+        "Riccardo Picasso",
+        "Federico Pistoia",
+        "Chiara Gemelli",
+        "Corrado Cabona",
+        "Mehrnaz Hamedani",
+        "Silvia Boschi",
+        "Giuseppe Cittadini",
+        "Angelo Schenone",
+        "Luca Roccatagliata",
+        "Carlo Martinoli"
+      ],
+      "journal": "Neuromuscular disorders : NMD",
+      "publication_date": "2026-11-14",
+      "pmid": "43142880",
+      "doi": "10.1016/j.nmd.2026.107478",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43142880/",
+      "abstract": "Dual-Energy CT (DECT)-derived Fat Fraction (FF) and Skeletal muscle index (SMI) were evaluated as opportunistic biomarkers in amyotrophic lateral sclerosis (ALS). Patients with ALS who underwent chest-abdominal DECT were retrospectively enrolled. SMI and FF were quantified across upper body, lumbar, and lower limb districts. In patients with neurological evaluation within 60 days, imaging parameters were correlated with Medical Research Council (MRC) and ALSFRS-R scores (Spearman's ρ). Univariate linear regression and leave-one-out cross-validation (LOO-CV) assessed predictive performance and model robustness. Thirty-one patients (25 men; mean age 64.23 ± 14.83 years) were included, of whom 26 entered the imaging-clinical data correlation analysis. SMI showed no significant correlations with clinical scores. Lower limb FF correlated significantly with MRC total score (ρ = -0.51, pFDR = 0.01) and segmental strength (Right: ρ = -0.70, pFDR < 0.001; Left: ρ = -0.71, pFDR < 0.001). Significant inverse associations were observed between ALSFRS-R and FF in lumbar (ρ = -0.50, pFDR = 0.04), lower limb (ρ = -0.44, p = 0.049), and between global FF and ALSFRS-R gross motor sub-score (ρ = -0.43, pFDR = 0.049). All univariate regression models were significant (p range: < 0.001-0.04; R2adj range: 0.32-0.65). DECT-derived FF, unlike SMI, was associated with functional impairment in ALS, supporting its role as an opportunistic biomarker.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Dual-energy computed tomography",
+        "Fat-Fraction",
+        "Muscle Atrophy",
+        "Opportunistic-CT"
+      ],
+      "collected_at": "2026-12-06T08:00:14Z",
+      "first_seen_at": "2026-12-06T08:00:14Z",
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "43105419",
@@ -22938,7 +23168,7 @@
       ],
       "collected_at": "2026-12-04T01:22:14Z",
       "first_seen_at": "2026-12-04T01:22:14Z",
-      "last_seen_at": "2026-12-05T08:15:39Z"
+      "last_seen_at": "2026-12-06T08:00:14Z"
     },
     {
       "id": "42779744",
