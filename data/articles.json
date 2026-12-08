@@ -1,11 +1,57 @@
 {
-  "updated_at": "2026-12-07T08:48:02Z",
+  "updated_at": "2026-12-08T11:09:34Z",
   "new_keys": [
-    "pubmed:43143615",
-    "pubmed:43143564",
-    "pubmed:43143887"
+    "pubmed:43146390",
+    "pubmed:43150867",
+    "pubmed:43145597",
+    "pubmed:43146220",
+    "pubmed:43149597",
+    "pubmed:43147187"
   ],
   "items": [
+    {
+      "id": "43146390",
+      "event_key": "pubmed:43146390",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Structure and Function of Mitofusin 1 and Its Role in Neurodegenerative Diseases Through the Mediation of Mitochondria-Associated Endoplasmic Reticulum Membranes.",
+      "authors": [
+        "Liyuan Chen",
+        "Lin Cheng",
+        "Jiao Cao",
+        "Zhiwei Yan",
+        "Fenglin Peng",
+        "Yuhu Lv"
+      ],
+      "journal": "FASEB journal : official publication of the Federation of American Societies for Experimental Biology",
+      "publication_date": "2026-12-15",
+      "pmid": "43146390",
+      "doi": "10.1096/fj.202601671RR",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146390/",
+      "abstract": "Mitofusin 1 (MFN1), a guanosine triphosphatase (GTPase) located on the outer mitochondrial membrane, plays a central role in mitochondrial fusion and contributes to the formation and maintenance of mitochondria-associated endoplasmic reticulum membranes (MAMs). This review systematically summarizes the structural characteristics and biological functions of MFN1 and discusses its involvement in the pathogenesis of neurodegenerative diseases (NDDs) through MAM-dependent mechanisms, thereby providing a theoretical basis for the development of targeted therapeutic strategies. MFN1 contains a conserved GTPase domain, helical bundle regions, and a C-terminal membrane-anchoring region. Primary structural studies support nucleotide-dependent G-domain dimerization and helical-domain rearrangement during mitochondrial tethering; however, the full-length membrane topology remains debated. Functionally, MFN1 maintains mitochondrial network integrity, promotes mitochondrial quality control, stabilizes MAMs, regulates Ca2+ transfer between the endoplasmic reticulum and mitochondria, modulates apoptosis, and influences cellular energy metabolism. Reduced MFN1 expression or MFN1 dysfunction has been reported in several NDD models and patient-derived samples; however, the disease-specific regulatory mechanisms remain incompletely understood. MFN1 deficiency disrupts MAM architecture, impairs Ca2+ homeostasis, exacerbates mitochondrial fragmentation, increases oxidative stress, and promotes neuronal death. MFN1 dysfunction is closely associated with amyloid-β pathology in Alzheimer's disease and α-synuclein aggregation in Parkinson's disease. It may also contribute to Huntington's disease and amyotrophic lateral sclerosis by disturbing mitochondrial dynamics, MAM stability, Ca2+ signaling, and neuronal energy metabolism. Potential therapeutic approaches include small-molecule MFN1 activators, such as S89, and adeno-associated virus serotype 9 (AAV9)-based gene delivery strategies. However, these approaches remain at an early preclinical or conceptual stage, and challenges related to blood-brain barrier penetration, target specificity, long-term safety, and disease-model validation must be addressed. Overall, MFN1 appears to function as a key regulatory hub in NDD pathophysiology by modulating MAM integrity and mitochondrial homeostasis. Pharmacological or genetic targeting of MFN1 may therefore represent a potential strategy for the prevention and treatment of NDDs. Future studies should integrate structural biology, spatial organelle proteomics, transgenic animal models, and translational research to determine whether MFN1 is merely a downstream marker of mitochondrial stress or an active driver of neurodegenerative pathology.",
+      "mesh_terms": [
+        "Humans",
+        "GTP Phosphohydrolases",
+        "Neurodegenerative Diseases",
+        "Mitochondria Associated Membranes",
+        "Animals",
+        "Mitochondria",
+        "Endoplasmic Reticulum",
+        "Mitochondrial Membranes",
+        "Mitochondrial Membrane Transport Proteins"
+      ],
+      "keywords": [
+        "endoplasmic reticulum",
+        "mitochondria",
+        "mitochondria‐associated endoplasmic reticulum membranes",
+        "mitofusin 1",
+        "neurodegenerative diseases"
+      ],
+      "collected_at": "2026-12-08T11:09:34Z",
+      "first_seen_at": "2026-12-08T11:09:34Z",
+      "last_seen_at": "2026-12-08T11:09:34Z"
+    },
     {
       "id": "43122568",
       "event_key": "pubmed:43122568",
@@ -60,6 +106,80 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43150867",
+      "event_key": "pubmed:43150867",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Primary cilia in motor neuron diseases: amyotrophic lateral sclerosis and spinal muscular atrophy.",
+      "authors": [
+        "Stefania Corti",
+        "Linda Ottoboni",
+        "Giulia Magni",
+        "Federica Rizzo",
+        "Francesca Sironi",
+        "Delia Gagliardi",
+        "Antonia Ratti",
+        "Federico Verde",
+        "Nicola Ticozzi",
+        "Giacomo Comi"
+      ],
+      "journal": "Brain : a journal of neurology",
+      "publication_date": "2026-12-08",
+      "pmid": "43150867",
+      "doi": "10.1093/brain/awag414",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43150867/",
+      "abstract": "Primary cilia are antenna-shaped, microtubule-built sensory projections that operate as critical signalling platforms throughout embryonic development and the maintenance of adult tissues. Pathogenic variants in a growing catalogue of ciliary genes give rise to more than thirty distinct conditions, collectively termed primary ciliopathies. Within the central nervous system, primary cilia orchestrate neuronal differentiation, migration, axonal outgrowth, synaptic and glial signalling, and adult neurogenesis. Here we focus on primary cilia in motor neuron diseases, with particular emphasis on amyotrophic lateral sclerosis (ALS) and spinal muscular atrophy (SMA), in which ciliary dysfunction has emerged as a converging cellular mechanism. In ALS, several risk genes (NEK1, C21ORF2/CFAP410 and C9ORF72) encode or influence basal-body or basal-body-associated proteins, and cultured patient motor neurons together with autopsy motor cortex specimens display reduced cilium frequency and length, with impaired Sonic Hedgehog signalling. In SMA, prenatal SMN deficiency drives translational dysregulation of ciliary transcripts, decreasing cilium density in vivo and cilium length in vitro, with downstream perturbations in Wnt signalling; these ciliary defects are reversed by risdiplam in vitro and, via transplacental delivery, in vivo. Spinocerebellar ataxia type 11, caused by frameshift mutations in TTBK2, provides an instructive parallel by linking a basal-body kinase essential for ciliogenesis to adult-onset cerebellar Purkinje cell degeneration. We frame these findings within an updated overview of ciliary architecture and signalling, briefly summarize the classical neurodevelopmental ciliopathies that have shaped the field, and discuss therapeutic perspectives for motor neuron diseases, including Sonic Hedgehog pathway modulation, HDAC6 inhibition, antisense oligonucleotide approaches directed at ciliary regulators, and modulation of the cilium-autophagy axis.",
+      "mesh_terms": [],
+      "keywords": [
+        "C21ORF2",
+        "NEK1",
+        "SMN",
+        "ciliopathy",
+        "intraflagellar transport",
+        "sonic hedgehog"
+      ],
+      "collected_at": "2026-12-08T11:09:34Z",
+      "first_seen_at": "2026-12-08T11:09:34Z",
+      "last_seen_at": "2026-12-08T11:09:34Z"
+    },
+    {
+      "id": "43145597",
+      "event_key": "pubmed:43145597",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Cardiac Troponin T in Spinal and Bulbar Muscular Atrophy: Evidence for a Skeletal Muscle Origin.",
+      "authors": [
+        "Sebastian Michels",
+        "Patrick Weydt",
+        "Incheol Seo",
+        "Ye-Ri Kim",
+        "Gianni Soraru",
+        "Wenanlan Jin",
+        "Pietro Fratta",
+        "Angela Rosenbohm",
+        "Jin-Sung Park"
+      ],
+      "journal": "Annals of clinical and translational neurology",
+      "publication_date": "2026-12-06",
+      "pmid": "43145597",
+      "doi": "10.1002/acn3.70587",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43145597/",
+      "abstract": "OBJECTIVE: To determine the origin and clinical relevance of elevated serum cardiac troponin T (cTnT) in spinal and bulbar muscular atrophy (SBMA) using multimodal approaches across independent international cohorts.\n\nMETHODS: We conducted a retrospective multinational study including 128 genetically confirmed SBMA patients from South Korea and Germany. Serum cTnT and cTnI were measured and analyzed in relation to clinical severity (SBMAFRS), disease progression, and conventional biomarkers. The lower limb muscle MRI was additionally performed for fatty infiltration. Skeletal muscle RNA-sequencing datasets from SBMA and ALS patients were analyzed to investigate molecular mechanisms.\n\nRESULTS: Elevated cTnT levels were common in SBMA, with substantial differences between cohorts. cTnT was not associated with SBMAFRS in the combined cohort, and an association observed in the Korean cohort was attenuated after adjustment for age. A cTnT-by-cohort interaction was significant before, but not after, age adjustment. There was no systematic longitudinal change in cTnT in 12 German patients. Exploratory MRI analyses showed predominantly positive correlations with muscle fat infiltration, none of which remained significant after correction for multiple comparisons. Skeletal muscle transcriptomics showed selective upregulation of TNNT2 in SBMA and ALS.\n\nINTERPRETATION: Our findings support a substantial contribution of diseased skeletal muscle to circulating cTnT in SBMA, without establishing its predominant origin or excluding concurrent cardiac injury. Inconsistent associations with functional severity and the absence of a systematic longitudinal change limit its current utility as a marker of SBMA severity or progression.",
+      "mesh_terms": [],
+      "keywords": [
+        "cardiac troponin T",
+        "magnetic resonance imaging",
+        "skeletal muscle",
+        "spinal and bulbar muscular atrophy",
+        "transcriptomics"
+      ],
+      "collected_at": "2026-12-08T11:09:34Z",
+      "first_seen_at": "2026-12-08T11:09:34Z",
+      "last_seen_at": "2026-12-08T11:09:34Z"
+    },
+    {
       "id": "43143615",
       "event_key": "pubmed:43143615",
       "source_id": "pubmed",
@@ -93,7 +213,7 @@
       ],
       "collected_at": "2026-12-07T08:48:01Z",
       "first_seen_at": "2026-12-07T08:48:01Z",
-      "last_seen_at": "2026-12-07T08:48:01Z"
+      "last_seen_at": "2026-12-08T11:09:34Z"
     },
     {
       "id": "43143564",
@@ -146,7 +266,7 @@
       ],
       "collected_at": "2026-12-07T08:48:01Z",
       "first_seen_at": "2026-12-07T08:48:01Z",
-      "last_seen_at": "2026-12-07T08:48:01Z"
+      "last_seen_at": "2026-12-08T11:09:34Z"
     },
     {
       "id": "43143226",
@@ -182,7 +302,7 @@
       ],
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
-      "last_seen_at": "2026-12-07T08:48:01Z"
+      "last_seen_at": "2026-12-08T11:09:34Z"
     },
     {
       "id": "43140270",
@@ -210,7 +330,7 @@
       ],
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
-      "last_seen_at": "2026-12-07T08:48:01Z"
+      "last_seen_at": "2026-12-08T11:09:34Z"
     },
     {
       "id": "43139831",
@@ -246,7 +366,7 @@
       "keywords": [],
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
-      "last_seen_at": "2026-12-07T08:48:01Z"
+      "last_seen_at": "2026-12-08T11:09:34Z"
     },
     {
       "id": "43139656",
@@ -655,6 +775,42 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43146220",
+      "event_key": "pubmed:43146220",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Immunoheterogeneity of Lymphocyte Subsets in a Large Cohort: Identification of Four Immune Subtypes and Clinical Association Analysis.",
+      "authors": [
+        "Zhongjun Shen",
+        "Yuying Nie",
+        "Qian Zhang",
+        "Jingjin Tao",
+        "Qi Liu",
+        "He Wang",
+        "Zhongxin Li",
+        "Chong Wang",
+        "Xiangyi Xu",
+        "Shuo Yang",
+        "Liyan Cui"
+      ],
+      "journal": "Journal of inflammation research",
+      "publication_date": "2026-12-02",
+      "pmid": "43146220",
+      "doi": "10.2147/JIR.S647285",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43146220/",
+      "abstract": "OBJECTIVE: Lymphocyte subsets are critical indicators for assessing immune status, but their complex multidimensional information challenges direct clinical application. This study integrated 12 patient-level lymphocyte subset parameters via principal component analysis (PCA) to establish a biologically meaningful immunophenotyping system and to investigate its distribution characteristics and diagnostic value across clinical diseases.\n\nMETHODS: A total of 5,092 patients with lymphocyte subset results and clinical diagnoses were enrolled. PCA extracted immune dimensions from a 5,092×12 matrix, and patients were classified into four immune subtypes based on the highest-scoring principal component. Immune phenotypes, blood counts, coagulation, liver/kidney function, lipid metabolism, and cytokine profiles were compared among subtypes. Disease distribution was analyzed, and ROC analysis was performed for pemphigus, Epstein-Barr virus (EBV) infection, and autoimmune encephalitis to evaluate diagnostic performance.\n\nRESULTS: PCA extracted four dimensions, explaining 88.42% of total variance. PC1 reflected total T-cell count; PC2 captured NK/T-cell balance; PC3 reflected the helper/cytotoxic T-cell regulatory axis; and PC4 reflected B-cell proportion. Subtypes were PC1 (T-cell-dominant, 21.6%), PC2 (NK-cell-dominant, 25.8%), PC3 (CD4-dominant, 26.5%), and PC4 (B-cell-dominant, 26.0%). Subtypes differed significantly in immune phenotypes, blood counts, coagulation, liver/kidney function, and cytokines. PC1 showed most renal impairment, PC3 the highest inflammatory markers, and PC4 anemia and a hypometabolic phenotype. Lupus nephritis and hemolytic uremic syndrome were enriched in PC4; Sjögren's syndrome predominantly clustered in PC4; autoimmune encephalitis and neuromyelitis optica in PC1; amyotrophic lateral sclerosis/motor neuron disease in PC3; breast cancer and multiple myeloma in PC4; EBV infection and pemphigus in PC1. ROC analysis showed pemphigus diagnosis relied on PC1 and PC4 (AUC=0.867 and 0.858), EBV on PC1 and PC3 (AUC=0.975 and 0.905), and autoimmune encephalitis on PC1 (AUC=0.870) and PC2 (screening sensitivity 88.9%). These associations are biologically plausible but exploratory and require validation.\n\nCONCLUSION: This study established a lymphocyte subset-based immunophenotyping system. The four subtypes demonstrate distinct biological characteristics and clinical heterogeneity, with specific disease associations and excellent diagnostic performance in three representative conditions. These findings are hypothesis-generating; diagnostic and precision-therapy implications require validation in independent, multicenter, prospective cohorts. This work provides a novel approach and valuable tool for immunophenotyping and potential precision therapy, with scientific and translational value.",
+      "mesh_terms": [],
+      "keywords": [
+        "autoimmunity",
+        "cytokines",
+        "lymphocyte subsets"
+      ],
+      "collected_at": "2026-12-08T11:09:34Z",
+      "first_seen_at": "2026-12-08T11:09:34Z",
+      "last_seen_at": "2026-12-08T11:09:34Z"
+    },
+    {
       "id": "43138836",
       "event_key": "pubmed:43138836",
       "source_id": "pubmed",
@@ -993,7 +1149,7 @@
       ],
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
-      "last_seen_at": "2026-12-07T08:48:01Z"
+      "last_seen_at": "2026-12-08T11:09:34Z"
     },
     {
       "id": "43137388",
@@ -3309,7 +3465,7 @@
       ],
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
-      "last_seen_at": "2026-12-07T08:48:01Z"
+      "last_seen_at": "2026-12-08T11:09:34Z"
     },
     {
       "id": "43078335",
@@ -3642,7 +3798,7 @@
       ],
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
-      "last_seen_at": "2026-12-07T08:48:01Z"
+      "last_seen_at": "2026-12-08T11:09:34Z"
     },
     {
       "id": "43103047",
@@ -5197,7 +5353,7 @@
       ],
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
-      "last_seen_at": "2026-12-07T08:48:01Z"
+      "last_seen_at": "2026-12-08T11:09:34Z"
     },
     {
       "id": "43105419",
@@ -14748,7 +14904,7 @@
       ],
       "collected_at": "2026-12-07T08:48:01Z",
       "first_seen_at": "2026-12-07T08:48:01Z",
-      "last_seen_at": "2026-12-07T08:48:01Z"
+      "last_seen_at": "2026-12-08T11:09:34Z"
     },
     {
       "id": "43109723",
@@ -22446,6 +22602,42 @@
       "last_seen_at": "2026-09-19T04:54:17Z"
     },
     {
+      "id": "43149597",
+      "event_key": "pubmed:43149597",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "HIPK2 loss promotes TDP-43 cytoplasmic mis-localization through MAPK-pathway and is associated with TDP-43 proteinopathy in vivo.",
+      "authors": [
+        "Valeria Valente",
+        "Andrea Conte",
+        "Alessandra Palazzi",
+        "Carolina Canè",
+        "Angela Di Somma",
+        "Fabio Pucci",
+        "Serenella Anzilotti",
+        "Dominga Fasano",
+        "Nunzia Mollo",
+        "Laura De Rosa",
+        "Giuseppe Pignataro",
+        "Angela Duilio",
+        "Chiara Zurzolo",
+        "Simona Paladino",
+        "Giovanna Maria Pierantoni"
+      ],
+      "journal": "Cell death & disease",
+      "publication_date": "2026-09-17",
+      "pmid": "43149597",
+      "doi": "10.1038/s41419-026-09284-x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43149597/",
+      "abstract": "Homeodomain Interacting Protein Kinase 2 (HIPK2) is a stress sensor kinase that has emerged as a key regulator of neuronal homeostasis and survival. In this study, we investigated the role of HIPK2 in neurodegeneration using both in vivo and in vitro models. We show that Hipk2 knockout mice exhibit motor and cognitive deficits reminiscent of those observed in Amyotrophic Lateral Sclerosis (ALS), which are accompanied by cytoplasmic mis-localization of TDP-43, a hallmark of TDP-43 proteinopathies. Similarly, HIPK2-knockdown (KD) or expression of a kinase-dead mutant in neuronal SH-SY5Y and NSC-34 cells induces TDP-43 cytoplasmic delocalization without altering its expression levels. HIPK2 depletion changes TDP-43 interactome and results in the phosphorylation of TDP-43 RNA recognition motif 1 (RRM1), which is mediated by mitogen-activated protein kinase (MAPK) and known to interfere with TDP-43 binding to RNA. Interestingly, pharmacological inhibition of MAPK reverts the effects of HIPK2 depletion on TDP-43 subcellular localization. Altogether, these findings identify HIPK2 as a potential regulator of TDP-43 localization, providing new insights into the molecular mechanisms underlying ALS and related neurodegenerative disorders. Moreover, these results suggest that modulation of HIPK2 or its downstream signaling pathways could have important implications for the development of novel therapeutic strategies in TDP-43 proteinopathies.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-08T11:09:34Z",
+      "first_seen_at": "2026-12-08T11:09:34Z",
+      "last_seen_at": "2026-12-08T11:09:34Z"
+    },
+    {
       "id": "42809873",
       "event_key": "pubmed:42809873",
       "source_id": "pubmed",
@@ -28104,6 +28296,49 @@
       "collected_at": "2026-09-28T05:44:22Z",
       "first_seen_at": "2026-09-28T05:44:22Z",
       "last_seen_at": "2026-09-30T05:50:41Z"
+    },
+    {
+      "id": "43147187",
+      "event_key": "pubmed:43147187",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "[Vocal cord and pharyngeal distal myopathy associated with the p.S85C mutation in the MATR3 gene].",
+      "authors": [
+        "T M Alekseeva",
+        "E B Panina",
+        "M P Topuzova",
+        "D A Komarova",
+        "A M Sidorova",
+        "Yu V Fomicheva",
+        "A A Kostareva"
+      ],
+      "journal": "Zhurnal nevrologii i psikhiatrii imeni S.S. Korsakova",
+      "publication_date": "2026-01-01",
+      "pmid": "43147187",
+      "doi": "10.17116/jnevro2026126111169",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43147187/",
+      "abstract": "Vocal cord and pharyngeal distal myopathy (VCPDM) is a rare autosomal dominant disorder associated with the p.S85C mutation in the MATR3 gene. First described in 1998, this condition typically presents with a late onset between 30 and 57 years of age, distal muscle weakness, and progressive bulbar muscle involvement. The MATR3 gene encodes matrin-3, a nuclear matrix protein involved in RNA transcription and splicing. The p.S85C mutation has been linked to both distal myopathy and amyotrophic lateral sclerosis (ALS), which complicates differential diagnosis. This report presents the clinical case of a 51-year-old patient who developed symptoms at age 47, including progressive distal muscle weakness and mild bulbar manifestations. This case is the second reported in the Russian Federation and the seventh within the Russian cohort. Full-exome sequencing identified a heterozygous p.S85C mutation in the MATR3 gene. Assessment of disease progression, neurological status, and electroneuromyography findings supported classification of the phenotype as distal myopathy rather than ALS. Although the clinical features were consistent with previously reported VCPDM cases, the diagnosis was delayed by nine years after symptom onset. These diagnostic challenges underscore the need to increase neurologists' awareness of VCPDM and to promote broader implementation of full-exome sequencing.",
+      "mesh_terms": [
+        "Humans",
+        "Middle Aged",
+        "Distal Myopathies",
+        "Nuclear Matrix-Associated Proteins",
+        "RNA-Binding Proteins",
+        "Male",
+        "Mutation",
+        "Russia",
+        "Diagnosis, Differential"
+      ],
+      "keywords": [
+        "MATR3",
+        "atrophy",
+        "muscles",
+        "vocal cord and pharyngeal distal myopathy"
+      ],
+      "collected_at": "2026-12-08T11:09:34Z",
+      "first_seen_at": "2026-12-08T11:09:34Z",
+      "last_seen_at": "2026-12-08T11:09:34Z"
     },
     {
       "id": "43085363",

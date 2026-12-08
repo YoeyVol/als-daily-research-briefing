@@ -1,7 +1,81 @@
 {
-  "updated_at": "2026-12-07T08:48:02Z",
-  "new_keys": [],
+  "updated_at": "2026-12-08T11:09:34Z",
+  "new_keys": [
+    "clinicaltrials:NCT05409508:2026-12-07",
+    "clinicaltrials:NCT07088159:2026-12-07",
+    "clinicaltrials:NCT01925196:2026-12-07"
+  ],
   "items": [
+    {
+      "id": "NCT07088159",
+      "event_key": "clinicaltrials:NCT07088159:2026-12-07",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07088159",
+      "title": "Intermediate-size Patient Population Expanded Access Protocol",
+      "sponsor": "Spinogenix",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "AVAILABLE",
+      "intervention": [
+        "Drug: Tazbentetol"
+      ],
+      "start_date": "",
+      "last_update_date": "2026-12-07",
+      "url": "https://clinicaltrials.gov/study/NCT07088159",
+      "collected_at": "2026-12-08T11:09:34Z",
+      "first_seen_at": "2026-09-26T05:19:21Z",
+      "last_seen_at": "2026-12-08T11:09:34Z"
+    },
+    {
+      "id": "NCT05409508",
+      "event_key": "clinicaltrials:NCT05409508:2026-12-07",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT05409508",
+      "title": "Psychological Management by Meditation of Full COnscience in Virtual REality of People With Amyotrophic Lateral Sclerosis: Effects on Cognition, Behavior, Quality of Life and Psychological Well-being",
+      "sponsor": "University Hospital, Angers",
+      "phase": [
+        "NA"
+      ],
+      "recruitment_status": "NOT_YET_RECRUITING",
+      "intervention": [
+        "Other: mindfulness meditation care",
+        "Other: no mindfulness meditation care"
+      ],
+      "start_date": "2027-01",
+      "last_update_date": "2026-12-07",
+      "url": "https://clinicaltrials.gov/study/NCT05409508",
+      "collected_at": "2026-12-08T11:09:34Z",
+      "first_seen_at": "2026-12-08T11:09:34Z",
+      "last_seen_at": "2026-12-08T11:09:34Z"
+    },
+    {
+      "id": "NCT01925196",
+      "event_key": "clinicaltrials:NCT01925196:2026-12-07",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT01925196",
+      "title": "Natural History and Biomarkers of Amyotrophic Lateral Sclerosis and Frontotemporal Dementia Caused by the C9ORF72 Gene Mutation",
+      "sponsor": "National Institute of Neurological Disorders and Stroke (NINDS)",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "COMPLETED",
+      "intervention": [
+        "Not provided"
+      ],
+      "start_date": "2013-09-30",
+      "last_update_date": "2026-12-07",
+      "url": "https://clinicaltrials.gov/study/NCT01925196",
+      "collected_at": "2026-12-08T11:09:34Z",
+      "first_seen_at": "2026-09-17T05:09:43Z",
+      "last_seen_at": "2026-12-08T11:09:34Z"
+    },
     {
       "id": "NCT07571174",
       "event_key": "clinicaltrials:NCT07571174:2026-12-04",
@@ -663,29 +737,6 @@
       "url": "https://clinicaltrials.gov/study/NCT05407324",
       "collected_at": "2026-11-24T10:17:52Z",
       "first_seen_at": "2026-09-25T05:14:48Z",
-      "last_seen_at": "2026-11-26T08:46:43Z"
-    },
-    {
-      "id": "NCT01925196",
-      "event_key": "clinicaltrials:NCT01925196:2026-11-23",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT01925196",
-      "title": "Natural History and Biomarkers of Amyotrophic Lateral Sclerosis and Frontotemporal Dementia Caused by the C9ORF72 Gene Mutation",
-      "sponsor": "National Institute of Neurological Disorders and Stroke (NINDS)",
-      "phase": [
-        "NOT_APPLICABLE"
-      ],
-      "recruitment_status": "COMPLETED",
-      "intervention": [
-        "Not provided"
-      ],
-      "start_date": "2013-09-30",
-      "last_update_date": "2026-11-23",
-      "url": "https://clinicaltrials.gov/study/NCT01925196",
-      "collected_at": "2026-11-24T10:17:52Z",
-      "first_seen_at": "2026-09-17T05:09:43Z",
       "last_seen_at": "2026-11-26T08:46:43Z"
     },
     {
@@ -2382,29 +2433,6 @@
       "collected_at": "2026-09-29T06:01:55Z",
       "first_seen_at": "2026-09-29T06:01:55Z",
       "last_seen_at": "2026-10-01T06:24:06Z"
-    },
-    {
-      "id": "NCT07088159",
-      "event_key": "clinicaltrials:NCT07088159:2026-09-25",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT07088159",
-      "title": "Intermediate-size Patient Population Expanded Access Protocol",
-      "sponsor": "Spinogenix",
-      "phase": [
-        "NOT_APPLICABLE"
-      ],
-      "recruitment_status": "AVAILABLE",
-      "intervention": [
-        "Drug: Tazbentetol"
-      ],
-      "start_date": "",
-      "last_update_date": "2026-09-25",
-      "url": "https://clinicaltrials.gov/study/NCT07088159",
-      "collected_at": "2026-09-26T05:19:21Z",
-      "first_seen_at": "2026-09-26T05:19:21Z",
-      "last_seen_at": "2026-09-28T05:44:22Z"
     },
     {
       "id": "NCT04721717",
