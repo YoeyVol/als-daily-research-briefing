@@ -1,12 +1,16 @@
 {
-  "updated_at": "2026-12-08T11:09:34Z",
+  "updated_at": "2026-12-09T11:52:37Z",
   "new_keys": [
-    "pubmed:43146390",
-    "pubmed:43150867",
-    "pubmed:43145597",
-    "pubmed:43146220",
-    "pubmed:43149597",
-    "pubmed:43147187"
+    "pubmed:43155762",
+    "pubmed:43155290",
+    "pubmed:43155131",
+    "pubmed:43154922",
+    "pubmed:43154077",
+    "pubmed:43153290",
+    "pubmed:43152665",
+    "pubmed:43152635",
+    "pubmed:43151675",
+    "pubmed:43152492"
   ],
   "items": [
     {
@@ -50,7 +54,7 @@
       ],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43122568",
@@ -106,6 +110,277 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43155762",
+      "event_key": "pubmed:43155762",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Top-Down Ion Mobility-Mass Spectrometry Ties Structural Signatures to Oligomerization Pathways of ALS-Associated SOD1 Variants.",
+      "authors": [
+        "Despoina Svingou",
+        "Ivan Moreau",
+        "Luke McAlary",
+        "José Lopez Molina",
+        "Julian Alexander Harrison",
+        "Renato Zenobi"
+      ],
+      "journal": "Advanced science (Weinheim, Baden-Wurttemberg, Germany)",
+      "publication_date": "2026-12-08",
+      "pmid": "43155762",
+      "doi": "10.1002/advs.79185",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155762/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS)-associated mutations in superoxide dismutase 1 (SOD1) promote misfolding and oligomerization through mutation-specific structural perturbations that remain poorly understood. Here, we combine temperature-controlled nanoelectrospray ionization (TC-nESI) with ion mobility-mass spectrometry (IM-MS) and top-down electron capture dissociation (ECD) to resolve dimer stability, monomer conformations, and oligomerization pathways across SOD1 variants. Many mutations generate conformationally diverse monomer ensembles, with increased plasticity observed for loop V/VI mutants, while the variant H46R remains compact. Moreover, demetallation and disulfide reduction reveal mutation-dependent structural rearrangements in monomers. N-terminal exposure is observed in G93A, I113T, and V148G, while increased C-terminal lability across all variants follows disulfide bond reduction. H46R and L144F show exposure of the electrostatic loop and C-terminal regions, whereas L38V exhibits β-barrel core destabilization. In addition, misfolded states of mutants display increased exposure of loops V and VI, rendering them key motifs in early aggregation. Thermal denaturation experiments uncover mutation-specific oligomerization pathways, with monomers acting as key intermediates in both assembly and dissociation processes. Collision cross-section (CCS) analysis shows that apo-reduced oligomers are more compact and that apo-reduced oligomer size correlates with disease duration. These findings connect mutation-specific structural changes to oligomerization and highlight misfolding-prone regions as targets for therapeutic development.",
+      "mesh_terms": [],
+      "keywords": [
+        "SOD1 mutations",
+        "electron‐capture dissociation",
+        "ion mobility spectrometry",
+        "native mass spectrometry",
+        "oligomerization",
+        "protein misfolding"
+      ],
+      "collected_at": "2026-12-09T11:52:37Z",
+      "first_seen_at": "2026-12-09T11:52:37Z",
+      "last_seen_at": "2026-12-09T11:52:37Z"
+    },
+    {
+      "id": "43155290",
+      "event_key": "pubmed:43155290",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Delineating sex-dependent and anatomic decline of motor functions in the SOD1G93A mouse model of amyotrophic lateral sclerosis.",
+      "authors": [
+        "Oksana Shelest",
+        "Ian Tindel",
+        "Marie Lauzon",
+        "Ashley Dawson",
+        "Ritchie Ho"
+      ],
+      "journal": "Lab animal",
+      "publication_date": "2026-12-08",
+      "pmid": "43155290",
+      "doi": "10.1038/s41684-026-01847-x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155290/",
+      "abstract": "The transgenic SOD1G93A mouse model is the most widely used animal model of amyotrophic lateral sclerosis (ALS), a fatal disease of motor neuron degeneration. While genetic background influences onset and progression variability of motor dysfunction, the C57BL/6 background most reliably exhibits robust ALS phenotypes; thus, it is the most widely used strain in mechanistic studies. In this model, paresis begins in the hindlimbs and spreads rostrally to the forelimbs. Males experience earlier onset, greater disease severity and shorter survival than females. However, the influence of sex on patterns of declining motor function between forelimbs and hindlimbs as well as among distinct, spinal-innervated muscle groups within each limb are not fully understood. Here, to provide a higher-resolution framework of degenerating motor function across the body, we conducted more comprehensive, limb-dependent and independent measures of motor decline over the course of disease. Subsequently, we compared the timing and intensity of these features between sexes, and we consider to what extent these patterns are conserved in clinical observations from human patients with ALS. We found that male mice experienced earlier and less localized onset than females. We also report distinct motor features decline at different rates between sexes. Finally, mice showed differences in correlation between the decline of left- and right-side measures of the hindlimb. Consequently, our findings reinforce and refine the utility of the SOD1G93A mouse in modeling more highly resolved, sex-specific differences in the motor behavior of patients with ALS. This may better guide preclinical studies in stratifying patients by sex and anatomical site of onset.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-09T11:52:37Z",
+      "first_seen_at": "2026-12-09T11:52:37Z",
+      "last_seen_at": "2026-12-09T11:52:37Z"
+    },
+    {
+      "id": "43155131",
+      "event_key": "pubmed:43155131",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Repeat-containing intron expression links R-loops to disease progression in amyotrophic lateral sclerosis.",
+      "authors": [
+        "Koustav Pal",
+        "Giulia Tyzack",
+        "Marija Petrić Howe",
+        "Nereida Abad-Yang",
+        "Marco Di Antonio",
+        "Ammar Al-Chalabi",
+        "Rickie Patani"
+      ],
+      "journal": "Nature neuroscience",
+      "publication_date": "2026-12-08",
+      "pmid": "43155131",
+      "doi": "10.1038/s41593-026-02524-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43155131/",
+      "abstract": "Microsatellite repeat expansion is an established cause of neurodegenerative disease, yet the role of repeat sequences embedded within introns remains unclear. Here we identify repeat-containing introns (RCIs) as a disease-relevant class of RNAs in amyotrophic lateral sclerosis (ALS). Integrating transcriptomic data from 828 human induced pluripotent stem cells differentiated into motor neurons (iPSC-MNs) and 1,256 postmortem brain and spinal cord samples from ALS cases and controls, we show that cumulative RCI burden associates with earlier symptom onset, whereas relative intronic output associates with faster disease progression. RCIs are enriched for R-loop-forming sequences in ALS, particularly at hexanucleotide repeats. We found that the RNA-binding protein SFPQ, but not TDP-43 or FUS, represses R-loop-containing RCIs in human motor neurons. We identify and validate SFPQ-responsive RCIs with prognostic relevance in peripheral blood mononuclear cell (PBMC) RNA sequencing data from patients with sporadic ALS and find that intron-derived plasma microRNAs originating from RCIs stratify patients with ALS by progression. Together, these findings define intronic repeat expression as a regulated and clinically informative layer of RNA dysregulation in ALS.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-09T11:52:37Z",
+      "first_seen_at": "2026-12-09T11:52:37Z",
+      "last_seen_at": "2026-12-09T11:52:37Z"
+    },
+    {
+      "id": "43154922",
+      "event_key": "pubmed:43154922",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "When axonal stress fails to resolve: a distal-to-proximal model of ALS.",
+      "authors": [
+        "Ori Bar Avi",
+        "Tal Gradus-Pery",
+        "Eran Perlson"
+      ],
+      "journal": "Trends in neurosciences",
+      "publication_date": "2026-12-08",
+      "pmid": "43154922",
+      "doi": "10.1016/j.tins.2026.11.004",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154922/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) features early neuromuscular junction dysfunction, motor neuron degeneration, and TDP-43 pathology, yet how these events are connected remains incompletely understood. We propose that a critical early event is the failure of the distal motor unit to resolve adaptive stress responses. Motor neuron geometry, metabolic demands, and disease-associated vulnerabilities may promote persistent TDP-43-containing ribonucleoprotein assemblies that disrupt local RNA regulation, axonal protein synthesis, and regeneration capacity. Failing to restore distal homeostasis may push the motor unit past a tipping point from reversible dysfunction to self-sustaining degeneration. Unresolved distal stress may then engage retrograde distress signaling that contributes to somatic TDP-43 pathology. This distal-to-proximal framework identifies distal stress resolution and the preservation of homeostasis as potential therapeutic opportunities.",
+      "mesh_terms": [],
+      "keywords": [
+        "TDP-43",
+        "local protein synthesis",
+        "motor neuron",
+        "neuromuscular junction",
+        "retrograde signaling",
+        "stress granules"
+      ],
+      "collected_at": "2026-12-09T11:52:37Z",
+      "first_seen_at": "2026-12-09T11:52:37Z",
+      "last_seen_at": "2026-12-09T11:52:37Z"
+    },
+    {
+      "id": "43154077",
+      "event_key": "pubmed:43154077",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Investigation in the effects of the phytocannabinoid Δ9-THC in the form of a botanical drug extract against inflammatory events and protein aggregation in SOD1G93A transgenic mice, an experimental model of amyotrophic lateral sclerosis.",
+      "authors": [
+        "Irene Santos-García",
+        "Carmen Rodríguez-Cueto",
+        "Francisco Espejo-Porras",
+        "Gaia Bassetti",
+        "William Hind",
+        "Eva de Lago",
+        "Javier Fernández-Ruiz"
+      ],
+      "journal": "Biomedicine & pharmacotherapy = Biomedecine & pharmacotherapie",
+      "publication_date": "2026-12-08",
+      "pmid": "43154077",
+      "doi": "10.1016/j.biopha.2026.120087",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43154077/",
+      "abstract": "Cannabinoids afford neuroprotection in SOD1G93A mice, an experimental model of ALS. Here, we used these mice to further explore such neuroprotective effects paying emphasis on the control of protein aggregation and neuroinflammation. SOD1G93A mice developed a progressive motor deterioration associated with loss of Nissl-stained and ChAT-immunostained motor neurons, glial reactivity, pro-inflammatory signs, and protein aggregation in the spinal cord, and elevated expression of genes reflecting deterioration at muscle cells. The chronic treatment of these mice with Δ9-tetrahydrocannabinol (Δ9-THC) in the form of botanical drug substance (Δ9-THC-BDS) was strongly active against such neurological deterioration. In the spinal cord, this benefit was associated with a preservation of Nissl-stained and ChAT-immunostained spinal motor neurons, elimination of protein aggregates (presumably involving the autophagy flux) in these neurons, and attenuation in glial reactivity and proinflammatory markers, as well as with recovery towards basal values in the elevated expression of certain muscle genes. By contrast, a similar treatment with cannabidiol botanical drug substance (CBD-BDS) was not efficacious, whereas the mitochondria-targeted compound olesoxime exhibited lower activity than Δ9-THC-BDS, whereas their combination produced limited additional benefits. In conclusion, our results demonstrated that Δ9-THC-BDS was active against the progression of the pathological phenotype in SOD1G93A mice displaying only few superior effects when combined with olesoxime. Δ9-THC-BDS effects for protein aggregate elimination may derive from the activation of CB1 receptors, whereas its anti-inflammatory effects may involve the activation of CB2 receptors whose expression has been found to be strongly elevated in activated astrocytes in the spinal cord of SOD1G93A mice.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Astrocytes",
+        "CB(2) receptors",
+        "Cannabinoids",
+        "Glia-driven inflammation",
+        "Olesoxime",
+        "Protein aggregation",
+        "SOD1 mutant mice",
+        "Δ(9)-THC"
+      ],
+      "collected_at": "2026-12-09T11:52:37Z",
+      "first_seen_at": "2026-12-09T11:52:37Z",
+      "last_seen_at": "2026-12-09T11:52:37Z"
+    },
+    {
+      "id": "43153290",
+      "event_key": "pubmed:43153290",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Advancing prevention in amyotrophic lateral sclerosis and frontotemporal dementia.",
+      "authors": [
+        "Alexander G Thompson"
+      ],
+      "journal": "Brain : a journal of neurology",
+      "publication_date": "2026-12-08",
+      "pmid": "43153290",
+      "doi": "10.1093/brain/awag399",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43153290/",
+      "abstract": "",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-09T11:52:37Z",
+      "first_seen_at": "2026-12-09T11:52:37Z",
+      "last_seen_at": "2026-12-09T11:52:37Z"
+    },
+    {
+      "id": "43152665",
+      "event_key": "pubmed:43152665",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Icerguastat in bulbar-onset amyotrophic lateral sclerosis: an exploratory phase 2 study of safety and biomarkers.",
+      "authors": [
+        "Sharam Attarian",
+        "Emilien Bernard",
+        "Philippe Corcia",
+        "Claire Boutoleau-Bretonnière",
+        "Jessica Mandrioli",
+        "Massimiliano Filosto",
+        "Pascal Cintas",
+        "Stefania Morino",
+        "Eleonora Dalla Bella",
+        "Maria Vizziello",
+        "Aude-Marie Grapperon",
+        "Alessandro Padovani",
+        "Simone Tomè",
+        "Erika Salvi",
+        "Marco Cattaneo",
+        "Stefania Marcuzzo",
+        "Davide Perico",
+        "Antonella de Palma",
+        "Pierluigi Mauri",
+        "Valerio Leoni",
+        "Philippe Guédat",
+        "Pierre Miniou",
+        "Emmanuelle Abgueguen",
+        "Béatrice Lejeune",
+        "Jean-Marie Grouin",
+        "Anne Visbecq",
+        "Giuseppe Lauria"
+      ],
+      "journal": "Brain : a journal of neurology",
+      "publication_date": "2026-12-08",
+      "pmid": "43152665",
+      "doi": "10.1093/brain/awag318",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152665/",
+      "abstract": "Treatment combining Riluzole and IFB-088 in bulbar Amyotrophic Lateral Sclerosis ((TRIALS); NCT05508074) was an international randomized, double-blind, placebo-controlled phase 2 study in patients with probable or definite bulbar-onset ALS on riluzole (100 mg/day) to test the safety and tolerability of icerguastat, a molecule targeting stress and proteostasis pathways implicated in ALS. Participants were randomized 2:1 to icerguastat (50 mg/day) or placebo for 6 months. Main inclusion criteria were symptom onset ≤18 months, slow vital capacity (sVC) >60%, and Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R) score ≥36. Main exclusion criteria were non-progressing (<0.1) or fast-progressing (>1.2 point/month) disease and non-invasive ventilation or tracheotomy. Secondary outcomes included pharmacokinetics, plasma and urine biomarkers, and efficacy. Fifty-one patients were enrolled between December 2022 and January 2024, and 41 were available for 6-month analysis. At baseline, patients assigned to icerguastat showed lower ALSFRS-R scores, higher progression rate and higher plasma neurofilament light chain (NfL) levels, suggesting a less favourable disease profile. Seven deaths occurred during the study observation period, 5 among 34 patients assigned to icerguastat (14.7%) and 2 among 17 assigned to placebo (11.8%). Five deaths were attributed to ALS progression with respiratory failure or complication. Two icerguastat-treated patients experienced unexplained sudden deaths. No definitive cause of death was established. In one patient, concomitant amphotericin B, tramadol and escitalopram shortly before death represented a potential contributor to arrhythmic risk. These events remain an unresolved safety signal. Following the second death, additional cardiac monitoring was introduced, because a treatment-related risk could not be excluded. At least one adverse event was reported in 25/34 patients receiving icerguastat (73.5%) and 10/17 receiving placebo (58.8%), whereas the proportion of patients experiencing at least one serious adverse event was identical in both groups (23.5%; 8/34 versus 4/17). Gastrointestinal disorders were reported in 12/34 patients receiving icerguastat (35.3%) and 2/17 receiving placebo (11.8%), while the proportion of patients experiencing infections was slightly lower in the icerguastat arm (8/34; 23.5%) than in the placebo arm (5/17; 29.4%). As this trial was not powered to demonstrate clinical efficacy, analyses of secondary clinical outcomes were exploratory. The pre-specified intention-to-treat analysis of ALSFRS-R did not show statistically significant differences between groups. Post hoc analyses, prompted by baseline imbalance showed an isolated difference in respiratory subscore in the per-protocol population, which remains a hypothesis-generating observation that cannot establish a definite functional benefit. Exploratory biomarker analyses identified between-arm relative change of plasma TGF-β1, urinary p75 extracelllular domain (p75ECD)/creatinine and extracellular vesicle-associated DNAJC7. These findings provide a coherent exploratory pharmacodynamic profile that warrant confirmation in larger, adequately powered and prospectively monitored trials.",
+      "mesh_terms": [],
+      "keywords": [
+        "ALS",
+        "IFB-088",
+        "PK/PD",
+        "biomarkers",
+        "sephin1"
+      ],
+      "collected_at": "2026-12-09T11:52:37Z",
+      "first_seen_at": "2026-12-09T11:52:37Z",
+      "last_seen_at": "2026-12-09T11:52:37Z"
+    },
+    {
+      "id": "43152635",
+      "event_key": "pubmed:43152635",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "TARDBP restricts PRRSV-2 replication by targeting the N protein for K63-linked ubiquitination and autophagic degradation.",
+      "authors": [
+        "Hui Niu",
+        "Handi Jia",
+        "Chengwu Hou",
+        "Jiahui Cao",
+        "Xinglan Zhao",
+        "Pinpin Ji",
+        "Jiakai Zhao",
+        "Julian A Hiscox",
+        "James P Stewart",
+        "Qin Zhao",
+        "Yani Sun"
+      ],
+      "journal": "Journal of virology",
+      "publication_date": "2026-12-08",
+      "pmid": "43152635",
+      "doi": "10.1128/jvi.01518-26",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152635/",
+      "abstract": "Porcine reproductive and respiratory syndrome virus 2 (PRRSV-2) is a major swine pathogen causing substantial economic losses worldwide. The PRRSV-2 N protein plays an essential role in viral replication, but the host restriction factors that regulate its stability and turnover remain poorly understood. Here, we identify TAR DNA-binding protein (TARDBP) as a host restriction factor that suppresses PRRSV-2 replication, as demonstrated by overexpression, knockdown, and CRISPR/Cas9-mediated knockout in the Marc-145 cell line, as well as knockdown in porcine alveolar macrophages, and this restriction extended across multiple PRRSV-2 lineages. Co-immunoprecipitation and in vitro binding assays demonstrated that TARDBP directly binds the viral N protein through its C-terminal domain, and truncation analysis mapped the binding interface to residues 61-63. TARDBP promotes K63-linked polyubiquitination of N in a membrane-associated RING-CH-type finger 8 (MARCHF8)-dependent manner, and systematic lysine mutagenesis identified K7 and K52 as the primary ubiquitination sites. The ubiquitinated N protein is then recognized by the autophagy receptor nuclear dot protein 52 kDa (NDP52) and targeted for autophagic degradation. Reverse genetics revealed that mutation of K7 and K52 in the viral genome abolishes TARDBP-mediated degradation of N and enhances viral replication. Together with the established role of TARDBP in degrading the porcine epidemic diarrhea virus (PEDV) N protein, our findings reveal the TARDBP-MARCHF8-NDP52 axis as a conserved antiviral mechanism that targets nucleocapsid proteins of both a coronavirus (PEDV) and an arterivirus (PRRSV-2) and identify the N protein as a potential target for antiviral intervention against PRRSV-2.IMPORTANCEPorcine reproductive and respiratory syndrome virus 2 (PRRSV-2) causes major economic losses to the global pig industry, and effective antiviral strategies remain limited. Here, we identify TARDBP, a protein best known for its role in amyotrophic lateral sclerosis, as a previously unrecognized host restriction factor that suppresses PRRSV-2 by promoting ubiquitination and NDP52-mediated selective autophagic degradation of the viral nucleocapsid (N) protein. Because TARDBP targets the N protein of a distantly related coronavirus (PEDV) through the same pathway, our findings reveal a conserved host defense strategy and identify the viral N protein as a potential target for developing new antiviral approaches against PRRSV-2.",
+      "mesh_terms": [],
+      "keywords": [
+        "N protein",
+        "PRRSV-2",
+        "TARDBP",
+        "selective autophagy",
+        "ubiquitination"
+      ],
+      "collected_at": "2026-12-09T11:52:37Z",
+      "first_seen_at": "2026-12-09T11:52:37Z",
+      "last_seen_at": "2026-12-09T11:52:37Z"
+    },
+    {
       "id": "43150867",
       "event_key": "pubmed:43150867",
       "source_id": "pubmed",
@@ -141,7 +416,7 @@
       ],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43145597",
@@ -177,7 +452,7 @@
       ],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43143615",
@@ -213,7 +488,7 @@
       ],
       "collected_at": "2026-12-07T08:48:01Z",
       "first_seen_at": "2026-12-07T08:48:01Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43143564",
@@ -266,7 +541,7 @@
       ],
       "collected_at": "2026-12-07T08:48:01Z",
       "first_seen_at": "2026-12-07T08:48:01Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43143226",
@@ -302,7 +577,7 @@
       ],
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43140270",
@@ -808,7 +1083,7 @@
       ],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43138836",
@@ -1149,7 +1424,7 @@
       ],
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43137388",
@@ -3465,7 +3740,7 @@
       ],
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43078335",
@@ -3544,6 +3819,54 @@
       "collected_at": "2026-11-25T08:59:43Z",
       "first_seen_at": "2026-11-25T08:59:43Z",
       "last_seen_at": "2026-11-27T08:57:50Z"
+    },
+    {
+      "id": "43151675",
+      "event_key": "pubmed:43151675",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "NLRP3 inflammasomes and inflammatory feedback in neurodegenerative diseases.",
+      "authors": [
+        "Shengqiang Zhou",
+        "Liuting Zeng",
+        "Yanjun Chen",
+        "Xiping Yang",
+        "Liqin Xiang",
+        "Bo Li",
+        "Sufen Huang",
+        "Jianjun Guo",
+        "Guo Mao"
+      ],
+      "journal": "Frontiers in immunology",
+      "publication_date": "2026-11-23",
+      "pmid": "43151675",
+      "doi": "10.3389/fimmu.2026.2006013",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43151675/",
+      "abstract": "Neurodegenerative diseases arise from distinct protein and genetic lesions but share chronic cellular stress and maladaptive neuroimmune responses. We review whether the NOD-like receptor family pyrin domain-containing protein 3 (NLRP3) inflammasome initiates neurodegeneration or instead amplifies damage after disease-specific pathology develops. Evidence is strongest for context-dependent amplification in experimental Alzheimer's disease, where microglial NLRP3 signaling can alter amyloid-β clearance, extracellular ASC specks can promote amyloid seeding, and inflammasome activation can aggravate tau pathology. Findings in synucleinopathies, amyotrophic lateral sclerosis and Huntington's disease are more heterogeneous; some interventions confer little benefit or worsen outcomes. To explain these differences, we distinguish inflammatory priming, licensing, complex assembly and downstream cytokine or membrane responses. We then evaluate reciprocal feedback through pathological-protein handling, inflammasome turnover and multicellular inflammatory communication. Human observations remain largely associative, and early studies of brain-penetrant inhibitors have not demonstrated disease modification. We conclude that NLRP3 is best considered a cell-, stage- and substrate-dependent amplifier, not a universal disease initiator. Clinical translation will require direct evidence of central pathway engagement, appropriate patient stratification and adequately powered functional trials.",
+      "mesh_terms": [
+        "Humans",
+        "NLR Family, Pyrin Domain-Containing 3 Protein",
+        "Inflammasomes",
+        "Neurodegenerative Diseases",
+        "Animals",
+        "Signal Transduction",
+        "Inflammation",
+        "Microglia",
+        "Feedback, Physiological"
+      ],
+      "keywords": [
+        "NLRP3 inflammasome",
+        "chronic neuroinflammation",
+        "microglia",
+        "neurodegenerative diseases",
+        "proteostasis",
+        "pyroptosis",
+        "targeted therapy"
+      ],
+      "collected_at": "2026-12-09T11:52:37Z",
+      "first_seen_at": "2026-12-09T11:52:37Z",
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43134676",
@@ -3798,7 +4121,7 @@
       ],
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43103047",
@@ -5353,7 +5676,7 @@
       ],
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43105419",
@@ -14904,7 +15227,7 @@
       ],
       "collected_at": "2026-12-07T08:48:01Z",
       "first_seen_at": "2026-12-07T08:48:01Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43109723",
@@ -22631,11 +22954,25 @@
       "doi": "10.1038/s41419-026-09284-x",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43149597/",
       "abstract": "Homeodomain Interacting Protein Kinase 2 (HIPK2) is a stress sensor kinase that has emerged as a key regulator of neuronal homeostasis and survival. In this study, we investigated the role of HIPK2 in neurodegeneration using both in vivo and in vitro models. We show that Hipk2 knockout mice exhibit motor and cognitive deficits reminiscent of those observed in Amyotrophic Lateral Sclerosis (ALS), which are accompanied by cytoplasmic mis-localization of TDP-43, a hallmark of TDP-43 proteinopathies. Similarly, HIPK2-knockdown (KD) or expression of a kinase-dead mutant in neuronal SH-SY5Y and NSC-34 cells induces TDP-43 cytoplasmic delocalization without altering its expression levels. HIPK2 depletion changes TDP-43 interactome and results in the phosphorylation of TDP-43 RNA recognition motif 1 (RRM1), which is mediated by mitogen-activated protein kinase (MAPK) and known to interfere with TDP-43 binding to RNA. Interestingly, pharmacological inhibition of MAPK reverts the effects of HIPK2 depletion on TDP-43 subcellular localization. Altogether, these findings identify HIPK2 as a potential regulator of TDP-43 localization, providing new insights into the molecular mechanisms underlying ALS and related neurodegenerative disorders. Moreover, these results suggest that modulation of HIPK2 or its downstream signaling pathways could have important implications for the development of novel therapeutic strategies in TDP-43 proteinopathies.",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Animals",
+        "DNA-Binding Proteins",
+        "Humans",
+        "Protein Serine-Threonine Kinases",
+        "Carrier Proteins",
+        "Mice, Knockout",
+        "Cytoplasm",
+        "Mice",
+        "TDP-43 Proteinopathies",
+        "MAP Kinase Signaling System",
+        "Phosphorylation",
+        "Neurons",
+        "Amyotrophic Lateral Sclerosis"
+      ],
       "keywords": [],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "42809873",
@@ -25267,6 +25604,45 @@
       "collected_at": "2026-09-15T23:48:30Z",
       "first_seen_at": "2026-09-15T23:48:30Z",
       "last_seen_at": "2026-09-15T23:48:30Z"
+    },
+    {
+      "id": "43152492",
+      "event_key": "pubmed:43152492",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Meta-analysis of glucose metabolism across Alzheimer's, Parkinson's and ALS reveals distinct patterns of cortical hypometabolism versus subcortical hypermetabolism with disease-specific spatial signatures.",
+      "authors": [
+        "Adam C Raikes",
+        "Melissa Garza",
+        "Coco Tirambulo",
+        "Angela N Murrell",
+        "Roberta Diaz Brinton"
+      ],
+      "journal": "Scientific reports",
+      "publication_date": "2026-09-06",
+      "pmid": "43152492",
+      "doi": "10.1038/s41598-026-69898-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43152492/",
+      "abstract": "The purpose of this meta-analysis was to determine the common signature of dysregulated brain glucose metabolism in late-onset age-associated neurodegenerative diseases (A2NDs), including Alzheimer disease, Parkinson disease, and amyotrophic lateral sclerosis. FDG-PET studies published through July 2025 were identified from MEDLINE, Embase, PsycINFO, Scopus, and Cochrane databases. Studies comparing adults with late-onset neurodegenerative disease to healthy controls and reporting whole-brain coordinate findings were included. Activation likelihood estimation meta-analyses were conducted using extracted coordinates of hypo- and hypermetabolism. A total of 130 studies were included, comprising 5,298 individuals with A2ND and 3,499 controls. Meta-analyses revealed dysregulated glucose metabolism as a unifying feature across A2NDs and included both hypo- and hypermetabolic patterns. However, the spatial distribution of metabolic abnormalities differed across diseases, with each disease demonstrating distinct neuroanatomical patterns associated with disease-relevant functional systems. While hypometabolism primarily in the cortex remains a primary focus in neurodegenerative disease research due to functional relevance, hypermetabolism was also consistently identified across all three diseases, predominantly in subcortical, limbic, and cerebellar structures. This dissociation, with hypermetabolic regions localized to structures with known functional connectivity to affected cortical networks, suggests compensatory upregulation as a plausible interpretation, though alternative mechanisms, including neuroinflammation, cannot be excluded. Collectively, the findings indicate that altered brain bioenergetics are shared across neurodegenerative diseases with unique disease-specific metabolic hypo- and hypermetabolic signatures. These findings highlight the potential importance of addressing bidirectional metabolic dysregulation alongside disease-specific pathological drivers in future prevention and treatment strategies.",
+      "mesh_terms": [
+        "Humans",
+        "Glucose",
+        "Alzheimer Disease",
+        "Parkinson Disease",
+        "Amyotrophic Lateral Sclerosis",
+        "Positron-Emission Tomography",
+        "Brain",
+        "Cerebral Cortex"
+      ],
+      "keywords": [
+        "Diseases",
+        "Neurology",
+        "Neuroscience"
+      ],
+      "collected_at": "2026-12-09T11:52:37Z",
+      "first_seen_at": "2026-12-09T11:52:37Z",
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "42797450",
@@ -28338,7 +28714,7 @@
       ],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-08T11:09:34Z"
+      "last_seen_at": "2026-12-09T11:52:37Z"
     },
     {
       "id": "43085363",
