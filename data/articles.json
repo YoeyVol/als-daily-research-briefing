@@ -1,16 +1,18 @@
 {
-  "updated_at": "2026-12-09T11:52:37Z",
+  "updated_at": "2026-12-10T14:45:50Z",
   "new_keys": [
-    "pubmed:43155762",
-    "pubmed:43155290",
-    "pubmed:43155131",
-    "pubmed:43154922",
-    "pubmed:43154077",
-    "pubmed:43153290",
-    "pubmed:43152665",
-    "pubmed:43152635",
-    "pubmed:43151675",
-    "pubmed:43152492"
+    "pubmed:43161255",
+    "pubmed:43159808",
+    "pubmed:43159451",
+    "pubmed:43158879",
+    "pubmed:43158861",
+    "pubmed:43158529",
+    "pubmed:43158303",
+    "pubmed:43161680",
+    "pubmed:43160661",
+    "pubmed:43157084",
+    "pubmed:43157064",
+    "pubmed:43160901"
   ],
   "items": [
     {
@@ -54,7 +56,7 @@
       ],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43122568",
@@ -110,6 +112,294 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43161255",
+      "event_key": "pubmed:43161255",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "TDP-43 is the main protein pathology underlying the p.Pro563Leu variant in the ARPP21 gene in two Spanish patients with amyotrophic lateral sclerosis.",
+      "authors": [
+        "Álvaro Carbayo",
+        "Maria Victoria Zelaya",
+        "Ivonne Jericó",
+        "Oriol Dols-Icardo",
+        "Esther Álvarez-Sánchez",
+        "Janina Turon-Sans",
+        "Elena Cortés-Vicente",
+        "Ana Vesperinas",
+        "David Reyes-Leiva",
+        "Iban Aldecoa",
+        "Laura Molina-Porcel",
+        "Anika Simonovska-Serra",
+        "Maria Cristina Caballero",
+        "Ricard Rojas-García",
+        "Ellen Gelpi"
+      ],
+      "journal": "Brain pathology (Zurich, Switzerland)",
+      "publication_date": "2026-12-09",
+      "pmid": "43161255",
+      "doi": "10.1111/bpa.70175",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161255/",
+      "abstract": "Variants in ARPP21, which encodes an RNA-binding protein involved in RNA metabolism and stress granule formation, have recently been associated with amyotrophic lateral sclerosis (ALS). However, neuropathological data on carriers are scarce. In this work, we describe the clinical characteristics and neuropathological findings of two unrelated Spanish patients with ALS carrying the heterozygous ARPP21 p.Pro563Leu variant, in whom mutations in other known ALS genes were ruled out. Both patients had spinal-onset ALS without cognitive or behavioural impairment and a rapid course. Post-mortem examination showed a motor neuron disease with upper and lower motor neuron degeneration. Some residual motor neurons contained compact, hyaline or irregular cytoplasmic inclusions immunoreactive for phosphorylated TDP-43 (pTDP-43), together with dash-like and skein-like neuronal and oligodendroglial pTDP-43 pathology. Immunohistochemistry for ARPP21 could not detect any obvious neuronal inclusions, and noco-labeling of phosphorylated TDP-43 (pTDP-43) and ARPP21 could be identified by double immunofluorescence. Our findings suggest that the main underlying pathology in ALS patients carrying the p.Pro563Leu variant is a motor neuron disease within the spectrum of ALS with TDP-43 inclusions, with some particular irregular inclusions that appear unusual for slower-progressing sporadic ALS forms. Further molecular studies are warranted.",
+      "mesh_terms": [],
+      "keywords": [
+        "ALS",
+        "ARPP21",
+        "TDP43",
+        "genetics",
+        "neuropathology"
+      ],
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
+      "id": "43159808",
+      "event_key": "pubmed:43159808",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "APOE ε4-associated systemic immune endophenotype in amyotrophic lateral sclerosis: a longitudinal proteomic biomarker study.",
+      "authors": [
+        "Artur Shvetcov",
+        "Shannon Thomson",
+        "Sterling Kwan",
+        "Terri G Thompson",
+        "Jeffrey D Rothstein",
+        "Caitlin A Finney"
+      ],
+      "journal": "EBioMedicine",
+      "publication_date": "2026-12-09",
+      "pmid": "43159808",
+      "doi": "10.1016/j.ebiom.2026.106593",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159808/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis is clinically and biologically heterogeneous, yet genetic modifiers are typically evaluated only through their effect on clinical trajectories. The apolipoprotein E ε4 allele (APOE ε4), the principal genetic risk factor for Alzheimer's disease, has repeatedly shown no clear association with amyotrophic lateral sclerosis phenotype and has therefore been treated as biologically uninformative in this disease. We tested the alternative hypothesis that APOE ε4 defines a molecular endophenotype that is stable, systemically measurable, and clinically informative independent of overt clinical stratification.\n\nMETHODS: Using the Answer ALS cohort, we combined longitudinal clinical outcomes, patient induced pluripotent stem cell-derived motor neuron multi-omic profiling (chromatin accessibility, transcriptomics, label-free proteomics), and plasma proteomic profiling across repeated study visits. Supervised machine learning was used for multivariate feature detection, and linear mixed-effects models quantified longitudinal stability and associations with functional decline.\n\nFINDINGS: Plasma proteomics identified a 44 protein APOE ε4-associated signature that classified genotype with high accuracy in amyotrophic lateral sclerosis (area under the curve 0.98) and in non-amyotrophic lateral sclerosis motor neuron disease (area under the curve 0.86), was strongly enriched for immune and inflammatory biology, and was highly stable across serial visits. Three proteins within this signature, PHGDH, TBCA, and neurofilament light, tracked functional decline, and a composite score stratified fast versus slow progressors. This composite was already elevated in APOE ε4 carriers at baseline, including in neurologically unimpaired controls. In contrast, APOE ε4 showed no effect on longitudinal motor, cognitive, or neuropsychiatric trajectories and no reproducible signal in motor neuron multi-omics.\n\nINTERPRETATION: APOE ε4 is associated with a persistent, immune-enriched, plasma-detectable endophenotype in amyotrophic lateral sclerosis that is absent from motor neuron profiling yet relates to disease progression, offering a genotype informed framework for biomarker stratification and therapeutic prioritisation in clinically heterogeneous neurodegenerative disease.\n\nFUNDING: This work was supported by the Australian Government's Medical Research Future Fund MRF2040081 (C.A.F. and A.S.); philanthropic funding from Paul & Valeria Ainsworth Family (C.A.F.), Neil and Norma Hill Foundation (C.A.F.), John & Anne Leece Family (A.S.), Answer ALS Foundation (J.D.R.), and Robert Packard Center for ALS Research at Johns Hopkins University (J.D.R.); and the National Institutes of Health R35NS132179 (J.D.R.).",
+      "mesh_terms": [],
+      "keywords": [
+        "APOE",
+        "Amyotrophic lateral sclerosis",
+        "Biomarkers",
+        "Immune",
+        "Machine learning",
+        "Multi-omics"
+      ],
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
+      "id": "43159451",
+      "event_key": "pubmed:43159451",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Targeting potassium chloride cotransporter KCC2 to restore motor neuron function in models of amyotrophic lateral sclerosis.",
+      "authors": [
+        "C Sahara Khademullah",
+        "Julien Bourbonnais",
+        "Juliette Demers",
+        "Mathilde Chaineau",
+        "María José Castellanos-Montiel",
+        "Iason Keramidis",
+        "Alexandra Legault",
+        "Marina Ihidoype",
+        "Elias Ouellet-Oviedo",
+        "Lionel Froux",
+        "Rochelin Dalangin",
+        "Marie-Eve Paquet",
+        "Daniel C Côté",
+        "Christophe Proulx",
+        "Agessandro Abrahao",
+        "Lorne Zinman",
+        "Janice Robertson",
+        "Thomas M Durcan",
+        "Melanie A Woodin",
+        "Antoine G Godin",
+        "Yves De Koninck"
+      ],
+      "journal": "Science translational medicine",
+      "publication_date": "2026-12-09",
+      "pmid": "43159451",
+      "doi": "10.1126/scitranslmed.adx3674",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43159451/",
+      "abstract": "Hyperexcitability in cells throughout the corticospinal tract is a presymptomatic feature of amyotrophic lateral sclerosis (ALS) associated with lethal motor degeneration. Disinhibition is a possible cause of this hyperexcitability, potentially implicating the central nervous system-specific potassium chloride cotransporter KCC2. As a core regulator of GABAergic inhibition, KCC2 has been implicated in several neurological disorders. Here, we show that KCC2 is down-regulated in the membranes of motor cortex neurons in postmortem tissue from patients with SOD1-ALS, C9orf72-ALS, and sporadic ALS. Increased protein levels of KCC2 were found in plasma and cerebrospinal fluid of patients with ALS and mice harboring the SOD1G93A mutation. Longitudinal analysis of disease progression in both SOD1G93A and Prp-TDP43A315T mice revealed that deficits in KCC2 membrane levels in cortical and spinal motor neurons were already present during the presymptomatic phase. Treatment with the KCC2-enhancing compounds CLP290 and prochlorperazine (PCPZ) restored KCC2 membrane expression and chloride extrusion capacity, delayed motor deficit onset, and extended life span by up to 2 months in mutant mice. Decreased KCC2 expression in human-derived neurons differentiated from induced pluripotent stem cells harboring the SOD1G93A mutation was rescued by PCPZ treatment. Acute administration of KCC2 enhancers restored chloride transport in presymptomatic and symptomatic mice and reversed cortical motor neuron hyperexcitability in awake behaving mutant mice. These findings identify KCC2 as potential early marker and therapeutic target for ALS.",
+      "mesh_terms": [
+        "Animals",
+        "K Cl- Cotransporters",
+        "Symporters",
+        "Amyotrophic Lateral Sclerosis",
+        "Humans",
+        "Motor Neurons",
+        "Disease Models, Animal",
+        "Mice",
+        "Female",
+        "Mice, Transgenic",
+        "Induced Pluripotent Stem Cells",
+        "Male",
+        "Carboxylic Acids",
+        "Indenes"
+      ],
+      "keywords": [],
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
+      "id": "43158879",
+      "event_key": "pubmed:43158879",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Axon initial segment architecture and vulnerability in amyotrophic lateral sclerosis.",
+      "authors": [
+        "Berk Uluçay",
+        "Hanife Bayraktar",
+        "Pınar Öz"
+      ],
+      "journal": "Neurological sciences : official journal of the Italian Neurological Society and of the Italian Society of Clinical Neurophysiology",
+      "publication_date": "2026-12-09",
+      "pmid": "43158879",
+      "doi": "10.1007/s10072-026-09610-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158879/",
+      "abstract": "The axon initial segment (AIS) is a highly specialized proximal axonal domain necessary for action potential initiation, neuronal polarity maintenance, and regulation of axonal transport. Disruption of the integrity of AIS has become a recurrent yet incompletely understood feature of amyotrophic lateral sclerosis (ALS) in motor neurons, which are among the most morphologically and metabolically vulnerable neurons. Although ALS is genetically heterogeneous, disease progression commonly involves early axonal transport defects, cytoskeletal pathology, and altered intrinsic excitability, raising the question of how these processes spatially intersect within motor neurons. Here, we integrate molecular, structural, and functional evidence to propose a testable framework in which impairment of a proximal axonal cytoskeletal 'permissive zone' may contribute to AIS pathology in ALS by influencing AIS assembly, positioning, and plasticity. We examine how Ankyrin-G-dependent scaffolding, βIV-spectrin-actin periodicity, TRIM46-mediated microtubule fasciculation, and neurofilament phosphorylation gradients cooperate to establish this permissive environment. Across major ALS genotypes (SOD1, C9orf72, TARDBP, FUS), mutation-specific upstream insults may differentially affect this proximal axonal environment through mechanical distortion, impaired axonal transport, or transcriptional dysregulation, producing distinct yet convergent AIS phenotypes. We further review evidence for mutation-dependent temporal relationships between AIS remodeling and intrinsic hyperexcitability, indicating that AIS dysfunction may function both as an early pathogenic contributor and as a maladaptive response to sustained cellular stress. Finally, we discuss the neuropathological and therapeutic implications ofthe potential contribution of proximal axonal architecture to distal axonopathy and neuromuscular junction degeneration in ALS.",
+      "mesh_terms": [
+        "Amyotrophic Lateral Sclerosis",
+        "Humans",
+        "Axon Initial Segment",
+        "Animals",
+        "Motor Neurons"
+      ],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Ankyrin-G",
+        "Axon initial segment",
+        "Motor neuron degeneration",
+        "Neurofilament pathology",
+        "Proximal axonal cytoskeleton"
+      ],
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
+      "id": "43158861",
+      "event_key": "pubmed:43158861",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Genotype-associated heterogeneity of brain glucose metabolism in amyotrophic lateral sclerosis: A multimodal 18F-FDG PET study.",
+      "authors": [
+        "Wenjie Sun",
+        "Jinfan Zhang",
+        "Xueying Wang",
+        "Feifei Wu",
+        "Jingyu Wang",
+        "Ziqin Liu",
+        "Yan Fu",
+        "Ye Zhu",
+        "Junling Wang",
+        "Yuanchao Zhang",
+        "Alessandro Grecucci",
+        "Bihong T Chen",
+        "Xiaoping Yi"
+      ],
+      "journal": "European journal of nuclear medicine and molecular imaging",
+      "publication_date": "2026-12-09",
+      "pmid": "43158861",
+      "doi": "10.1007/s00259-026-08331-1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158861/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis (ALS) has marked genetic and phenotypic heterogeneity. While 18F-FDG PET reveals macroscopic metabolic alterations, how rare-variant carrier status variant status relates to distinct brain topographies and the associated molecular signatures remains to be elucidated.\n\nMETHODS: We prospectively enrolled 127 patients with ALS and 128 healthy controls. Whole-exome sequencing stratified the patients into two subgroups according to predefined rare-variant screening criteria: ALS-mut (patients carrying at least one qualifying variant, n = 60) and ALS-nonmut (patients carrying no qualifying variant, n = 67). We integrated brain 18F-FDG PET with partial least squares correlation, spatial transcriptomics, neurotransmitter receptor mapping, and survival analysis to assess subgroup-specific pathophysiology of ALS.\n\nRESULTS: Both subgroups of patients with ALS shared a core metabolic pattern of striato-thalamo-cerebellar hypometabolism and prefrontal-cingulate hypermetabolism. However, the trajectories of their metabolic patterns diverged, with the ALS-mut subgroup exhibiting focal motor-centric metabolic derangement covarying with rapid motor decline and poorer survival, whereas the ALS-nonmut subgroup showed diffuse limbic and posterior cortical propagation associated with extra-motor manifestations and better cortical-reserve survival. Transcriptomic mapping identified brain hypometabolism being associated with synaptic bioenergetic failure for both subgroups. On the other hand, hypermetabolism was different between the two subgroups, with the ALS-mut subgroup spatially tracking cell-stress responses, while ALS-nonmut subgroup spatially reflected RNA-splicing and proteostasis dysfunction. Both subgroups shared serotonergic involvement, while cholinergic involvement was specific to the ALS-nonmut subgroup.\n\nCONCLUSION: ALS-mut and ALS-nonmut subgroups shared a foundational subcortical metabolic alteration but followed divergent cortical and molecular trajectories. Bridging neuroimaging with transcriptomics revealed an exploratory, hypothesis-generating molecular dichotomy spatially associated with ALS heterogeneity, underscoring the need for subgroup-specific prognostic modeling and trial design.",
+      "mesh_terms": [
+        "Humans",
+        "Amyotrophic Lateral Sclerosis",
+        "Fluorodeoxyglucose F18",
+        "Positron-Emission Tomography",
+        "Female",
+        "Brain",
+        "Glucose",
+        "Male",
+        "Middle Aged",
+        "Genotype",
+        "Genetic Heterogeneity",
+        "Aged",
+        "Multimodal Imaging"
+      ],
+      "keywords": [
+        "18F-FDG PET/CT",
+        "Amyotrophic lateral sclerosis",
+        "Genotype–phenotype associations",
+        "Neuroimaging-transcription association",
+        "Rare-variant carrier status"
+      ],
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
+      "id": "43158529",
+      "event_key": "pubmed:43158529",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Nitric oxide-targeted neuroprotective strategies: preclinical and clinical evidence in neurodegenerative conditions.",
+      "authors": [
+        "Huanyu Zhu",
+        "Shouyun Du",
+        "Yongjin Zhang",
+        "Xiaojing Li",
+        "Jing Li",
+        "Jiahui Shen",
+        "Zenglin Cai"
+      ],
+      "journal": "Medical gas research",
+      "publication_date": "2026-12-09",
+      "pmid": "43158529",
+      "doi": "10.4103/mgr.MEDGASRES-D-26-00212",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158529/",
+      "abstract": "Nitric oxide contributes to oxidative and nitrosative injury across neurodegenerative diseases, but the therapeutic value targeting nitric oxide pathways remains unclear. We therefore conducted a systematic review to determine whether the evidence direction for nitric oxide-targeted neuroprotective strategies converge across major neurodegenerative diseases, and to assess the strength and maturity of the evidence supporting clinical translation. This review examined preclinical and clinical studies of nitric oxide-targeted neuroprotective strategies in Alzheimer's disease, Parkinson's disease, amyotrophic lateral sclerosis, and Huntington's disease. PubMed was searched on August 29, 2026, without date restriction, using six topic blocks combining nitric oxide-pathway and disease terms. Two reviewers independently screened titles and abstracts; data extraction was verified by a second reviewer. Evidence direction was classified as protective, negative, mechanistic, biomarker-only, or supportive. Risk of bias was appraised at the abstract level. Of 8348 unique records, 58 studies met inclusion criteria (50 primary studies, 3 existing systematic reviews or meta-analyses, and 5 background reviews). Protective effects were reported for 29 of the 32 intervention records (29 of the 58 included records overall). Neuronal nitric oxide synthase inhibition was protective in Parkinson's disease and Alzheimer's disease models and in a wobbler mouse model, but negative results appeared in Alzheimer's disease (chronic nitric oxide synthase blockade worsened amyloid pathology) and amyotrophic lateral sclerosis (nitric oxide synthase inhibition did not alter disease course). Free-radical scavenging with edaravone showed the most consistent protective signal in amyotrophic lateral sclerosis, supported by phase II and long-term observational data. Human evidence was limited to biomarker and genetic analyses, one randomized trial of dietary nitrate in Alzheimer's disease, real-world data on sildenafil in Alzheimer's disease, and phase II, biomarker, and long-term observational studies of edaravone in amyotrophic lateral sclerosis. Preclinical evidence supports nitric oxide-targeted neuroprotection across major neurodegenerative diseases, but the signal is disease-specific, partially contradictory, and largely confined to early translational stages. Rigorous preclinical replication and randomized clinical trials with defined mechanisms are needed before clinical translation.",
+      "mesh_terms": [],
+      "keywords": [
+        "Alzheimer’s disease",
+        "Parkinson’s disease",
+        "amyotrophic lateral sclerosis",
+        "neuroprotection",
+        "nitric oxide",
+        "nitrosative stress",
+        "peroxynitrite",
+        "systematic review"
+      ],
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
+      "id": "43158303",
+      "event_key": "pubmed:43158303",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Age-Dependent Penetrance of TARDBP P.G376D in a Multigenerational Family with Amyotrophic Lateral Sclerosis.",
+      "authors": [
+        "Paola Ruffo",
+        "Maurizio Grassano",
+        "Rossella Spataro",
+        "Andrea Calvo",
+        "Adriano Chiò",
+        "Francesca Luisa Conforti"
+      ],
+      "journal": "Annals of neurology",
+      "publication_date": "2026-12-09",
+      "pmid": "43158303",
+      "doi": "10.1002/ana.78422",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43158303/",
+      "abstract": "Age-specific penetrance estimates for TARDBP p.G376D, an amyotrophic lateral sclerosis-causing mutation, are lacking. We applied Kaplan-Meier survival analysis to 30 genotyped carriers from a large Italian family, using onset age as the event and death or last-contact age as censoring. Crude penetrance was 43.3% (13/30 affected); age-corrected cumulative penetrance rose from 3.6% by age 30 to 87.0% by age 70 years, then plateaued. Mean onset age was 47.8 years; mean survival from onset, 4.1 years. The p.G376D penetrance approaches that of C9orf72 expansions and substantially exceeds values derived from cross-sectional analysis: these results inform genetic counseling for TARDBP and potentially other amyotrophic lateral sclerosis-related genes. ANN NEUROL 2026.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
       "id": "43155762",
       "event_key": "pubmed:43155762",
       "source_id": "pubmed",
@@ -141,7 +431,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43155290",
@@ -167,7 +457,7 @@
       "keywords": [],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43155131",
@@ -195,7 +485,7 @@
       "keywords": [],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43154922",
@@ -226,7 +516,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43154077",
@@ -264,7 +554,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43153290",
@@ -286,7 +576,7 @@
       "keywords": [],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43152665",
@@ -340,7 +630,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43152635",
@@ -378,7 +668,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43150867",
@@ -416,7 +706,71 @@
       ],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
+      "id": "43161680",
+      "event_key": "pubmed:43161680",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Prevalence of white matter hyperintensities varies across the frontotemporal lobar degeneration & Alzheimer's disease spectrum: a multicenter study.",
+      "authors": [
+        "Qiong Wu",
+        "Markus Ponleitner",
+        "Navid Shekarchizadeh",
+        "Karsten Mueller",
+        "Xia Zhang",
+        "Sarah Anderl-Straub",
+        "Janine Diehl-Schmid",
+        "Klaus Fassbender",
+        "Klaus Fliessbach",
+        "Johannes Kornhuber",
+        "Holger Jahn",
+        "Jan Kassubek",
+        "Martin Lauer",
+        "Johannes Levin",
+        "Johannes Prudlo",
+        "Sonja Schönecker",
+        "Matthis Synofzik",
+        "Jens Wiltfang",
+        "Jochen Weishaupt",
+        "Markus Otto",
+        "Wolfgang Köhler",
+        "Matthias L Schroeter",
+        "FTLD Consortium Germany"
+      ],
+      "journal": "Alzheimer's research & therapy",
+      "publication_date": "2026-12-07",
+      "pmid": "43161680",
+      "doi": "10.1186/s13195-026-02274-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43161680/",
+      "abstract": "BACKGROUND: White matter hyperintensities (WMH) are common in aging and Alzheimer's disease (AD), but their role in frontotemporal lobar degeneration (FTLD) syndromes remains poorly understood. Most prior studies have focused on genetic cohorts or individual syndromes, leaving the prevalence, distribution, and clinical significance of WMH across the full FTLD spectrum uncertain.\n\nMETHODS: We analyzed data from the multicenter German FTLD consortium including 971 participants classified into 10 groups. WMH were rated on axial FLAIR MRI using the Fazekas scale, separately for periventricular (PVH) and deep white matter hyperintensities (DWMH) in each hemisphere. Group differences in WMH prevalence were assessed using chi-square tests followed by pairwise comparisons. Ordinal logistic regression evaluated the effects of diagnosis and demographic/clinical covariates. Polynomial and piecewise models were used to characterize the trajectory of age-related WMH accumulation. Partial Spearman correlations examined associations between WMH and cognitive measures adjusting for age and sex.\n\nRESULTS: Clinically relevant WMH prevalence varied substantially across groups (χ²(9) = 35.93, p < 0.0001). Rates were lowest in HC, MCI, CBS, bvFTD (< 20%), and highest in ALS+bvFTD (41.7%) and PSP (35.8%). Ordinal regression models confirmed significant diagnostic effects, particularly higher PVH burden in ALS+bvFTD and PSP, lowest DWMH in CBS, and AD and lvPPA showing more DWMH than bvFTD. Age emerged as the strongest determinant of WMH across all analyses. Piecewise models identified age-related change points around 43 years and between the mid-sixties and early seventies. WMH burden correlated negatively with MMSE after adjustment for age and sex.\n\nCONCLUSION: This study provides the first systematic evaluation of WMH across the full FTLD spectrum alongside AD, MCI and lvPPA. This multicenter study indicates that WMH burden varied significantly by syndrome, being highest for PVH in ALS+bvFTD and lowest for DWMH in CBS. Furthermore, bvFTD showed less DWMH burden if compared with AD and lvPPA. Age is the strongest determinant, with onset in midlife and accelerated accumulation after mid-sixties. These findings demonstrate that Fazekas ratings, well established in clinical routine, while less sensitive than volumetric methods, reliably capture clinically meaningful WMH, syndrome-specific patterns, and cognition-related effects.",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Male",
+        "Frontotemporal Lobar Degeneration",
+        "Alzheimer Disease",
+        "White Matter",
+        "Magnetic Resonance Imaging",
+        "Prevalence",
+        "Aged",
+        "Middle Aged",
+        "Brain",
+        "Neuropsychological Tests",
+        "Aged, 80 and over"
+      ],
+      "keywords": [
+        "FLAIR",
+        "Fazekas scale",
+        "Frontotemporal lobar degeneration",
+        "Neurodegeneration",
+        "White matter hyperintensities"
+      ],
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43145597",
@@ -452,7 +806,7 @@
       ],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43143615",
@@ -1083,7 +1437,7 @@
       ],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43138836",
@@ -1394,6 +1748,37 @@
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
       "last_seen_at": "2026-12-05T08:15:39Z"
+    },
+    {
+      "id": "43160661",
+      "event_key": "pubmed:43160661",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "[Blood Lactate Levels in Amyotrophic Lateral Sclerosis: Potential as a Biomarker for Predicting Weight Loss and Survival].",
+      "authors": [
+        "Ryutaro Nakamura",
+        "Frederik J Steyn",
+        "Shyuan T Ngo",
+        "Makoto Urushitani"
+      ],
+      "journal": "Brain and nerve = Shinkei kenkyu no shinpo",
+      "publication_date": "2026-12-01",
+      "pmid": "43160661",
+      "doi": "10.11477/mf.188160960780121313",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160661/",
+      "abstract": "Weight loss is closely associated with survival outcomes in amyotrophic lateral sclerosis (ALS), making its early prediction clinically important; however, no reliable biomarker has yet been identified. Recently, blood lactate has emerged as a candidate biomarker, as it is an important energy substrate for the whole body. Individuals with ALS having lower blood lactate levels have been reported to experience greater weight loss over the subsequent three months and are at risk of earlier death. Future studies should evaluate the effectiveness of intensive nutritional interventions guided by blood lactate levels, and promote the development of treatments targeting lactate metabolism.",
+      "mesh_terms": [
+        "Amyotrophic Lateral Sclerosis",
+        "Humans",
+        "Weight Loss",
+        "Biomarkers",
+        "Lactic Acid"
+      ],
+      "keywords": [],
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43142979",
@@ -3689,6 +4074,67 @@
       "last_seen_at": "2026-11-28T08:18:38Z"
     },
     {
+      "id": "43157084",
+      "event_key": "pubmed:43157084",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Clinical positioning of risdiplam in spinal muscular atrophy: a narrative review.",
+      "authors": [
+        "Li Song",
+        "Tongying Yi"
+      ],
+      "journal": "Frontiers in neuroscience",
+      "publication_date": "2026-11-24",
+      "pmid": "43157084",
+      "doi": "10.3389/fnins.2026.1943200",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157084/",
+      "abstract": "Spinal muscular atrophy (SMA) is a severe inherited neuromuscular disorder caused by loss of SMN1 and deficiency of survival motor neuron (SMN) protein. Three therapeutic approaches to SMN restoration are now approved: oral SMN2 splicing modulation with risdiplam (RG7916; Evrysdi), intrathecal antisense oligonucleotide, and AAV9-mediated gene replacement. This narrative review, supported by a search of PubMed/MEDLINE, Embase, and Web of Science Core Collection through October 2, 2026, examines how risdiplam is positioned among these options. Risdiplam is distinguished by oral once-daily administration that avoids repeated intrathecal procedures, eligibility across a broad age range and the full disease spectrum, and systemic rather than CNS-restricted exposure; these features make it a practical choice when intrathecal access is difficult and a therapy to which patients can be switched after prior treatment. Evidence for risdiplam is strongest for treatment before symptom onset and for functional stabilization in later-onset disease, and weakest for switching and combination strategies; pharmacodynamic activity is retained after prior therapy, but switching has not been shown to improve outcomes relative to continued treatment. Because no head-to-head trials exist, positioning currently rests on practical considerations-route, procedural and monitoring burden, adherence, cost, and access-rather than on demonstrated differences in efficacy.",
+      "mesh_terms": [],
+      "keywords": [
+        "SMN2 splicing modifier",
+        "motor neuron disease",
+        "narrative review",
+        "risdiplam",
+        "spinal muscular atrophy",
+        "treatment positioning"
+      ],
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
+      "id": "43157064",
+      "event_key": "pubmed:43157064",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Neuroimmune mechanisms and therapeutic opportunities in amyotrophic lateral sclerosis.",
+      "authors": [
+        "Kawaljit Kaur"
+      ],
+      "journal": "Frontiers in aging neuroscience",
+      "publication_date": "2026-11-24",
+      "pmid": "43157064",
+      "doi": "10.3389/fnagi.2026.2035081",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43157064/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a heterogeneous neurodegenerative disease in which motor neuron injury is accompanied by changes in glial and peripheral immune function. Genetic susceptibility, abnormal ribonucleic acid (RNA) processing, protein pathology, mitochondrial injury, and impaired cellular clearance can activate inflammatory pathways. Cytotoxic and regulatory lymphocytes may amplify or restrain injury. This review examines findings from human immune profiling, functional assays, tissue studies, and experimental models, with particular emphasis on natural killer (NK) cells, CD8+ T cells, regulatory T cells (Tregs), and genotype-dependent microglial responses. The findings indicate that immune effects vary with cell type, tissue compartment, genotype, and disease stage. Small human cohorts, stimulated peripheral assays, and animal interventions provide a basis for testing these mechanisms. Direct motor neuron targeting in patients and clinical efficacy requires separate evidence. This review also examines how genetic and injury biomarkers may help define patient groups and how investigational immune, RNA-directed, microbiome, and combination strategies fit alongside current treatment and multidisciplinary care. The negative trials illustrate why target engagement must be evaluated alongside clinical outcomes. Independent replication, studies in human neuronal-glial systems, and controlled trials in prospectively defined groups will help determine which approaches preserve function, breathing, or survival with acceptable treatment burden.",
+      "mesh_terms": [],
+      "keywords": [
+        "CD8+ T cells",
+        "amyotrophic lateral sclerosis",
+        "biomarkers",
+        "immunotherapy",
+        "microglia",
+        "natural killer cells",
+        "neuroimmunology",
+        "regulatory T cells"
+      ],
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
       "id": "43141441",
       "event_key": "pubmed:43141441",
       "source_id": "pubmed",
@@ -3866,7 +4312,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43134676",
@@ -13731,6 +14177,36 @@
       "last_seen_at": "2026-10-21T05:10:26Z"
     },
     {
+      "id": "43160901",
+      "event_key": "pubmed:43160901",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Cuproptosis-related genes reveal related typing, prognosis, and immunological features of amyotrophic lateral sclerosis: A comprehensive landscape assessed through machine learning algorithms, risk model construction, and verification.",
+      "authors": [
+        "Ziwei Gong",
+        "Binbin Wei"
+      ],
+      "journal": "Journal, genetic engineering & biotechnology",
+      "publication_date": "2026-10-16",
+      "pmid": "43160901",
+      "doi": "10.1016/j.jgeb.2026.100835",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43160901/",
+      "abstract": "BACKGROUND: Cuproptosis, a recently identified cell death form, is closely associated with amyotrophic lateral sclerosis (ALS), a debilitating neurological disease characterized by motor neuron degeneration. This study investigated the potential involvement of Cuproptosis-Related Genes (CRGs) in ALS pathogenesis.\n\nMETHODS: The ALS-related peripheral blood dataset (GSE112681) from the Gene Expression Omnibus (GEO) database was used to identify CR-DEGs, followed by enrichment analysis. CIBERSORT algorithm and correlation analysis revealed the immune cell infiltration in ALS patients and the correlation between immune cells and CR-DEGs. Machine learning algorithms were used to identify key CR-DEGs, perform GSEA, and construct a risk model. Reverse Transcription Quantitative Real-Time Polymerase Chain Reaction (RT-qPCR) was used to detect the expression level of key CR-DEGs. Consensus clustering analysis was used to divide 397 ALS patients into two subclusters (C1 and C2) based on key CR-DEGs. Multivariate Cox regression analyzed clinical attributes and survival. Model accuracy was validated using receiver operating characteristic (ROC) curves, calibration curves, and two external datasets.\n\nRESULTS: Eight CR-DEGs including Nuclear Factor Erythroid 2-Like 2 (NFE2L2), Ferredoxin 1 (FDX1), Lipoyltransferase 1 (LIRT1), Glutaminase (GLS), and Dihydrolipoamide S-Succinyltransferase (DLST) involved in tricarboxylic acid (TCA) cycle and various mitochondrial metabolic pathways, were identified. Various types of immune cells infiltrated in the peripheral blood of ALS patients, which was correlated with CR-DEGs. Machine learning algorithms identified five key CR-DEGs enriched in multi-substance metabolism, immune- and ALS-related pathways. The nomogram constructed based on CR-DEGs highly predicted ALS incidence risk and prognosis. RT-qPCR results indicated that compared to normal individuals, the expression levels of NFE2L2, FDX1, and LIPT1 were increased in the peripheral blood of ALS patients, whereas those of GLS and DLST were decreased. Subsequently, GSEA results demonstrated significant upregulation of cuproptosis, apoptosis, multiple immune responses, and substance metabolism pathways in C1, which corresponded to a shortened survival period. Conversely, C2 exhibited upregulation of the myogenesis pathway, indicating a relatively favorable prognosis. The nomogram confirmed cuproptosis as a significant prognostic risk factor, especially for ALS patients with early- and bulbar-onset symptoms. Nomogram based on cuproptosis levels accurately predicted ALS prognosis and survival.\n\nCONCLUSIONS: This study offers initial insights into the association between CR-DEGs and ALS and presents a risk prediction model for future investigations into ALS mechanisms and potential biomarkers.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Cuproptosis",
+        "Immunity",
+        "Machine learning",
+        "Nomograms",
+        "Prognosis"
+      ],
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
       "id": "42939372",
       "event_key": "pubmed:42939372",
       "source_id": "pubmed",
@@ -22972,7 +23448,7 @@
       "keywords": [],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "42809873",
@@ -25642,7 +26118,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "42797450",
@@ -28714,7 +29190,7 @@
       ],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "43085363",

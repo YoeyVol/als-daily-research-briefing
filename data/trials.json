@@ -1,9 +1,83 @@
 {
-  "updated_at": "2026-12-09T11:52:37Z",
+  "updated_at": "2026-12-10T14:45:50Z",
   "new_keys": [
-    "clinicaltrials:NCT07290062:2026-12-08"
+    "clinicaltrials:NCT06201650:2026-12-10",
+    "clinicaltrials:NCT07983547:2026-12-09",
+    "clinicaltrials:NCT04856982:2026-12-09"
   ],
   "items": [
+    {
+      "id": "NCT06201650",
+      "event_key": "clinicaltrials:NCT06201650:2026-12-10",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT06201650",
+      "title": "Neurofilament Light Chain in Amyotrophic Lateral Sclerosis",
+      "sponsor": "Charite University, Berlin, Germany",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Diagnostic_Test: Neurofilament light chain"
+      ],
+      "start_date": "2020-11-11",
+      "last_update_date": "2026-12-10",
+      "url": "https://clinicaltrials.gov/study/NCT06201650",
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
+      "id": "NCT07983547",
+      "event_key": "clinicaltrials:NCT07983547:2026-12-09",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07983547",
+      "title": "A Powered Neck Exoskeleton for ALS Neck Weakness",
+      "sponsor": "University of Utah",
+      "phase": [
+        "NA"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Device: Powered neck exoskeleton",
+        "Device: Head-up static neck collar",
+        "Device: hand-held dynamometer"
+      ],
+      "start_date": "2026-12",
+      "last_update_date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT07983547",
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-12-10T14:45:50Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
+      "id": "NCT04856982",
+      "event_key": "clinicaltrials:NCT04856982:2026-12-09",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT04856982",
+      "title": "Study to Learn If Tofersen (BIIB067) Can Delay ALS Symptoms and About Its Safety in Adults With a SOD1 Gene Mutation Who Have Not Yet Developed ALS Symptoms",
+      "sponsor": "Biogen",
+      "phase": [
+        "PHASE3"
+      ],
+      "recruitment_status": "ACTIVE_NOT_RECRUITING",
+      "intervention": [
+        "Drug: Tofersen",
+        "Drug: Placebo"
+      ],
+      "start_date": "2021-05-17",
+      "last_update_date": "2026-12-09",
+      "url": "https://clinicaltrials.gov/study/NCT04856982",
+      "collected_at": "2026-12-10T14:45:50Z",
+      "first_seen_at": "2026-10-21T05:10:26Z",
+      "last_seen_at": "2026-12-10T14:45:50Z"
+    },
     {
       "id": "NCT07290062",
       "event_key": "clinicaltrials:NCT07290062:2026-12-08",
@@ -25,7 +99,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07290062",
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-09-24T05:13:16Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "NCT07088159",
@@ -48,7 +122,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07088159",
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-09-26T05:19:21Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "NCT05409508",
@@ -72,7 +146,7 @@
       "url": "https://clinicaltrials.gov/study/NCT05409508",
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "NCT01925196",
@@ -95,7 +169,7 @@
       "url": "https://clinicaltrials.gov/study/NCT01925196",
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-09-17T05:09:43Z",
-      "last_seen_at": "2026-12-09T11:52:37Z"
+      "last_seen_at": "2026-12-10T14:45:50Z"
     },
     {
       "id": "NCT07571174",
@@ -1637,30 +1711,6 @@
       "url": "https://clinicaltrials.gov/study/NCT06881979",
       "collected_at": "2026-11-05T07:12:52Z",
       "first_seen_at": "2026-09-22T05:16:34Z",
-      "last_seen_at": "2026-11-07T06:27:21Z"
-    },
-    {
-      "id": "NCT04856982",
-      "event_key": "clinicaltrials:NCT04856982:2026-11-04",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT04856982",
-      "title": "Study to Learn If Tofersen (BIIB067) Can Delay ALS Symptoms and About Its Safety in Adults With a SOD1 Gene Mutation Who Have Not Yet Developed ALS Symptoms",
-      "sponsor": "Biogen",
-      "phase": [
-        "PHASE3"
-      ],
-      "recruitment_status": "ACTIVE_NOT_RECRUITING",
-      "intervention": [
-        "Drug: Tofersen",
-        "Drug: Placebo"
-      ],
-      "start_date": "2021-05-17",
-      "last_update_date": "2026-11-04",
-      "url": "https://clinicaltrials.gov/study/NCT04856982",
-      "collected_at": "2026-11-05T07:12:52Z",
-      "first_seen_at": "2026-10-21T05:10:26Z",
       "last_seen_at": "2026-11-07T06:27:21Z"
     },
     {
