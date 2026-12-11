@@ -1,11 +1,135 @@
 {
-  "updated_at": "2026-12-10T14:45:50Z",
+  "updated_at": "2026-12-11T15:36:46Z",
   "new_keys": [
-    "clinicaltrials:NCT06201650:2026-12-10",
-    "clinicaltrials:NCT07983547:2026-12-09",
-    "clinicaltrials:NCT04856982:2026-12-09"
+    "clinicaltrials:NCT04654689:2026-12-11",
+    "clinicaltrials:NCT07118319:2026-12-11",
+    "clinicaltrials:NCT04768972:2026-12-11",
+    "clinicaltrials:NCT07987694:2026-12-11",
+    "clinicaltrials:NCT07989228:2026-12-11"
   ],
   "items": [
+    {
+      "id": "NCT07989228",
+      "event_key": "clinicaltrials:NCT07989228:2026-12-11",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07989228",
+      "title": "RB-ADSC in Amyotrophic Lateral Sclerosis",
+      "sponsor": "Regeneration Biomedical, Inc.",
+      "phase": [
+        "PHASE2"
+      ],
+      "recruitment_status": "NOT_YET_RECRUITING",
+      "intervention": [
+        "Drug: RB-ADSC",
+        "Drug: Placebo"
+      ],
+      "start_date": "2027-02-01",
+      "last_update_date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT07989228",
+      "collected_at": "2026-12-11T15:36:46Z",
+      "first_seen_at": "2026-12-11T15:36:46Z",
+      "last_seen_at": "2026-12-11T15:36:46Z"
+    },
+    {
+      "id": "NCT07987694",
+      "event_key": "clinicaltrials:NCT07987694:2026-12-11",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07987694",
+      "title": "A Phase 2 Evaluation of CST-210 in Amyotrophic Lateral Sclerosis",
+      "sponsor": "CuraSen Therapeutics, Inc.",
+      "phase": [
+        "PHASE2"
+      ],
+      "recruitment_status": "NOT_YET_RECRUITING",
+      "intervention": [
+        "Drug: CST-210",
+        "Drug: Placebo"
+      ],
+      "start_date": "2027-07",
+      "last_update_date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT07987694",
+      "collected_at": "2026-12-11T15:36:46Z",
+      "first_seen_at": "2026-12-11T15:36:46Z",
+      "last_seen_at": "2026-12-11T15:36:46Z"
+    },
+    {
+      "id": "NCT07118319",
+      "event_key": "clinicaltrials:NCT07118319:2026-12-11",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07118319",
+      "title": "The Safety, Tolerability and Preliminary Efficacy of Derived Motor Neuron Progenitor Cells (XS228CN) in Subjects With Amyotrophic Lateral Sclerosis",
+      "sponsor": "XellSmart Therapeutics (Shanghai) Co., Ltd.",
+      "phase": [
+        "PHASE1"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Drug: Human Allogeneic Induced Pluripotent Stem Cells (iPSCs) -Derived Motor Neuron Progenitor Cells (XS228CN)"
+      ],
+      "start_date": "2025-09-15",
+      "last_update_date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT07118319",
+      "collected_at": "2026-12-11T15:36:46Z",
+      "first_seen_at": "2026-12-11T15:36:46Z",
+      "last_seen_at": "2026-12-11T15:36:46Z"
+    },
+    {
+      "id": "NCT04768972",
+      "event_key": "clinicaltrials:NCT04768972:2026-12-11",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT04768972",
+      "title": "FUSION: A Study to Evaluate the Efficacy, Safety, Pharmacokinetics and Pharmacodynamics of ION363 in Amyotrophic Lateral Sclerosis Participants With Fused in Sarcoma Mutations (FUS-ALS)",
+      "sponsor": "Ionis Pharmaceuticals, Inc.",
+      "phase": [
+        "PHASE3"
+      ],
+      "recruitment_status": "ACTIVE_NOT_RECRUITING",
+      "intervention": [
+        "Drug: ION363",
+        "Drug: Placebo"
+      ],
+      "start_date": "2021-06-14",
+      "last_update_date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT04768972",
+      "collected_at": "2026-12-11T15:36:46Z",
+      "first_seen_at": "2026-12-11T15:36:46Z",
+      "last_seen_at": "2026-12-11T15:36:46Z"
+    },
+    {
+      "id": "NCT04654689",
+      "event_key": "clinicaltrials:NCT04654689:2026-12-11",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT04654689",
+      "title": "Impact of the Combined Treatment of Liposomed Polyphenols With G04CB02 on the ALS Patients",
+      "sponsor": "Fundación Universidad Católica de Valencia San Vicente Mártir",
+      "phase": [
+        "PHASE2"
+      ],
+      "recruitment_status": "COMPLETED",
+      "intervention": [
+        "Dietary_Supplement: Liposomed polyphenols resveratrol and curcumin",
+        "Other: Placebo for liposomed resveratrol and curcumin",
+        "Dietary_Supplement: Isocaloric Diet",
+        "Drug: G04CB02",
+        "Other: Placebo microcrystalline methylcellulose"
+      ],
+      "start_date": "2021-07-08",
+      "last_update_date": "2026-12-11",
+      "url": "https://clinicaltrials.gov/study/NCT04654689",
+      "collected_at": "2026-12-11T15:36:46Z",
+      "first_seen_at": "2026-10-20T05:09:03Z",
+      "last_seen_at": "2026-12-11T15:36:46Z"
+    },
     {
       "id": "NCT06201650",
       "event_key": "clinicaltrials:NCT06201650:2026-12-10",
@@ -27,7 +151,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06201650",
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "NCT07983547",
@@ -52,7 +176,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07983547",
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "NCT04856982",
@@ -76,7 +200,7 @@
       "url": "https://clinicaltrials.gov/study/NCT04856982",
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-10-21T05:10:26Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "NCT07290062",
@@ -99,7 +223,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07290062",
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-09-24T05:13:16Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "NCT07088159",
@@ -2042,33 +2166,6 @@
       "start_date": "2015-10-30",
       "last_update_date": "2026-10-19",
       "url": "https://clinicaltrials.gov/study/NCT05852418",
-      "collected_at": "2026-10-20T05:09:03Z",
-      "first_seen_at": "2026-10-20T05:09:03Z",
-      "last_seen_at": "2026-10-22T05:14:31Z"
-    },
-    {
-      "id": "NCT04654689",
-      "event_key": "clinicaltrials:NCT04654689:2026-10-19",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT04654689",
-      "title": "Impact of the Combined Treatment of Liposomed Polyphenols With G04CB02 on the ALS Patients",
-      "sponsor": "Fundación Universidad Católica de Valencia San Vicente Mártir",
-      "phase": [
-        "PHASE2"
-      ],
-      "recruitment_status": "COMPLETED",
-      "intervention": [
-        "Dietary_Supplement: Liposomed polyphenols resveratrol and curcumin",
-        "Other: Placebo for liposomed resveratrol and curcumin",
-        "Dietary_Supplement: Isocaloric Diet",
-        "Drug: G04CB02",
-        "Other: Placebo microcrystalline methylcellulose"
-      ],
-      "start_date": "2021-07-08",
-      "last_update_date": "2026-10-19",
-      "url": "https://clinicaltrials.gov/study/NCT04654689",
       "collected_at": "2026-10-20T05:09:03Z",
       "first_seen_at": "2026-10-20T05:09:03Z",
       "last_seen_at": "2026-10-22T05:14:31Z"

@@ -1,20 +1,48 @@
 {
-  "updated_at": "2026-12-10T14:45:50Z",
+  "updated_at": "2026-12-11T15:36:46Z",
   "new_keys": [
-    "pubmed:43161255",
-    "pubmed:43159808",
-    "pubmed:43159451",
-    "pubmed:43158879",
-    "pubmed:43158861",
-    "pubmed:43158529",
-    "pubmed:43158303",
-    "pubmed:43161680",
-    "pubmed:43160661",
-    "pubmed:43157084",
-    "pubmed:43157064",
-    "pubmed:43160901"
+    "pubmed:43168123",
+    "pubmed:43166828",
+    "pubmed:43166555",
+    "pubmed:43166386",
+    "pubmed:43168412",
+    "pubmed:43162571",
+    "pubmed:43168372"
   ],
   "items": [
+    {
+      "id": "43168123",
+      "event_key": "pubmed:43168123",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Topological Heterogeneity of Human VAPB Is Associated With Cell-Surface Localization and Extracellular Secretion.",
+      "authors": [
+        "Mizuki Tando",
+        "Kanako Tamai",
+        "Takahiro Chihara"
+      ],
+      "journal": "Genes to cells : devoted to molecular & cellular mechanisms",
+      "publication_date": "2027-01-01",
+      "pmid": "43168123",
+      "doi": "10.1111/gtc.70171",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168123/",
+      "abstract": "VAMP-associated protein B (VAPB) is an endoplasmic reticulum (ER) membrane protein whose N-terminal major sperm protein (MSP) domain canonically faces the cytoplasm. Although the MSP domain can function extracellularly, how it gains access to the extracellular space remains unclear. Here, we showed that human VAPB adopts distinct membrane topologies in HeLa cells. MSP-containing N-terminal fragments of both VAPB and its paralog VAPA were detected in the extracellular medium, and cell-surface VAPB exposed its N-terminus extracellularly. Split-GFP and selective membrane permeabilization further revealed a subpopulation of ER-localized VAPB, with its MSP domain facing the ER lumen, in addition to the canonical cytoplasm-oriented population. Amyotrophic lateral sclerosis-associated P56S and T46I mutations reduced cell-surface exposure of VAPB, while an ER lumen-oriented population remained detectable. Similarly, deletion of the MSP domain markedly reduced cell-surface localization. These findings reveal the topological heterogeneity of human VAPB and suggest that the ER lumen-oriented population potentially links ER-localized VAPB to its extracellular function.",
+      "mesh_terms": [],
+      "keywords": [
+        "HeLa cells",
+        "VAMP‐associated protein B",
+        "amyotrophic lateral sclerosis",
+        "endoplasmic reticulum",
+        "major sperm protein domain",
+        "membrane proteins",
+        "protein secretion",
+        "protein topology"
+      ],
+      "collected_at": "2026-12-11T15:36:46Z",
+      "first_seen_at": "2026-12-11T15:36:46Z",
+      "last_seen_at": "2026-12-11T15:36:46Z"
+    },
     {
       "id": "43146390",
       "event_key": "pubmed:43146390",
@@ -112,6 +140,107 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43166828",
+      "event_key": "pubmed:43166828",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Hexokinase 1: A Metabolic Gatekeeper with Multifaceted Roles in Disease Pathogenesis and Therapy.",
+      "authors": [
+        "Jinwen Zhao",
+        "Zhuoshi Wang",
+        "Yin Cao",
+        "Ying Xin",
+        "Xin Jiang"
+      ],
+      "journal": "Molecular metabolism",
+      "publication_date": "2026-12-10",
+      "pmid": "43166828",
+      "doi": "10.1016/j.molmet.2026.102489",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166828/",
+      "abstract": "Hexokinase 1 (HK1), which catalyses the first step of glycolysis, is conventionally regarded as a housekeeping glycolytic protein. Accumulating evidence indicates otherwise: through its N-terminal mitochondrial-binding domain, HK1 behaves as a bifunctional protein whose activities differ markedly between its mitochondrial-bound and cytosolic states, a model in which subcellular localization, rather than expression level alone, shapes HK1 output. Docked on VDAC1 of the outer mitochondrial membrane, HK1 couples glycolysis to oxidative phosphorylation, supports the tricarboxylic-acid cycle, protects against apoptosis mainly through mitochondrial binding, and preserves mitochondrial quality control through Drp1 displacement and Parkin-dependent mitophagy. Detachment can reverse these outputs and, in a cell-type-dependent manner, divert glucose flux towards the pentose phosphate and hexosamine pathways; HK1 has also been implicated in NLRP3 inflammasome activation and pyroptosis. However, these findings are context-dependent, being governed by cell type, HK2 isoform and metabolic state, rather than constituting an obligate universal effect following dissociation. This Review integrates the structural basis of this dichotomy with the transcriptional, epigenetic, post-transcriptional and post-translational layers that set localization, examines how opposite perturbations of the same switch drive cancer, Alzheimer's disease, amyotrophic lateral sclerosis and inflammatory disease, and evaluates preclinical strategies directed at the HK1-VDAC1 interface. We argue that isoform selectivity against HK2, functional redundancy between the isoforms and the absence of biomarkers reporting localization rather than expression are the decisive barriers to clinical translation.",
+      "mesh_terms": [],
+      "keywords": [
+        "Cell death",
+        "Hexokinase 1",
+        "Metabolic reprogramming",
+        "Mitochondria",
+        "Subcellular localization"
+      ],
+      "collected_at": "2026-12-11T15:36:46Z",
+      "first_seen_at": "2026-12-11T15:36:46Z",
+      "last_seen_at": "2026-12-11T15:36:46Z"
+    },
+    {
+      "id": "43166555",
+      "event_key": "pubmed:43166555",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "A TDP-43 perturbation-derived splicing score discriminates ALS from controls and correlates with survival and TDP-43 pathology in postmortem spinal cord.",
+      "authors": [
+        "Takayuki Kanagawa",
+        "Tomo Takegawa-Araki",
+        "Makoto Tamura"
+      ],
+      "journal": "Neurobiology of disease",
+      "publication_date": "2026-12-10",
+      "pmid": "43166555",
+      "doi": "10.1016/j.nbd.2026.107703",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166555/",
+      "abstract": "Loss of nuclear TDP-43 function and consequent RNA splicing disruption are hallmarks of amyotrophic lateral sclerosis (ALS). However, a unified tissue-level readout of TDP-43 loss-of-function (LOF) splicing alterations in the spinal cord has been lacking. Here, we integrate TDP-43-dependent splicing alterations from iPSC-derived neurons with nonlinear machine learning to construct a composite TDP-43 perturbation-derived splicing score across human postmortem spinal cord transcriptomes. This score robustly separates sporadic ALS from controls across independent cohorts and spinal cord regions, recapitulates genetic subtype differences, and correlates with disease duration and TDP-43 pathology burden, outperforming single-event metrics. Interpretability analyses reveal that comparable scores arise through distinct splicing event combinations, with patient stratification identifying exploratory separable subgroups driven by STMN2-, RBM26-, or NCKAP1-associated splicing linked to divergent molecular programs. These findings demonstrate the utility of TDP-43 perturbation-derived splicing features for characterizing ALS-associated splicing patterns and molecular heterogeneity at the individual level.",
+      "mesh_terms": [],
+      "keywords": [
+        "Alternative splicing",
+        "Amyotrophic lateral sclerosis",
+        "Cryptic exon",
+        "Machine learning",
+        "Postmortem transcriptomics",
+        "Spinal cord",
+        "TDP-43"
+      ],
+      "collected_at": "2026-12-11T15:36:46Z",
+      "first_seen_at": "2026-12-11T15:36:46Z",
+      "last_seen_at": "2026-12-11T15:36:46Z"
+    },
+    {
+      "id": "43166386",
+      "event_key": "pubmed:43166386",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Tear fluid biomarkers for ALS: a cross-biofluid NULISA study.",
+      "authors": [
+        "Antonia Franziska Demleitner",
+        "Marisa Nicole Denkinger",
+        "Ana Galhoz",
+        "Laura Tzeplaeff",
+        "Andreas Wolfgang Wolff",
+        "Emily Feneberg",
+        "Michael Patrick Menden",
+        "Nicholas James Ashton",
+        "Paul Lingor"
+      ],
+      "journal": "EBioMedicine",
+      "publication_date": "2026-12-10",
+      "pmid": "43166386",
+      "doi": "10.1016/j.ebiom.2026.106604",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43166386/",
+      "abstract": "BACKGROUND: Reliable biomarkers reflecting central nervous system (CNS) pathology are critically needed in Amyotrophic lateral sclerosis (ALS). While cerebrospinal fluid (CSF) frequently serves as a reference biofluid, its invasive collection limits routine use, whereas blood-based markers often lack CNS specificity. Tear fluid (TF) has emerged as a promising, minimally invasive alternative. Characterisation of neurological biomarkers in TF, however, remains limited, and systematic comparisons with established biofluids are lacking.\n\nMETHODS: We applied the highly sensitive Nucleic Acid-Linked ImmunoSandwich Assay (NULISA) to profile 124 CNS-related proteins in matched TF, CSF, serum, and plasma samples from 58 individuals with ALS and controls. Detectability and protein abundance were compared across biofluids, and disease-associated differences in TF were assessed using linear models.\n\nFINDINGS: NULISA enabled the detection of a broad range of CNS-related proteins across all biofluids, including low-abundance targets in TF. Protein abundance in TF varied with tear composition, consistent with differences between basal and reflex tears. Multiple proteins displayed nominal differences in abundance between ALS and controls in TF, including both concordant alterations across biofluids and TF-specific changes. While overlap in detectable proteins was observed, protein abundance and distribution differed between biofluids. Notably, TF showed greater concordance with CSF than with blood-derived matrices, while retaining distinct expression characteristics.\n\nINTERPRETATION: This study provides a systematic cross-biofluid comparison of CNS-related proteins, including TF, using a highly sensitive multiplex platform. Our findings position TF as a complementary and accessible biofluid for biomarker research in neurological diseases and provide a reference framework for selecting candidate biomarkers for further validation.\n\nFUNDING: P.L. received funding from the Deutsche Forschungsgemeinschaft (EXC 2145 SyNergy-ID 390857198). A.F.D. was supported by the Kommission für Klinische Forschung of the TUM School for Medicine and Health (project H-13).",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Biomarker",
+        "Blood",
+        "CSF",
+        "Neurological disease",
+        "Tear fluid"
+      ],
+      "collected_at": "2026-12-11T15:36:46Z",
+      "first_seen_at": "2026-12-11T15:36:46Z",
+      "last_seen_at": "2026-12-11T15:36:46Z"
+    },
+    {
       "id": "43161255",
       "event_key": "pubmed:43161255",
       "source_id": "pubmed",
@@ -151,7 +280,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43159808",
@@ -185,7 +314,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43159451",
@@ -242,7 +371,7 @@
       "keywords": [],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43158879",
@@ -279,7 +408,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43158861",
@@ -333,7 +462,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43158529",
@@ -370,7 +499,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43158303",
@@ -397,7 +526,7 @@
       "keywords": [],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43155762",
@@ -431,7 +560,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43155290",
@@ -457,7 +586,7 @@
       "keywords": [],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43155131",
@@ -485,7 +614,7 @@
       "keywords": [],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43154922",
@@ -516,7 +645,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43154077",
@@ -554,7 +683,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43153290",
@@ -576,7 +705,7 @@
       "keywords": [],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43152665",
@@ -630,7 +759,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43152635",
@@ -668,7 +797,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43150867",
@@ -706,7 +835,7 @@
       ],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43161680",
@@ -770,7 +899,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43145597",
@@ -1750,6 +1879,49 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43168412",
+      "event_key": "pubmed:43168412",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Supporting Informed Decisions About Post-Mortem Brain and Spinal Cord Donation Among People With Motor Neuron Disease: A Mixed-Methods Study.",
+      "authors": [
+        "Isaac Chau",
+        "Iris Dobrescu",
+        "Zetta Mahlil",
+        "Lila Salaria",
+        "Jessica Gill",
+        "Tracey Millar",
+        "Colin Smith",
+        "Judith Newton",
+        "Bruce Virgo",
+        "Steven Barrett",
+        "Jacqui Casey",
+        "Siddharthan Chandran",
+        "Suvankar Pal",
+        "CARE‐MND Consortium"
+      ],
+      "journal": "Health expectations : an international journal of public participation in health care and health policy",
+      "publication_date": "2026-12-01",
+      "pmid": "43168412",
+      "doi": "10.1111/hex.70974",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168412/",
+      "abstract": "BACKGROUND: Pre-mortem consent for post-mortem brain and spinal cord donation is essential for motor neuron disease (MND) research; little is known about donation decision-making or support needs.\n\nMETHODS: The authors conducted a mixed-methods cross-sectional study among people with MND (pwMND) enroled in CARE-MND, the Scottish MND research register. Clinical, sociodemographic, and attitudinal correlates of willingness were assessed; free-text responses underwent qualitative content analysis.\n\nRESULTS: Of 234 pwMND, 68 (29.1%) responded. Of 24 participants previously approached about donation, 22 (91.7%) consented. Of 44 not previously approached, 19 (43.2%) reported that they would be likely to donate. Among unapproached participants, no clinical or sociodemographic characteristic showed evidence of association with willingness in univariable analyses; adjusted analyses of sex, age at diagnosis and area-level deprivation also showed no evidence of association. Altruism was the most commonly endorsed motivation (31/44; 70.5%). Participants not likely to donate reported greater concerns about inadequate information, family impact, personal, cultural or religious considerations, dissection and funeral arrangements (all p ≤ 0.024). Willingness was associated with perceived benefit of further information (p < 0.001) and preferred timing of donation discussions (p = 0.006). Four categories were identified: contribution to MND research and future benefit, family involvement, information needs and procedural concerns, and sensitive and individualised communications.\n\nCONCLUSIONS: These findings suggest that communication, information provision, family engagement and flexible approaches to discussion may be important in supporting informed decision-making about tissue donation and equitable participation in post-mortem research.\n\nPUBLIC CONTRIBUTION: Three people with lived experience of MND contributed to the development and refinement of the questionnaire, reviewed the study findings and informed their interpretation.",
+      "mesh_terms": [],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "brain banking",
+        "informed consent",
+        "mixed‐methods",
+        "motor neuron disease",
+        "neuropathology",
+        "tissue donation"
+      ],
+      "collected_at": "2026-12-11T15:36:46Z",
+      "first_seen_at": "2026-12-11T15:36:46Z",
+      "last_seen_at": "2026-12-11T15:36:46Z"
+    },
+    {
       "id": "43160661",
       "event_key": "pubmed:43160661",
       "source_id": "pubmed",
@@ -1778,7 +1950,7 @@
       "keywords": [],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43142979",
@@ -3317,6 +3489,40 @@
       "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
+      "id": "43162571",
+      "event_key": "pubmed:43162571",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Post-translational modification crosstalk and systems-level network failure in neurodegeneration.",
+      "authors": [
+        "Min Tang",
+        "Kenny Kodzo Ennah",
+        "Jie Gu",
+        "Haifeng Shi",
+        "Yuzhen Xu",
+        "Xun Gong"
+      ],
+      "journal": "IBRO neuroscience reports",
+      "publication_date": "2026-11-28",
+      "pmid": "43162571",
+      "doi": "10.1016/j.ibneur.2026.11.008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43162571/",
+      "abstract": "Neurodegenerative diseases such as Alzheimer's disease, Parkinson's disease, amyotrophic lateral sclerosis, Huntington's disease, and frontotemporal degeneration are commonly characterized by the accumulation of pathological protein aggregates. However, growing evidence suggests that these aggregates arise from a broader systems-level failure in neuronal regulatory mechanisms. This review proposes that dysregulation of post-translational modification (PTM) networks represents a critical link between metabolic stress, environmental exposure, proteostatic imbalance, and progressive neuronal degeneration across diverse neurodegenerative disorders. PTMs, including phosphorylation, acetylation, ubiquitination, methylation, SUMOylation, redox-dependent modifications, truncation, and emerging acyl marks, function as interconnected signaling systems that regulate protein folding, subcellular localization, degradation, phase behavior, and synaptic adaptability. The review examines how PTM crosstalk reshapes the pathological behavior of aggregation-prone proteins such as tau, α-synuclein, TDP-43, and huntingtin, driving their transition from functional conformations to aggregation-prone proteoforms resistant to cellular clearance mechanisms. Furthermore, this review introduces an integrated exposome PTM framework, highlighting how heavy metals, pesticides, industrial pollutants, microplastics, and nanomaterials disrupt neuronal PTM networks through oxidative stress, mitochondrial dysfunction, and metabolic imbalance. Emerging technologies, including high-resolution proteomics, cryo-electron microscopy, single-cell profiling, and computational systems biology, are further enabling the identification of disease-specific PTM signatures and novel therapeutic targets. By reframing neurodegeneration as a systems-level collapse of coordinated PTM regulation rather than isolated molecular abnormalities, this review integrates protein aggregation, environmental stress, and neuronal network dysfunction into a unified mechanistic framework with important implications for biomarker discovery and precision therapeutics.",
+      "mesh_terms": [],
+      "keywords": [
+        "exposome",
+        "neurodegeneration",
+        "post-translational modifications",
+        "protein aggregation",
+        "proteostasis",
+        "systems biology"
+      ],
+      "collected_at": "2026-12-11T15:36:46Z",
+      "first_seen_at": "2026-12-11T15:36:46Z",
+      "last_seen_at": "2026-12-11T15:36:46Z"
+    },
+    {
       "id": "43111012",
       "event_key": "pubmed:43111012",
       "source_id": "pubmed",
@@ -4101,7 +4307,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43157064",
@@ -4132,7 +4338,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43141441",
@@ -4312,7 +4518,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43134676",
@@ -14204,7 +14410,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "42939372",
@@ -23448,7 +23654,7 @@
       "keywords": [],
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "42809873",
@@ -26118,7 +26324,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-10T14:45:50Z"
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "42797450",
@@ -29148,6 +29354,42 @@
       "collected_at": "2026-09-28T05:44:22Z",
       "first_seen_at": "2026-09-28T05:44:22Z",
       "last_seen_at": "2026-09-30T05:50:41Z"
+    },
+    {
+      "id": "43168372",
+      "event_key": "pubmed:43168372",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Sirtuins and Their Implications in Neurodegenerative Diseases From a Drug Discovery Perspective.",
+      "authors": [
+        "Mary Lun Sian Noo",
+        "Waralee Ruankham",
+        "Francis Ayimbila",
+        "Setthawut Apiraksattayakul",
+        "Tanawut Tantimongcolwat",
+        "Kamonrat Phopin"
+      ],
+      "journal": "WIREs mechanisms of disease",
+      "publication_date": "2026-01-01",
+      "pmid": "43168372",
+      "doi": "10.1002/wsbm.70028",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168372/",
+      "abstract": "Neurodegenerative diseases (NDs), including Alzheimer's disease (AD), Parkinson's disease (PD), Huntington's disease (HD), and amyotrophic lateral sclerosis (ALS), are characterized by progressive neuronal dysfunction driven by interconnected pathological processes such as oxidative stress, neuroinflammation, mitochondrial impairment, and protein aggregation. Among emerging molecular regulators, the sirtuin (SIRT) family of NAD+-dependent enzymes has gained considerable attention due to its multifaceted roles in cellular homeostasis, aging, and neuroprotection. This review provides a comprehensive synthesis of current evidence regarding the involvement of SIRT isoforms (SIRT1-SIRT7) in the molecular pathogenesis of major NDs and evaluates plant-derived compounds proposed to modulate SIRT signaling from a drug-discovery perspective. Particular attention is given to the level of experimental evidence supporting SIRT modulation, distinguishing changes in SIRT expression and downstream signaling from direct enzymatic modulation and target engagement. Although numerous phytochemicals demonstrate SIRT-associated neuroprotective effects in cellular and animal models, their pharmacological characterization remains incomplete. For many compounds, quantitative potency, isoform selectivity, pharmacokinetic-pharmacodynamic relationships, central nervous system (CNS) exposure, and direct target engagement have not been adequately established. Human evidence remains limited, and clinical effects reported for plant-derived compounds have not yet established direct engagement of specific SIRT isoforms in the CNS. Future development of SIRT-associated natural products will therefore require integration of mechanistic pharmacology, cross-isoform profiling, clinically achievable systemic and brain exposure, and pharmacodynamic target-engagement measurements to determine whether preclinical SIRT-associated effects can be translated into therapeutically meaningful interventions.",
+      "mesh_terms": [],
+      "keywords": [
+        "apoptosis",
+        "neurodegenerative disorders",
+        "neuroinflammation",
+        "neuroprotection",
+        "oxidative stress",
+        "plant‐derived compounds",
+        "protein misfolding",
+        "sirtuins"
+      ],
+      "collected_at": "2026-12-11T15:36:46Z",
+      "first_seen_at": "2026-12-11T15:36:46Z",
+      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "43147187",
