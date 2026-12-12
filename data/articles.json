@@ -1,13 +1,18 @@
 {
-  "updated_at": "2026-12-11T15:36:46Z",
+  "updated_at": "2026-12-12T14:59:57Z",
   "new_keys": [
-    "pubmed:43168123",
-    "pubmed:43166828",
-    "pubmed:43166555",
-    "pubmed:43166386",
-    "pubmed:43168412",
-    "pubmed:43162571",
-    "pubmed:43168372"
+    "pubmed:43170924",
+    "pubmed:43172712",
+    "pubmed:43176402",
+    "pubmed:43176389",
+    "pubmed:43176300",
+    "pubmed:43176283",
+    "pubmed:43176178",
+    "pubmed:43176157",
+    "pubmed:43168698",
+    "pubmed:43176100",
+    "pubmed:43176698",
+    "pubmed:43173360"
   ],
   "items": [
     {
@@ -28,7 +33,19 @@
       "doi": "10.1111/gtc.70171",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43168123/",
       "abstract": "VAMP-associated protein B (VAPB) is an endoplasmic reticulum (ER) membrane protein whose N-terminal major sperm protein (MSP) domain canonically faces the cytoplasm. Although the MSP domain can function extracellularly, how it gains access to the extracellular space remains unclear. Here, we showed that human VAPB adopts distinct membrane topologies in HeLa cells. MSP-containing N-terminal fragments of both VAPB and its paralog VAPA were detected in the extracellular medium, and cell-surface VAPB exposed its N-terminus extracellularly. Split-GFP and selective membrane permeabilization further revealed a subpopulation of ER-localized VAPB, with its MSP domain facing the ER lumen, in addition to the canonical cytoplasm-oriented population. Amyotrophic lateral sclerosis-associated P56S and T46I mutations reduced cell-surface exposure of VAPB, while an ER lumen-oriented population remained detectable. Similarly, deletion of the MSP domain markedly reduced cell-surface localization. These findings reveal the topological heterogeneity of human VAPB and suggest that the ER lumen-oriented population potentially links ER-localized VAPB to its extracellular function.",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "HeLa Cells",
+        "Vesicular Transport Proteins",
+        "Endoplasmic Reticulum",
+        "Cell Membrane",
+        "Protein Transport",
+        "Protein Domains",
+        "Membrane Proteins",
+        "Amyotrophic Lateral Sclerosis",
+        "Cytoplasm",
+        "Extracellular Space"
+      ],
       "keywords": [
         "HeLa cells",
         "VAMP‐associated protein B",
@@ -41,7 +58,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43146390",
@@ -140,12 +157,75 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43170924",
+      "event_key": "pubmed:43170924",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Mesenchymal Stem Cell-Based Therapies for Amyotrophic Lateral Sclerosis: Molecular Mechanisms to Clinical Translation.",
+      "authors": [
+        "Mohammad Mamun Sikder",
+        "Dina Ali",
+        "Sharlene Kim",
+        "Guangming Cheng",
+        "Sunjay Kaushal",
+        "Lina R Nih",
+        "Buddhadeb Dawn"
+      ],
+      "journal": "Stem cell reviews and reports",
+      "publication_date": "2026-12-11",
+      "pmid": "43170924",
+      "doi": "10.1007/s12015-026-11298-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43170924/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disorder characterized by progressive motor neuron degeneration arising from genetic, molecular, metabolic, and cellular abnormalities. Protein aggregation, mitochondrial dysfunction, oxidative and endoplasmic reticulum stress, excitotoxicity, neuroinflammation, impaired axonal transport, and neuromuscular junction disruption collectively contribute to ALS disease progression, creating formidable challenges for effective therapies. Mesenchymal stem cells (MSCs) offer a multifaceted therapeutic strategy capable of targeting several components of this pathological network. Rather than acting primarily through cell replacement, MSCs function as bioactive therapeutic factories that provide neurotrophic support, modulate inflammatory and immune responses, attenuate oxidative stress, promote tissue repair, and potentially preserve motor neurons and neuromuscular junctions. MSC-derived extracellular vesicles and secretomes may further provide cell-free approaches that retain key paracrine benefits while enabling repeated administration. Preclinical studies in various animal models of ALS have demonstrated delayed disease progression, preservation of motor function, and prolonged survival with MSC therapy, while early clinical studies have generally established feasibility and safety but have not demonstrated consistent efficacy. Major translational barriers include heterogeneity in MSC source and potency, dosing, administration route and frequency, limited cell persistence, difficulty to achieve effective delivery to the central nervous system, patient and disease heterogeneity, and the absence of validated biomarkers and standardized potency assays. This review integrates the current understanding of ALS pathogenesis with the underlying molecular mechanisms, preclinical evidence, clinical experience, and translational limitations of MSC-based therapies, and discusses emerging opportunities involving engineered MSCs, extracellular vesicles, biomarker-guided patient stratification, and combinatorial therapeutic strategies.Clinical trial number - not applicable.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Cell therapy",
+        "Extracellular vesicles",
+        "Mesenchymal stem cell",
+        "Neuroinflammation",
+        "Regenerative medicine"
+      ],
+      "collected_at": "2026-12-12T14:59:57Z",
+      "first_seen_at": "2026-12-12T14:59:57Z",
+      "last_seen_at": "2026-12-12T14:59:57Z"
+    },
+    {
+      "id": "43172712",
+      "event_key": "pubmed:43172712",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Progressive spastic tetraplegia and axial hypotonia in a child with a novel homozygous SOD1 missense variant.",
+      "authors": [
+        "Mahrukh Nasir",
+        "Khubaib Abdullah",
+        "Ali Abbas",
+        "Salman Kirmani"
+      ],
+      "journal": "BMJ case reports",
+      "publication_date": "2026-12-10",
+      "pmid": "43172712",
+      "doi": "10.1136/bcr-2026-276087",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43172712/",
+      "abstract": "Progressive spastic tetraplegia and axial hypotonia (STAHP) is a neurodevelopmental disorder distinct from amyotrophic lateral sclerosis. All previously reported biallelic superoxide dismutase 1 (SOD1) variants associated with STAHP have been truncating or in-frame deletion variants, with documented absence of enzyme activity. Here we report the first case of STAHP described from South Asia, in a boy born to consanguineous parents who developed severe neurodevelopmental regression at 14 months after normal early milestones. Clinical examination demonstrated progressive spastic tetraplegia, axial hypotonia and macrocephaly, with cognitive and communicative function age-appropriate on formal assessment at 26 months. Neuroimaging demonstrated mild cortical atrophy with ventriculomegaly. Exome sequencing identified a novel homozygous missense variant, SOD1 c.152T>G, p(Phe51Cys) and supportive physiotherapy was initiated. Because enzymatic, protein and transcript-level studies could not be performed, the mechanism of this allele remains undetermined, and a toxic gain-of-function mechanism cannot be excluded. The case highlights the developing motor system's vulnerability to SOD1 impairment.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic Lateral Sclerosis",
+        "Motor neurone disease"
+      ],
+      "collected_at": "2026-12-12T14:59:57Z",
+      "first_seen_at": "2026-12-12T14:59:57Z",
+      "last_seen_at": "2026-12-12T14:59:57Z"
+    },
+    {
       "id": "43166828",
       "event_key": "pubmed:43166828",
       "source_id": "pubmed",
       "source_name": "PubMed",
       "category": "Drug Development",
-      "title": "Hexokinase 1: A Metabolic Gatekeeper with Multifaceted Roles in Disease Pathogenesis and Therapy.",
+      "title": "Hexokinase 1: A metabolic gatekeeper with multifaceted roles in disease pathogenesis and therapy.",
       "authors": [
         "Jinwen Zhao",
         "Zhuoshi Wang",
@@ -169,7 +249,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43166555",
@@ -201,7 +281,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43166386",
@@ -238,7 +318,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43161255",
@@ -280,7 +360,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43159808",
@@ -314,7 +394,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43159451",
@@ -371,7 +451,7 @@
       "keywords": [],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43158879",
@@ -408,7 +488,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43158861",
@@ -462,7 +542,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43158529",
@@ -499,7 +579,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43158303",
@@ -526,7 +606,7 @@
       "keywords": [],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43155762",
@@ -560,7 +640,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43155290",
@@ -586,7 +666,7 @@
       "keywords": [],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43155131",
@@ -614,7 +694,7 @@
       "keywords": [],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43154922",
@@ -645,7 +725,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43154077",
@@ -683,7 +763,7 @@
       ],
       "collected_at": "2026-12-09T11:52:37Z",
       "first_seen_at": "2026-12-09T11:52:37Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43153290",
@@ -899,7 +979,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43145597",
@@ -1288,6 +1368,66 @@
       "collected_at": "2026-12-05T08:15:39Z",
       "first_seen_at": "2026-12-05T08:15:39Z",
       "last_seen_at": "2026-12-07T08:48:01Z"
+    },
+    {
+      "id": "43176402",
+      "event_key": "pubmed:43176402",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Genetically Proxied Lipid-Lowering Drug Targets, Circulating Polyunsaturated Fatty Acids, and Neuropsychiatric Disorders: A Systematic Review and Meta-Analysis of Mendelian Randomization Studies.",
+      "authors": [
+        "Magdalena Jasińska-Stroschein"
+      ],
+      "journal": "International journal of molecular sciences",
+      "publication_date": "2026-12-03",
+      "pmid": "43176402",
+      "doi": "10.3390/ijms272310964",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176402/",
+      "abstract": "A key factor in the development of cardiovascular disease (CVD) is hyperlipidemia, which has been effectively treated with lipid-lowering agents. While these agents have attracted increasing attention as potential neuropsychiatric therapies, their overall impact on human brain disorders remains inconclusive. This study aimed to clarify the causal relationships between genetically proxied lipid-lowering drug targets and various psychiatric and neurodegenerative disorders based on a meta-analysis of Mendelian randomization studies. It also examined the associations between genetically predicted higher circulating polyunsaturated fatty acid (PUFA) levels and human brain disorders. Two databases were searched for eligible studies, and reporting completeness was assessed using the STROBE-MR guidelines. Thirty-four studies were included in the systematic review, with subsets contributing to individual meta-analyses. Some key pooled findings remained significant after multiple-testing correction: an association between genetically proxied ApoB inhibition and decreased amyotrophic lateral sclerosis risk (OR = 0.801, 95% CI 0.726-0.884; FDR-adjusted p = 1.372 × 10-4) and between genetically predicted higher omega-3 PUFA levels and decreased risk of depression (OR = 0.949, 0.916-0.984; p = 0.024) or MDD (OR = 0.938, 0.910-0.968; p = 5.000 × 10-4). While these findings indicate target-specific associations between lipid-related pathways and neuropsychiatric outcomes, they should not be interpreted as clinical recommendations.",
+      "mesh_terms": [],
+      "keywords": [
+        "Mendelian randomization",
+        "genetic causality",
+        "lipid-lowering drug",
+        "meta-analysis",
+        "neuropsychiatric diseases",
+        "systematic review"
+      ],
+      "collected_at": "2026-12-12T14:59:57Z",
+      "first_seen_at": "2026-12-12T14:59:57Z",
+      "last_seen_at": "2026-12-12T14:59:57Z"
+    },
+    {
+      "id": "43176389",
+      "event_key": "pubmed:43176389",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Vitamin D in Neurodegenerative Diseases: Molecular Mechanisms, Neuroprotective Potential, and Clinical Evidence.",
+      "authors": [
+        "Erick Zecena",
+        "Gursimran Kaur",
+        "Esteban Lovato",
+        "Kota V Ramana"
+      ],
+      "journal": "International journal of molecular sciences",
+      "publication_date": "2026-12-03",
+      "pmid": "43176389",
+      "doi": "10.3390/ijms272310949",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176389/",
+      "abstract": "Alzheimer's disease (AD), Parkinson's disease (PD), amyotrophic lateral sclerosis (ALS), Huntington's disease (HD), and multiple sclerosis (MS) are major neurodegenerative diseases. These diseases are characterized mainly by progressive neuronal dysfunction and irreversible loss of neural tissue, affecting cognitive, motor, and functional abilities in older adults. Recent studies indicate that vitamin D, besides calcium homeostasis and skeletal health, also exerts diverse neuroprotective effects. Vitamin D modulates oxidative stress, immune and inflammatory responses, and neuronal survival and signaling. The central nervous system has vitamin D receptors and enzymes involved in vitamin D metabolism, which help maintain homeostasis and normal brain function. Epidemiological studies have linked vitamin D deficiency with an increased risk and progression of neurodegenerative disorders. Several preclinical studies also identified the molecular mechanisms through which vitamin D regulates neurodegeneration. Although current preclinical findings are promising, clinical trials have produced mixed results. Thus, recent studies highlight the need for standardized dosing strategies, improved formulations to enhance bioavailability, and well-designed randomized controlled trials. Preclinical and clinical evidence also suggests that vitamin D may influence molecular pathways implicated in neurodegeneration. However, its clinical efficacy as an adjunctive therapeutic intervention remains uncertain and requires further evaluation in well-designed randomized controlled trials. This review discusses the current understanding of vitamin D's biological functions in the nervous system and explores its mechanistic role in major neurodegenerative diseases.",
+      "mesh_terms": [],
+      "keywords": [
+        "aging",
+        "inflammation",
+        "neurodegenerative diseases",
+        "oxidative stress",
+        "vitamin D"
+      ],
+      "collected_at": "2026-12-12T14:59:57Z",
+      "first_seen_at": "2026-12-12T14:59:57Z",
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43132976",
@@ -1879,6 +2019,59 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43176300",
+      "event_key": "pubmed:43176300",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Tissue Distribution of Chromium and Essential Metal Dyshomeostasis in Young, Middle-Aged, and Geriatric Rats Following a 90-Day Exposure via Drinking Water.",
+      "authors": [
+        "Quentin Wise",
+        "William J Buchanan",
+        "Garvi Patel",
+        "Rachel M Wise",
+        "Samuel T Vielee",
+        "Spencer H Roof",
+        "Elizabeth Evans",
+        "Natalie Besaw",
+        "Rehan Kahloon",
+        "Idoia Meaza",
+        "Aggie R Brownell",
+        "Gabrielle Griffin",
+        "J Calvin Kouokam",
+        "Qian Lin",
+        "Jennifer H Toyoda",
+        "Madhavi Rane",
+        "Thomas Grier",
+        "Luping Guo",
+        "Lu Cai",
+        "Rui Liu",
+        "Sandra S Diven",
+        "Jamie Lynn Wise",
+        "John Pierce Wise",
+        "Aaron J Specht",
+        "John P Wise"
+      ],
+      "journal": "International journal of molecular sciences",
+      "publication_date": "2026-12-01",
+      "pmid": "43176300",
+      "doi": "10.3390/ijms272310862",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176300/",
+      "abstract": "Hexavalent chromium [Cr(VI)] is a widespread soil, air, and water pollutant recognized for its toxicity to human health and the environment. While it is a well-established carcinogen via inhalation exposures, a variety of other health outcomes are linked to drinking water exposures, including motor neuron disease, reproductive failure, kidney disease, and arterial hypertension. Millions of people are exposed to Cr(VI) in drinking water in the U.S., and it was identified as the top chemical hazard in public drinking water. Many knowledge gaps persist for target organs following drinking water exposures, thus we measured tissue distribution of Cr in rats after 90 days drinking water exposure to 0.05 and 0.1 mg/L Cr(VI). We performed metallomic analyses to assess the impacts on essential metals across tissues. We observed age-, sex-, and tissue-specific changes in essential metal levels. We identified geriatric animals accumulated the highest levels of Cr-males accumulated the most in the testes, while females accumulated the most in the hippocampus. Collective metallomic data indicate the hippocampus is a target of Cr(VI) exposure from drinking water, as it accumulated the highest Cr levels overall and exhibited significant effects in essential metal homeostasis in all study groups. These data may inform regulatory policies, epidemiology studies, and potential disease outcomes in exposed populations.",
+      "mesh_terms": [],
+      "keywords": [
+        "age differences",
+        "drinking water pollutant",
+        "hexavalent chromium",
+        "metallomics",
+        "sex differences",
+        "tissue distribution"
+      ],
+      "collected_at": "2026-12-12T14:59:57Z",
+      "first_seen_at": "2026-12-12T14:59:57Z",
+      "last_seen_at": "2026-12-12T14:59:57Z"
+    },
+    {
       "id": "43168412",
       "event_key": "pubmed:43168412",
       "source_id": "pubmed",
@@ -1919,7 +2112,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43160661",
@@ -1950,7 +2143,7 @@
       "keywords": [],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43142979",
@@ -3232,6 +3425,44 @@
       "last_seen_at": "2026-11-21T07:37:10Z"
     },
     {
+      "id": "43176283",
+      "event_key": "pubmed:43176283",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "CYP46A1 and Cholesterol Metabolism Dysregulation in Neurodegenerative Diseases: Mechanisms and Therapeutic Perspectives, with a Focus on Huntington's Disease.",
+      "authors": [
+        "Louis-Habib Parsai",
+        "Sandrine Betuing",
+        "Nathalie Cartier",
+        "Sandro Alves"
+      ],
+      "journal": "International journal of molecular sciences",
+      "publication_date": "2026-11-30",
+      "pmid": "43176283",
+      "doi": "10.3390/ijms272310845",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176283/",
+      "abstract": "CYP46A1, the neuronal cholesterol 24-hydroxylase, plays a central role in maintaining brain cholesterol homeostasis by converting cholesterol into 24S-hydroxycholesterol (24-OHC), facilitating its turnover and excretion. Brain cholesterol metabolism is tightly coordinated between neurons and astrocytes, the latter supplying cholesterol necessary for neuronal function. Dysregulation of CYP46A1 and 24-OHC metabolism has been implicated in multiple neurodegenerative diseases, including Alzheimer's disease (AD), Huntington's disease (HD), Parkinson's disease (PD), Amyotrophic Lateral Sclerosis (ALS), and Spinocerebellar Ataxias (SCAs), among others, where altered cholesterol metabolism and disrupted astrocyte-neuron coupling contribute to disease pathogenesis. This review examines physiological brain cholesterol metabolism, CYP46A1 regulation and enzymatic mechanisms, and its role in neuronal cholesterol turnover and astrocyte-neuron metabolic crosstalk. We discuss disease-associated alterations in cholesterol and 24-OHC metabolism, with particular emphasis on AD, PD, and HD. HD is discussed in greater depth because of extensive mechanistic and preclinical evidence linking CYP46A1 dysregulation, neuronal-astrocytic cholesterol homeostasis, and mutant huntingtin-associated neurodegeneration. We further examine CYP46A1-LXR signaling and therapeutic strategies targeting CYP46A1, including preclinical studies in rodents, and clinical trials aimed at modulating CYP46A1 activity. Overall, the preclinical evidence identifies CYP46A1 as a therapeutic target worth pursuing, while the disease- and cell-type-specific mechanisms involved, the direction and magnitude of CYP46A1 modulation required in each context, and efficacy in patients all remain open questions.",
+      "mesh_terms": [],
+      "keywords": [
+        "24S-hydroxycholesterol",
+        "Alzheimer’s disease",
+        "CYP46A1",
+        "Huntington’s disease",
+        "Parkinson’s disease",
+        "astrocyte–neuron crosstalk",
+        "brain cholesterol metabolism",
+        "clinical trials",
+        "gene therapy",
+        "neurodegeneration",
+        "neurodegenerative diseases",
+        "preclinical studies"
+      ],
+      "collected_at": "2026-12-12T14:59:57Z",
+      "first_seen_at": "2026-12-12T14:59:57Z",
+      "last_seen_at": "2026-12-12T14:59:57Z"
+    },
+    {
       "id": "43114632",
       "event_key": "pubmed:43114632",
       "source_id": "pubmed",
@@ -3520,7 +3751,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43111012",
@@ -3855,6 +4086,122 @@
       "last_seen_at": "2026-11-30T08:53:30Z"
     },
     {
+      "id": "43176178",
+      "event_key": "pubmed:43176178",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Fluid Biomarkers in Neurodegenerative Diseases: State of the Art and Comparison of Analytical Methodologies, with Emphasis on Alzheimer's Disease.",
+      "authors": [
+        "Valerio Basile",
+        "Cecilia Napodano",
+        "Stefano Pignalosa",
+        "Michela Cuccorese",
+        "Francesca Gulli",
+        "Francesca D'Ambrosio",
+        "Marzia Tagliaferro",
+        "Sara Tartaglione",
+        "Mariapaola Marino",
+        "Umberto Basile"
+      ],
+      "journal": "International journal of molecular sciences",
+      "publication_date": "2026-11-26",
+      "pmid": "43176178",
+      "doi": "10.3390/ijms272310741",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176178/",
+      "abstract": "Alzheimer's disease, Parkinson's disease, amyotrophic lateral sclerosis, frontotemporal dementia, and related disorders differ at the bedside but share a common set of pathogenic mechanisms: protein misfolding and aggregation, mitochondrial dysfunction and oxidative stress, chronic neuroinflammation, excitotoxicity, impaired axonal transport, and genetic susceptibility. Ultrasensitive assays now detect these processes in cerebrospinal fluid and, increasingly, blood. This narrative review covers the biology, measurement, and validation of neurofilament light chain (NfL), total and phosphorylated tau, the amyloid-β 42/40 ratio, α-synuclein, glial fibrillary acidic protein, S100B, ubiquitin carboxyl-terminal hydrolase L1, and neuron-specific enolase, and the platforms that quantify them, from immunoassays to mass spectrometry. In independent cohorts, plasma p-tau217 reached areas under the curve of 0.92-0.97 against amyloid and tau pathology, with near-identical results on automated chemiluminescent and Simoa platforms. A 2025 meta-analysis was more sobering: pooled sensitivity and specificity were 82-86%, below the 90%/90% expected of a confirmatory test, and commercial assays were not interchangeable. In 2025 the US Food and Drug Administration cleared the first plasma tests. NfL is sensitive but disease-agnostic; cerebrospinal fluid α-synuclein seed amplification assays detect Lewy body pathology with high accuracy. Beyond Alzheimer's disease, we summarize the evidence for these markers and for mutant huntingtin in Parkinson's disease, amyotrophic lateral sclerosis, frontotemporal dementia and Huntington's disease, report analyte-specific limits of quantification and cutoffs of commercial assays, and separate emerging CRISPR-based, Raman and electrochemical biosensors, still at the proof-of-concept stage, from clinically validated tests. Routine use will require standardized assays, validated cutoffs, laboratory quality systems, regulatory oversight, and equitable access.",
+      "mesh_terms": [],
+      "keywords": [
+        "Alzheimer’s disease",
+        "alpha-synuclein",
+        "analytical validation",
+        "biomarkers",
+        "biosensors",
+        "glial fibrillary acidic protein",
+        "mass spectrometry",
+        "neurodegenerative diseases",
+        "neurofilament proteins",
+        "tau proteins"
+      ],
+      "collected_at": "2026-12-12T14:59:57Z",
+      "first_seen_at": "2026-12-12T14:59:57Z",
+      "last_seen_at": "2026-12-12T14:59:57Z"
+    },
+    {
+      "id": "43176157",
+      "event_key": "pubmed:43176157",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Natural Genomic Repeat Sequences and Carbon Nanomaterials: A Critical Review of the Evidence and Open Questions for Detecting Repeat Expansion Disorders.",
+      "authors": [
+        "Moussa Emjeida",
+        "Lubanah Al Nissafi",
+        "Raja Venkatesan",
+        "Alexandre A Vetcher"
+      ],
+      "journal": "International journal of molecular sciences",
+      "publication_date": "2026-11-26",
+      "pmid": "43176157",
+      "doi": "10.3390/ijms272310721",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176157/",
+      "abstract": "More than 50 neurological and neuromuscular disorders, including Huntington's disease, several spinocerebellar ataxias, fragile X syndrome, myotonic dystrophies, Friedreich's ataxia and C9orf72-related amyotrophic lateral sclerosis, are caused by expansion of short tandem DNA repeats. Current diagnosis relies on PCR-based assays, Southern blotting and, increasingly, long-read sequencing, each of which has limits in allele size range, DNA requirement, time or infrastructure. Single-layer carbon nanomaterials (graphene, graphene oxide and single-walled carbon nanotubes) adsorb DNA through π-π stacking, hydrogen bonding and electrostatic contacts, and their optical and electronic responses to adsorbed DNA are widely used in sensors. This review brings together the repeat-expansion and carbon-nanomaterial literatures and asks whether amplification-free discrimination of normal and expanded alleles in extracted genomic DNA is realistic. We compare chemically synthesised oligonucleotides with natural genomic repeats, contrast graphene, graphene oxide and nanotubes in terms of surface chemistry and curvature, and re-examine the reported repeat sensors with attention to sample type, repeat length and the difference between target and signal amplification. Published platforms have so far been tested on short synthetic repeats, mostly in buffer. We outline how extracted DNA, allele enrichment and a staged validation plan could close this gap, and we benchmark the approach against established diagnostics.",
+      "mesh_terms": [],
+      "keywords": [
+        "DNA adsorption",
+        "G-quadruplex",
+        "amplification-free detection",
+        "genomic DNA",
+        "graphene",
+        "graphene oxide",
+        "non-B DNA",
+        "nucleic acid biosensing",
+        "single-walled carbon nanotubes",
+        "tandem repeat expansion"
+      ],
+      "collected_at": "2026-12-12T14:59:57Z",
+      "first_seen_at": "2026-12-12T14:59:57Z",
+      "last_seen_at": "2026-12-12T14:59:57Z"
+    },
+    {
+      "id": "43168698",
+      "event_key": "pubmed:43168698",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Characterization of B6.SOD1-G93A mouse model of amyotrophic lateral sclerosis.",
+      "authors": [
+        "Livia Breznik",
+        "Paula Alamillo-Maeso",
+        "Nagore Torres",
+        "Ander Cocó",
+        "Magdalena Daurer",
+        "Roland Rabl",
+        "Irene Schilcher",
+        "Tina Loeffler",
+        "Manuela Prokesch"
+      ],
+      "journal": "Frontiers in neuroscience",
+      "publication_date": "2026-11-26",
+      "pmid": "43168698",
+      "doi": "10.3389/fnins.2026.1997853",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43168698/",
+      "abstract": "INTRODUCTION: Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disorder characterized by progressive loss of motor neurons in the cortex, brain stem and ventral horns of the spinal cord. Mutations in the superoxide dismutase 1 (SOD1) gene are linked to approximately 15-30% of all familial cases and even around 2% of sporadic cases. To study the role of this gene in ALS pathogenesis, researchers have developed numerous mouse models encoding different SOD1 mutations. The SOD1-G93A mouse model is one of the most widely used mouse models of ALS.\n\nMETHODS: In this study, we conducted a longitudinal characterization of the SOD1-G93A mouse model on a congenic C57BL/6 J background, including behavioral, electromyographic (EMG), histological and biochemical analyses.\n\nRESULTS: Our results showed progressive motor impairments in the mutant strain, indicated by the wire suspension test, Vercelli score, grip strength test, beam walk test and pasta gnawing test. Male B6.SOD1-G93A mice showed an earlier onset in muscle strength deficits, whereas female B6.SOD1-G93A mice showed an earlier onset of impaired motor coordination and balance. Orofacial motor deficits were only observed in female B6.SOD1-G93A animals. EMG examination revealed peripheral neuromuscular impairments in gastrocnemius compound muscle action potential amplitude and motor unit action potential in transgenic animals of both sexes, while no changes were observed in the motor unit number estimation and nerve conduction velocity. Immunohistochemical analyses demonstrated the increase of misfolded SOD1 in the ventral horn of cervical, thoracic and lumbar spinal cord of B6.SOD1-G93A animals, suggesting the presence of aggregated proteins. In addition, quantification of glial fibrillary acidic protein and ionized calcium-binding adaptor molecule 1 signal in cervical, thoracic and lumbar spinal cords, together with cytokine levels analysis showed increased neuroinflammation in B6.SOD1-G93A animals. Biochemical evaluation revealed increased neurofilament light chain levels in plasma and cerebrospinal fluid of transgenic mice, indicative of axonal degeneration. Furthermore, increased sequestosome-1/ubiquitin-binding protein p62 levels were observed in cervical, thoracic and lumbar spinal cords of B6.SOD1-G93A mice, pointing towards protein degradation dysfunction.\n\nDISCUSSION: Collectively, these results support the use of the B6.SOD1-G93A mouse line as an important preclinical model for ALS, as it reflects the main clinical features and molecular hallmarks of the disease.",
+      "mesh_terms": [],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "axonal degeneration",
+        "motor impairment",
+        "neuroinflammation",
+        "protein degradation dysfunction",
+        "superoxide dismutase 1",
+        "transgenic mouse model"
+      ],
+      "collected_at": "2026-12-12T14:59:57Z",
+      "first_seen_at": "2026-12-12T14:59:57Z",
+      "last_seen_at": "2026-12-12T14:59:57Z"
+    },
+    {
       "id": "43100034",
       "event_key": "pubmed:43100034",
       "source_id": "pubmed",
@@ -4062,6 +4409,40 @@
       "collected_at": "2026-11-26T08:46:43Z",
       "first_seen_at": "2026-11-26T08:46:43Z",
       "last_seen_at": "2026-11-28T08:18:38Z"
+    },
+    {
+      "id": "43176100",
+      "event_key": "pubmed:43176100",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Resveratrol and Sirtuins in Neurodegenerative Diseases: Molecular Mechanisms, Neuroprotective Potential, and Translational Challenges.",
+      "authors": [
+        "Giuseppe Genchi",
+        "Rosita Curcio",
+        "Francesco Genchi",
+        "Graziantonio Lauria"
+      ],
+      "journal": "International journal of molecular sciences",
+      "publication_date": "2026-11-25",
+      "pmid": "43176100",
+      "doi": "10.3390/ijms272310665",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176100/",
+      "abstract": "Resveratrol is a natural stilbenoid investigated for its potential to modulate mitochondrial dysfunction, impaired proteostasis, oxidative stress, and neuroinflammation in neurodegenerative diseases. Sirtuin 1 (SIRT1), a nicotinamide adenine dinucleotide (NAD+)-dependent enzyme, has received particular attention, although direct activation by resveratrol is substrate-dependent and its causal contribution to neuroprotection remains uncertain. This review critically evaluates SIRT1-associated signaling, including AMP-activated protein kinase (AMPK), peroxisome proliferator-activated receptor gamma coactivator 1-alpha (PGC-1α), antioxidant responses, autophagy, inflammatory pathways, and apoptosis. Evidence from Alzheimer's disease, Parkinson's disease, Huntington's disease, and amyotrophic lateral sclerosis is compared, distinguishing biochemical target engagement and causal experimental findings from associative biomarkers and clinical outcomes. We also examine resveratrol's extensive metabolism, limited availability of the unchanged compound, uncertain brain exposure, and the potential and limitations of nanoparticle-based delivery. Histone modifications, DNA methylation, and microRNA regulation are assessed with attention to disease relevance and mechanistic validation. Despite encouraging preclinical findings, clinical disease-modifying efficacy remains unproven. Future investigations should integrate exposure-resolved pharmacokinetics, cell-specific target engagement, rigorous pathway perturbation, and clinically meaningful endpoints.",
+      "mesh_terms": [],
+      "keywords": [
+        "SIRT1",
+        "epigenetic regulation",
+        "mitochondrial dysfunction",
+        "nanoparticle-based drug delivery",
+        "neurodegenerative diseases",
+        "neuroinflammation",
+        "resveratrol",
+        "sirtuins"
+      ],
+      "collected_at": "2026-12-12T14:59:57Z",
+      "first_seen_at": "2026-12-12T14:59:57Z",
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43089545",
@@ -4307,7 +4688,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43157064",
@@ -4338,7 +4719,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43141441",
@@ -4471,6 +4852,28 @@
       "collected_at": "2026-11-25T08:59:43Z",
       "first_seen_at": "2026-11-25T08:59:43Z",
       "last_seen_at": "2026-11-27T08:57:50Z"
+    },
+    {
+      "id": "43176698",
+      "event_key": "pubmed:43176698",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Therapeutic Agents for Neurodegenerative Disorders-2nd Edition.",
+      "authors": [
+        "Andrea Kwakowsky"
+      ],
+      "journal": "Molecules (Basel, Switzerland)",
+      "publication_date": "2026-11-23",
+      "pmid": "43176698",
+      "doi": "10.3390/molecules31234265",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43176698/",
+      "abstract": "Neurodegenerative diseases such as Alzheimer's (AD), Parkinson's, and Huntington's disease, frontotemporal dementia (FTD), as well as amyotrophic lateral sclerosis (ALS), pose extraordinary challenges for drug development [...].",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-12T14:59:57Z",
+      "first_seen_at": "2026-12-12T14:59:57Z",
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43151675",
@@ -14410,7 +14813,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "42939372",
@@ -21746,6 +22149,41 @@
       "collected_at": "2026-09-25T05:14:47Z",
       "first_seen_at": "2026-09-25T05:14:47Z",
       "last_seen_at": "2026-09-26T05:19:20Z"
+    },
+    {
+      "id": "43173360",
+      "event_key": "pubmed:43173360",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Motor cortical excitability in dominant and non-dominant limbs: a transcranial magnetic stimulation study.",
+      "authors": [
+        "Ryota Kuroiwa",
+        "Kazumoto Shibuya",
+        "Takeru Nara",
+        "Moeko Ogushi",
+        "Tomoki Suichi",
+        "Sonoko Misawa",
+        "Atsushi Murata",
+        "Satoshi Kuwabara"
+      ],
+      "journal": "BMC neurology",
+      "publication_date": "2026-09-23",
+      "pmid": "43173360",
+      "doi": "10.1186/s12883-026-05416-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43173360/",
+      "abstract": "BACKGROUND: Threshold tracking transcranial magnetic stimulation (TT-TMS) is increasingly recognized as a promising diagnostic tool for estimating motor cortical excitability, and previous studies have shown hyperexcitability in patients with amyotrophic lateral sclerosis (ALS) compared with healthy subjects. However, whether limb dominance affects cortical excitability has rarely been examined. This study aimed to investigate physiological motor cortical function differences in the dominant and non-dominant upper and lower limbs in healthy subjects, and to establish basic cortical excitability data in healthy subjects.\n\nMETHODS: In 28 healthy subjects (mean age 35), motor cortical functions were examined using single pulse TMS and paired-pulse TT-TMS in the bilateral (dominant and non-dominant) abductor pollicis brevis (APB) and tibialis anterior (TA) muscles. TT-TMS was performed using the novel parallel tracking method, incorporating short-interval intracortical inhibition (SICI) with interstimulus intervals of 1-7 ms and intracortical facilitation with interstimulus intervals of 10-30 ms.\n\nRESULTS: No significant differences were found between the dominant and non-dominant limbs in any of the single-pulse TMS and paired-pulse TT-TMS parameters. In contrast, a significant difference in recorded excitability indices was observed between the upper (APB) and lower (TA) limbs. Furthermore, SICI variability was greater in the lower limbs than in the upper limbs. The resting motor threshold was correlated with SICI and intracortical facilitation in both the upper and lower limbs.\n\nCONCLUSIONS: Our findings show that motor cortical excitability is similar in the dominant and non-dominant sides when assessed using TT-TMS with the parallel tracking method. These findings provide basic physiological reference data for cortical excitability measurements in healthy individuals.",
+      "mesh_terms": [],
+      "keywords": [
+        "Limb dominance",
+        "Motor cortical excitability",
+        "Resting motor threshold",
+        "Short-interval intracortical inhibition",
+        "Threshold tracking transcranial magnetic stimulation"
+      ],
+      "collected_at": "2026-12-12T14:59:57Z",
+      "first_seen_at": "2026-12-12T14:59:57Z",
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "42916114",
@@ -29389,7 +29827,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
+      "last_seen_at": "2026-12-12T14:59:57Z"
     },
     {
       "id": "43147187",
