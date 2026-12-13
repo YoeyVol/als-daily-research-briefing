@@ -1,18 +1,9 @@
 {
-  "updated_at": "2026-12-12T14:59:57Z",
+  "updated_at": "2026-12-13T13:45:04Z",
   "new_keys": [
-    "pubmed:43170924",
-    "pubmed:43172712",
-    "pubmed:43176402",
-    "pubmed:43176389",
-    "pubmed:43176300",
-    "pubmed:43176283",
-    "pubmed:43176178",
-    "pubmed:43176157",
-    "pubmed:43168698",
-    "pubmed:43176100",
-    "pubmed:43176698",
-    "pubmed:43173360"
+    "pubmed:43180131",
+    "pubmed:43178855",
+    "pubmed:43178496"
   ],
   "items": [
     {
@@ -58,7 +49,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43146390",
@@ -157,6 +148,37 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43180131",
+      "event_key": "pubmed:43180131",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Stage-dependent AQP4 alterations in the perineuronal compartment in amyotrophic lateral sclerosis and spinal muscular atrophy mouse models.",
+      "authors": [
+        "Paolo Pacca",
+        "Alessandra Tuninetti",
+        "Alessandro Vercelli",
+        "Marina Boido"
+      ],
+      "journal": "Neuroscience",
+      "publication_date": "2026-12-12",
+      "pmid": "43180131",
+      "doi": "10.1016/j.neuroscience.2026.12.018",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43180131/",
+      "abstract": "The glymphatic system is a fluid transport and waste clearance pathway in the central nervous system in which aquaporin-4 (AQP4)plays a key role. Although AQP4 has been extensively studied invascular compartment, its potential involvement around motor neurons (MNs) in motor neuron diseases (MNDs) remains poorly understood. We performed a morphological analysis of AQP4immunoreactivityand localization in the lumbar spinal cord of two experimental MND models: the adult-onset SOD1G93Amodel of amyotrophic lateral sclerosis (ALS) and the early-onset delta7 SMA model of spinal muscular atrophy (SMA). AQP4 immunofluorescence was assessed at three disease stages, quantifying total signal intensity, spatial distribution in relation to MNs, and perineuronal localization.Compared withwild-type (WT) controls, SOD1G93Amice showeda significantincrease in total AQP4immunoreactivityat late symptomatic stage.Mean total AQP4 immunoreactivityin SOD1G93Amicewas higher at the early symptomatic than at pre-symptomatic stageand then partially decreased at the late symptomatic stage. In SMA model, AQP4 showeda similar but less pronounced descriptive profile of group means, with a higher mean at early symptomatic stageandlower AQP4 immunoreactivitythan WT at pre-symptomatic and late symptomatic stages. In both models, AQP4 signal was enriched proximal to MNs compared with more distal regions. Additional analyses in ALS revealedperineuronal AQP4 signal enrichment relative to WT at early and late symptomatic stages.These findings highlight the perineuronal compartment as a site of AQP4 alterations in ALS and SMA mouse models, where localized enrichment can occur without significant increase in whole-field immunoreactivity.",
+      "mesh_terms": [],
+      "keywords": [
+        "Astroglia",
+        "Cerebrospinal fluid",
+        "Neurodegeneration",
+        "Neuromuscular diseases",
+        "Neurovascular unit"
+      ],
+      "collected_at": "2026-12-13T13:45:03Z",
+      "first_seen_at": "2026-12-13T13:45:03Z",
+      "last_seen_at": "2026-12-13T13:45:03Z"
+    },
+    {
       "id": "43170924",
       "event_key": "pubmed:43170924",
       "source_id": "pubmed",
@@ -178,7 +200,16 @@
       "doi": "10.1007/s12015-026-11298-z",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43170924/",
       "abstract": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disorder characterized by progressive motor neuron degeneration arising from genetic, molecular, metabolic, and cellular abnormalities. Protein aggregation, mitochondrial dysfunction, oxidative and endoplasmic reticulum stress, excitotoxicity, neuroinflammation, impaired axonal transport, and neuromuscular junction disruption collectively contribute to ALS disease progression, creating formidable challenges for effective therapies. Mesenchymal stem cells (MSCs) offer a multifaceted therapeutic strategy capable of targeting several components of this pathological network. Rather than acting primarily through cell replacement, MSCs function as bioactive therapeutic factories that provide neurotrophic support, modulate inflammatory and immune responses, attenuate oxidative stress, promote tissue repair, and potentially preserve motor neurons and neuromuscular junctions. MSC-derived extracellular vesicles and secretomes may further provide cell-free approaches that retain key paracrine benefits while enabling repeated administration. Preclinical studies in various animal models of ALS have demonstrated delayed disease progression, preservation of motor function, and prolonged survival with MSC therapy, while early clinical studies have generally established feasibility and safety but have not demonstrated consistent efficacy. Major translational barriers include heterogeneity in MSC source and potency, dosing, administration route and frequency, limited cell persistence, difficulty to achieve effective delivery to the central nervous system, patient and disease heterogeneity, and the absence of validated biomarkers and standardized potency assays. This review integrates the current understanding of ALS pathogenesis with the underlying molecular mechanisms, preclinical evidence, clinical experience, and translational limitations of MSC-based therapies, and discusses emerging opportunities involving engineered MSCs, extracellular vesicles, biomarker-guided patient stratification, and combinatorial therapeutic strategies.Clinical trial number - not applicable.",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Amyotrophic Lateral Sclerosis",
+        "Mesenchymal Stem Cell Transplantation",
+        "Animals",
+        "Mesenchymal Stem Cells",
+        "Translational Research, Biomedical",
+        "Extracellular Vesicles",
+        "Motor Neurons"
+      ],
       "keywords": [
         "Amyotrophic lateral sclerosis",
         "Cell therapy",
@@ -189,7 +220,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43172712",
@@ -217,7 +248,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43166828",
@@ -249,7 +280,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43166555",
@@ -281,7 +312,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43166386",
@@ -318,7 +349,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43161255",
@@ -360,7 +391,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43159808",
@@ -979,7 +1010,7 @@
       ],
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43145597",
@@ -1396,7 +1427,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43176389",
@@ -1427,7 +1458,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43132976",
@@ -2069,7 +2100,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43168412",
@@ -2100,7 +2131,24 @@
       "doi": "10.1111/hex.70974",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43168412/",
       "abstract": "BACKGROUND: Pre-mortem consent for post-mortem brain and spinal cord donation is essential for motor neuron disease (MND) research; little is known about donation decision-making or support needs.\n\nMETHODS: The authors conducted a mixed-methods cross-sectional study among people with MND (pwMND) enroled in CARE-MND, the Scottish MND research register. Clinical, sociodemographic, and attitudinal correlates of willingness were assessed; free-text responses underwent qualitative content analysis.\n\nRESULTS: Of 234 pwMND, 68 (29.1%) responded. Of 24 participants previously approached about donation, 22 (91.7%) consented. Of 44 not previously approached, 19 (43.2%) reported that they would be likely to donate. Among unapproached participants, no clinical or sociodemographic characteristic showed evidence of association with willingness in univariable analyses; adjusted analyses of sex, age at diagnosis and area-level deprivation also showed no evidence of association. Altruism was the most commonly endorsed motivation (31/44; 70.5%). Participants not likely to donate reported greater concerns about inadequate information, family impact, personal, cultural or religious considerations, dissection and funeral arrangements (all p ≤ 0.024). Willingness was associated with perceived benefit of further information (p < 0.001) and preferred timing of donation discussions (p = 0.006). Four categories were identified: contribution to MND research and future benefit, family involvement, information needs and procedural concerns, and sensitive and individualised communications.\n\nCONCLUSIONS: These findings suggest that communication, information provision, family engagement and flexible approaches to discussion may be important in supporting informed decision-making about tissue donation and equitable participation in post-mortem research.\n\nPUBLIC CONTRIBUTION: Three people with lived experience of MND contributed to the development and refinement of the questionnaire, reviewed the study findings and informed their interpretation.",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Motor Neuron Disease",
+        "Male",
+        "Cross-Sectional Studies",
+        "Decision Making",
+        "Tissue and Organ Procurement",
+        "Scotland",
+        "Aged",
+        "Middle Aged",
+        "Spinal Cord",
+        "Brain",
+        "Tissue Donors",
+        "Informed Consent",
+        "Aged, 80 and over",
+        "Motivation"
+      ],
       "keywords": [
         "amyotrophic lateral sclerosis",
         "brain banking",
@@ -2112,7 +2160,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43160661",
@@ -3460,7 +3508,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43114632",
@@ -3751,7 +3799,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43111012",
@@ -3782,6 +3830,69 @@
       "collected_at": "2026-12-01T16:29:38Z",
       "first_seen_at": "2026-12-01T16:29:38Z",
       "last_seen_at": "2026-12-04T01:22:14Z"
+    },
+    {
+      "id": "43178855",
+      "event_key": "pubmed:43178855",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "HERVs as viral organelles of the genome: endosymbiosis dysregulation in autoimmunity, neurodegeneration, and cancer.",
+      "authors": [
+        "Elena Rita Simula",
+        "Davide Cossu",
+        "Leonardo A Sechi"
+      ],
+      "journal": "Frontiers in immunology",
+      "publication_date": "2026-11-27",
+      "pmid": "43178855",
+      "doi": "10.3389/fimmu.2026.1992137",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178855/",
+      "abstract": "Every eukaryotic cell carries traces of ancient evolutionary integrations, episodes in which foreign genetic material was acquired and gradually brought under the host's regulatory control. In Lynn Margulis's endosymbiotic theory, the mitochondrion originated from a free-living bacterium, integrated into host physiology. The human genome preserves similar traces of multiple ancient retroviral integration events. In fact, about 8% of its DNA is of retroviral origin. Human Endogenous Retroviruses (HERVs) derive from ancient germline infections that were not eliminated but instead silenced, epigenetically regulated, and in some cases adapted for host physiological functions, analogous to the mitochondrial genome. We propose that HERVs may be viewed as genomic endosymbiotic remnants, regulated components of the host genome broadly comparable to, but not equivalent, to organelles of endosymbiotic origin. Like mitochondria, HERVs constitute stably inherited genetic elements subject to host-mediated regulatory control. Most loci are repressed by default, whereas a defined minority is transcribed under strict locus-, tissue- and stage-specific permissive programmes. The physiological baseline is therefore regulated, context-restricted expression rather than absolute silence. Building on this comparison, we explore the hypothesis that a subset of immune-mediated, neurodegenerative and oncological conditions may be associated with a partial loss or opportunistic co-optation of this regulatory control over endogenous retroviral elements. Looking at Multiple Sclerosis (MS), Type 1 Diabetes (T1D), and Amyotrophic Lateral Sclerosis (ALS) as case studies, we examine how distinct trigger signals, including Epstein-Barr virus (EBV) in MS, microbial exposures associated with T1D, particularly Mycobacterium avium subsp. paratuberculosis, and endogenous TDP-43 proteinopathy in ALS, may contribute to reactivation or dysregulation of HERVs. Coxsackievirus B, an established candidate environmental trigger of T1D, is considered as a potential additional example, although a direct mechanistic link between CVB infection and HERV activation remains to be established. We further review evidence that tumours express transmembrane envelope proteins whose conserved immunosuppressive domain impairs immune-cell function, although most mechanistic evidence derives from gammaretroviral homologues rather than from HERVs in human tumours. We term this model \"endosymbiotic dysregulation\" and extent it from infection-triggered autoimmunity and neurodegeneration to tumour immune evasion, discussing implications from biomarkers and HERV-directed therapies.",
+      "mesh_terms": [],
+      "keywords": [
+        "Epstein-Barr virus",
+        "autoimmune tautology",
+        "autoimmunity",
+        "cancer",
+        "coxsackievirus B",
+        "endosymbiotic theory",
+        "epitope spreading",
+        "genomic domestication"
+      ],
+      "collected_at": "2026-12-13T13:45:03Z",
+      "first_seen_at": "2026-12-13T13:45:03Z",
+      "last_seen_at": "2026-12-13T13:45:03Z"
+    },
+    {
+      "id": "43178496",
+      "event_key": "pubmed:43178496",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Measuring the brain proteome: a review of quantitative neuroproteomics.",
+      "authors": [
+        "Elyssa N Baker",
+        "Elodie Logerot",
+        "Christoph H Borchers"
+      ],
+      "journal": "Frontiers in chemistry",
+      "publication_date": "2026-11-27",
+      "pmid": "43178496",
+      "doi": "10.3389/fchem.2026.1972876",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43178496/",
+      "abstract": "Quantitative proteomics, the direct measurement of protein abundance, turnover, and post-translational modification (PTM) state across biological conditions, has become an essential complement to genomic and transcriptomic approaches for understanding brain function and dysfunction. Yet publications employing quantitative methodologies still represent only a minority of the indexed brain proteomics literature, reflecting an ongoing transition from a qualitative, cataloging approach toward one capable of resolving subtle, biologically meaningful change. This review summarizes the current state of quantitative neuroproteomics, beginning with the biological features, regional specialization, cellular heterogeneity, subcellular compartmentalization, extensive dynamic range, protein turnover, and PTM diversity, that make the brain proteome uniquely complex and analytically demanding. We then survey the principal quantitative strategies available, affinity-based platforms, label-free quantitation, and chemical and stable isotope labeling approaches, evaluating their comparative strengths, limitations, and appropriate applications. Persistent analytical challenges, including sample preparation bias, the dilution effect inherent to bulk tissue measurement, incomplete proteome coverage, and cross-laboratory reproducibility, are discussed alongside emerging single-cell, spatial, and in-vivo turnover proteomic approaches that are beginning to resolve these limitations. We examine applications across Alzheimer's disease, Parkinson's disease and other synucleinopathies, primary tauopathies, amyotrophic lateral sclerosis (ALS), and psychiatric disorders, together with the translational push toward biomarker and therapeutic target discovery. Finally, we address the growing recognition that key neurodegenerative disease biomarkers do not behave uniformly across racial and ethnic groups, a gap with direct implications for the generalizability of proteomic findings. Together, these trends highlight both the substantial progress and the remaining technical, biological, and demographic gaps that must be addressed before quantitative neuroproteomics can be reliably translated into clinical practice.",
+      "mesh_terms": [],
+      "keywords": [
+        "brain",
+        "mass spectrometry",
+        "neurodegenerative disease",
+        "proteomics",
+        "quantitation"
+      ],
+      "collected_at": "2026-12-13T13:45:03Z",
+      "first_seen_at": "2026-12-13T13:45:03Z",
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43110820",
@@ -4125,7 +4236,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43176157",
@@ -4161,7 +4272,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43168698",
@@ -4199,7 +4310,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43100034",
@@ -4442,7 +4553,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43089545",
@@ -4873,7 +4984,7 @@
       "keywords": [],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43151675",
@@ -22183,7 +22294,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "42916114",
@@ -29814,7 +29925,16 @@
       "doi": "10.1002/wsbm.70028",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43168372/",
       "abstract": "Neurodegenerative diseases (NDs), including Alzheimer's disease (AD), Parkinson's disease (PD), Huntington's disease (HD), and amyotrophic lateral sclerosis (ALS), are characterized by progressive neuronal dysfunction driven by interconnected pathological processes such as oxidative stress, neuroinflammation, mitochondrial impairment, and protein aggregation. Among emerging molecular regulators, the sirtuin (SIRT) family of NAD+-dependent enzymes has gained considerable attention due to its multifaceted roles in cellular homeostasis, aging, and neuroprotection. This review provides a comprehensive synthesis of current evidence regarding the involvement of SIRT isoforms (SIRT1-SIRT7) in the molecular pathogenesis of major NDs and evaluates plant-derived compounds proposed to modulate SIRT signaling from a drug-discovery perspective. Particular attention is given to the level of experimental evidence supporting SIRT modulation, distinguishing changes in SIRT expression and downstream signaling from direct enzymatic modulation and target engagement. Although numerous phytochemicals demonstrate SIRT-associated neuroprotective effects in cellular and animal models, their pharmacological characterization remains incomplete. For many compounds, quantitative potency, isoform selectivity, pharmacokinetic-pharmacodynamic relationships, central nervous system (CNS) exposure, and direct target engagement have not been adequately established. Human evidence remains limited, and clinical effects reported for plant-derived compounds have not yet established direct engagement of specific SIRT isoforms in the CNS. Future development of SIRT-associated natural products will therefore require integration of mechanistic pharmacology, cross-isoform profiling, clinically achievable systemic and brain exposure, and pharmacodynamic target-engagement measurements to determine whether preclinical SIRT-associated effects can be translated into therapeutically meaningful interventions.",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Sirtuins",
+        "Neurodegenerative Diseases",
+        "Animals",
+        "Drug Discovery",
+        "Neuroprotective Agents",
+        "Oxidative Stress",
+        "Signal Transduction"
+      ],
       "keywords": [
         "apoptosis",
         "neurodegenerative disorders",
@@ -29827,7 +29947,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-12T14:59:57Z"
+      "last_seen_at": "2026-12-13T13:45:03Z"
     },
     {
       "id": "43147187",
