@@ -1,9 +1,8 @@
 {
-  "updated_at": "2026-12-13T13:45:04Z",
+  "updated_at": "2026-12-14T14:44:42Z",
   "new_keys": [
-    "pubmed:43180131",
-    "pubmed:43178855",
-    "pubmed:43178496"
+    "pubmed:43181567",
+    "pubmed:43181776"
   ],
   "items": [
     {
@@ -49,7 +48,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43146390",
@@ -148,6 +147,43 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43181567",
+      "event_key": "pubmed:43181567",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "TGF-β inhibition ameliorates reactive ALS astrocyte sub-states at single-cell resolution.",
+      "authors": [
+        "Stanislaw Majewski",
+        "Michael Lattke",
+        "Tania Auchynnikava",
+        "Hannah Franklin",
+        "Joseph Tuersley",
+        "Yiran Wang",
+        "Lois Kent",
+        "Hubert Slawinski",
+        "Elizabeth Ground",
+        "Bárbara F Gomes",
+        "Amanda Heslegrave",
+        "Michael Howell",
+        "Mark Skehel",
+        "Adrian M Isaacs",
+        "Benjamin E Clarke",
+        "Rickie Patani"
+      ],
+      "journal": "Cell death and differentiation",
+      "publication_date": "2026-12-14",
+      "pmid": "43181567",
+      "doi": "10.1038/s41418-026-01945-w",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181567/",
+      "abstract": "In amyotrophic lateral sclerosis (ALS), astrocytes become reactive, ultimately contributing to neuronal death. Upregulation of TGF-β signalling has been implicated in astrocyte-mediated neurodegeneration in ALS. However, whether TGF-β drives cell-autonomous astrocyte reactive transformation, potentially by altering astrocyte reactive sub-states, remains unknown. To address this, we inhibited TGF-β in hiPSC derived ALS astrocytes carrying VCP mutations, known to cause familial ALS, and performed single-cell RNA sequencing, single-cell proteomics and functional studies informed by our analyses. We identified changes in the proportion of transcriptomic reactive sub-states characterised by mitochondrial dysfunction and markers of reactive transformation. Importantly, these sub-states selectively upregulated an isoform-restricted TGF-β2-betaglycan axis and were ameliorated following TGF-β inhibition. Single-cell mass spectrometry-based proteomics validated these findings, revealing a VCP mutant subpopulation featuring increased translation and proinflammatory protein expression, which was similarly abrogated by TGF-β inhibition. Finally, secretome profiling revealed an upregulation of inflammatory mediators in VCP mutant astrocyte conditioned media, and increased motor neuron apoptosis was rescued when TGF-β was inhibited in VCP mutant astrocytes. Together, our findings reveal that human VCP mutant astrocytes feature dysregulated cell-autonomous reactive sub-states, driven by TGF-β activation, which partially recapitulate astrocyte dysregulation identified in patient postmortem single-cell studies. Inhibiting TGF-β rescues dysregulated VCP mutant sub-states and astrocyte-mediated neurotoxicity. These results collectively indicate that selective TGF-β pathway inhibition in astrocytes may be a potential therapeutic approach for ALS.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-14T14:44:42Z",
+      "first_seen_at": "2026-12-14T14:44:42Z",
+      "last_seen_at": "2026-12-14T14:44:42Z"
+    },
+    {
       "id": "43180131",
       "event_key": "pubmed:43180131",
       "source_id": "pubmed",
@@ -176,7 +212,7 @@
       ],
       "collected_at": "2026-12-13T13:45:03Z",
       "first_seen_at": "2026-12-13T13:45:03Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43170924",
@@ -220,7 +256,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43172712",
@@ -241,14 +277,23 @@
       "doi": "10.1136/bcr-2026-276087",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43172712/",
       "abstract": "Progressive spastic tetraplegia and axial hypotonia (STAHP) is a neurodevelopmental disorder distinct from amyotrophic lateral sclerosis. All previously reported biallelic superoxide dismutase 1 (SOD1) variants associated with STAHP have been truncating or in-frame deletion variants, with documented absence of enzyme activity. Here we report the first case of STAHP described from South Asia, in a boy born to consanguineous parents who developed severe neurodevelopmental regression at 14 months after normal early milestones. Clinical examination demonstrated progressive spastic tetraplegia, axial hypotonia and macrocephaly, with cognitive and communicative function age-appropriate on formal assessment at 26 months. Neuroimaging demonstrated mild cortical atrophy with ventriculomegaly. Exome sequencing identified a novel homozygous missense variant, SOD1 c.152T>G, p(Phe51Cys) and supportive physiotherapy was initiated. Because enzymatic, protein and transcript-level studies could not be performed, the mechanism of this allele remains undetermined, and a toxic gain-of-function mechanism cannot be excluded. The case highlights the developing motor system's vulnerability to SOD1 impairment.",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "Male",
+        "Superoxide Dismutase-1",
+        "Mutation, Missense",
+        "Quadriplegia",
+        "Muscle Hypotonia",
+        "Homozygote",
+        "Child, Preschool"
+      ],
       "keywords": [
         "Amyotrophic Lateral Sclerosis",
         "Motor neurone disease"
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43166828",
@@ -1427,7 +1472,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43176389",
@@ -1458,7 +1503,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43132976",
@@ -2100,7 +2145,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43168412",
@@ -2160,7 +2205,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43160661",
@@ -3508,7 +3553,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43114632",
@@ -3862,7 +3907,7 @@
       ],
       "collected_at": "2026-12-13T13:45:03Z",
       "first_seen_at": "2026-12-13T13:45:03Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43178496",
@@ -3892,7 +3937,7 @@
       ],
       "collected_at": "2026-12-13T13:45:03Z",
       "first_seen_at": "2026-12-13T13:45:03Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43110820",
@@ -4236,7 +4281,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43176157",
@@ -4272,7 +4317,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43168698",
@@ -4310,7 +4355,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43100034",
@@ -4553,7 +4598,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43089545",
@@ -4984,7 +5029,7 @@
       "keywords": [],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43151675",
@@ -22294,7 +22339,7 @@
       ],
       "collected_at": "2026-12-12T14:59:57Z",
       "first_seen_at": "2026-12-12T14:59:57Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "42916114",
@@ -22955,6 +23000,50 @@
       "collected_at": "2026-09-20T05:15:34Z",
       "first_seen_at": "2026-09-20T05:15:34Z",
       "last_seen_at": "2026-09-22T05:16:34Z"
+    },
+    {
+      "id": "43181776",
+      "event_key": "pubmed:43181776",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Integrating neuroimaging, transcriptomics and single-cell sequencing identifies candidate molecular features of cortical vulnerability in amyotrophic lateral sclerosis.",
+      "authors": [
+        "Jixin Luan",
+        "Didi Shan",
+        "Yan Yun",
+        "Yao Wang",
+        "Mingjie Ma",
+        "Hongxu Wang",
+        "Xinbo Ji",
+        "Yichang Jiao",
+        "Yao Tang",
+        "Jianing Li",
+        "Zexin Zhan",
+        "Xiaohan Sun",
+        "Ninglu Gao",
+        "Chuanzhu Yan",
+        "Fuchen Liu",
+        "Shuangwu Liu",
+        "Dexin Yu"
+      ],
+      "journal": "BMC medicine",
+      "publication_date": "2026-09-21",
+      "pmid": "43181776",
+      "doi": "10.1186/s12916-026-05247-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43181776/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis (ALS) is a rapidly progressive neurodegenerative disease that leads to reductions in cortical surface area (SA) and thickness (TH). However, the genetic and molecular mechanisms underlying these cortical structural alterations remain unclear. This study integrates neuroimaging, transcriptomic, genetic, and single-cell data to explore region-specific vulnerabilities related to SA and TH alterations in ALS.\n\nMETHODS: High-resolution T1-weighted MRI from 73 sporadic ALS patients and 70 healthy controls were used to quantify SA and TH. Two-sample Mendelian randomization (MR) assessed associations of these structural phenotypes on ALS risk. Imaging signatures were coupled to Allen Human Brain Atlas expression data with partial least squares regression and region-wise differential expression genes to derive SA- and TH-intersect gene sets. Summary-data-based Mendelian randomization (SMR) integrating expression quantitative trait loci, methylation quantitative trait loci, and ALS genome-wide association studies was used to identify candidate molecular QTL signals, followed by exploratory analysis in public single-cell RNA sequencing datasets.\n\nRESULTS: Sporadic ALS patients exhibited reduced SA in the left precentral gyrus (t = -3.588, pFDR = 0.025) and decreased cortical TH in the left frontal pole (t = -3.460, pFDR = 0.025). MR analysis identified nominal associations between ALS risk and several cortical structural phenotypes, including paracentral SA and frontal pole TH. Integrated imaging-transcriptomic analysis identified 215 SA-intersect and 979 TH-intersect genes, which were enriched in synaptic processes and neuroactive ligand-receptor interactions. SA-intersect genes showed enrichment in oligodendrocyte-related cell types, while TH-intersect genes showed astrocyte-related enrichment. SMR-based prioritization nominated MOBP and ZNHIT3 as candidate genes associated with SA- and TH-related structural alteration patterns, respectively. In public C9orf72-associated ALS single-cell data, MOBP expression differed in oligodendrocytes (p < 0.001), whereas ZNHIT3 expression was lower in astrocytes (p < 0.001).\n\nCONCLUSIONS: This multimodal analysis suggests that regional cortical vulnerability in ALS may involve convergent structural, genetic, transcriptomic, and glial cell-type-related features. MOBP and ZNHIT3 were prioritized as candidate genes associated with ALS-related cortical structural alteration patterns. Future longitudinal and experimental studies are needed to validate their biological relevance and potential translational implications.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Brain structure",
+        "Imaging transcriptomics",
+        "SMR",
+        "Single-cell sequencing"
+      ],
+      "collected_at": "2026-12-14T14:44:42Z",
+      "first_seen_at": "2026-12-14T14:44:42Z",
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "42851615",
@@ -29947,7 +30036,7 @@
       ],
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-13T13:45:03Z"
+      "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
       "id": "43147187",
