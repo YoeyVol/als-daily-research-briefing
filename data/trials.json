@@ -1,12 +1,105 @@
 {
-  "updated_at": "2026-12-14T14:44:42Z",
+  "updated_at": "2026-12-15T19:46:10Z",
   "new_keys": [
-    "clinicaltrials:NCT04562831:2026-12-14",
-    "clinicaltrials:NCT04414345:2026-12-14",
-    "clinicaltrials:NCT07990970:2026-12-14",
-    "clinicaltrials:NCT07990801:2026-12-14"
+    "clinicaltrials:NCT07268833:2026-12-15",
+    "clinicaltrials:NCT07990801:2026-12-15",
+    "clinicaltrials:NCT05299658:2026-12-15",
+    "clinicaltrials:NCT07290062:2026-12-15"
   ],
   "items": [
+    {
+      "id": "NCT07990801",
+      "event_key": "clinicaltrials:NCT07990801:2026-12-15",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07990801",
+      "title": "Safety and Effectiveness of the Neuralink N1 Brain-Computer Interface for Neural Control of External Devices",
+      "sponsor": "Neuralink Corp",
+      "phase": [
+        "NA"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Device: N1 Implant",
+        "Device: R1 Robot"
+      ],
+      "start_date": "2026-11",
+      "last_update_date": "2026-12-15",
+      "url": "https://clinicaltrials.gov/study/NCT07990801",
+      "collected_at": "2026-12-15T19:46:10Z",
+      "first_seen_at": "2026-12-14T14:44:42Z",
+      "last_seen_at": "2026-12-15T19:46:10Z"
+    },
+    {
+      "id": "NCT07290062",
+      "event_key": "clinicaltrials:NCT07290062:2026-12-15",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07290062",
+      "title": "Safety and Pharmacodynamics of INS1202 Gene Therapy in Patients With Amyotrophic Lateral Sclerosis",
+      "sponsor": "Insmed Gene Therapy LLC",
+      "phase": [
+        "PHASE1"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Genetic: INS1202"
+      ],
+      "start_date": "2026-01-09",
+      "last_update_date": "2026-12-15",
+      "url": "https://clinicaltrials.gov/study/NCT07290062",
+      "collected_at": "2026-12-15T19:46:10Z",
+      "first_seen_at": "2026-09-24T05:13:16Z",
+      "last_seen_at": "2026-12-15T19:46:10Z"
+    },
+    {
+      "id": "NCT07268833",
+      "event_key": "clinicaltrials:NCT07268833:2026-12-15",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07268833",
+      "title": "Translating Single-cell Vulnerability Into Novel ALS Biomarkers and Therapeutic Targets: Towards a Liquid Nerve Biopsy",
+      "sponsor": "Fondazione I.R.C.C.S. Istituto Neurologico Carlo Besta",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Not provided"
+      ],
+      "start_date": "2024-10-24",
+      "last_update_date": "2026-12-15",
+      "url": "https://clinicaltrials.gov/study/NCT07268833",
+      "collected_at": "2026-12-15T19:46:10Z",
+      "first_seen_at": "2026-12-15T19:46:10Z",
+      "last_seen_at": "2026-12-15T19:46:10Z"
+    },
+    {
+      "id": "NCT05299658",
+      "event_key": "clinicaltrials:NCT05299658:2026-12-15",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT05299658",
+      "title": "An Open-Label Extension for the Phase 2 Study in Early Symptomatic Amyotrophic Lateral Sclerosis Patients on Stable Background Therapy to Assess Bioenergetic Catalysis With CNM-Au8 to Slow Disease Progression in ALS",
+      "sponsor": "Clene Nanomedicine",
+      "phase": [
+        "PHASE2"
+      ],
+      "recruitment_status": "ACTIVE_NOT_RECRUITING",
+      "intervention": [
+        "Drug: CNMAu8"
+      ],
+      "start_date": "2021-11-13",
+      "last_update_date": "2026-12-15",
+      "url": "https://clinicaltrials.gov/study/NCT05299658",
+      "collected_at": "2026-12-15T19:46:10Z",
+      "first_seen_at": "2026-12-15T19:46:10Z",
+      "last_seen_at": "2026-12-15T19:46:10Z"
+    },
     {
       "id": "NCT07990970",
       "event_key": "clinicaltrials:NCT07990970:2026-12-14",
@@ -29,31 +122,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07990970",
       "collected_at": "2026-12-14T14:44:42Z",
       "first_seen_at": "2026-12-14T14:44:42Z",
-      "last_seen_at": "2026-12-14T14:44:42Z"
-    },
-    {
-      "id": "NCT07990801",
-      "event_key": "clinicaltrials:NCT07990801:2026-12-14",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT07990801",
-      "title": "Safety and Effectiveness of the Neuralink N1 Brain-Computer Interface for Neural Control of External Devices",
-      "sponsor": "Neuralink Corp",
-      "phase": [
-        "NA"
-      ],
-      "recruitment_status": "NOT_YET_RECRUITING",
-      "intervention": [
-        "Device: N1 Implant",
-        "Device: R1 Robot"
-      ],
-      "start_date": "2026-11",
-      "last_update_date": "2026-12-14",
-      "url": "https://clinicaltrials.gov/study/NCT07990801",
-      "collected_at": "2026-12-14T14:44:42Z",
-      "first_seen_at": "2026-12-14T14:44:42Z",
-      "last_seen_at": "2026-12-14T14:44:42Z"
+      "last_seen_at": "2026-12-15T19:46:10Z"
     },
     {
       "id": "NCT04562831",
@@ -76,7 +145,7 @@
       "url": "https://clinicaltrials.gov/study/NCT04562831",
       "collected_at": "2026-12-14T14:44:42Z",
       "first_seen_at": "2026-10-06T06:44:30Z",
-      "last_seen_at": "2026-12-14T14:44:42Z"
+      "last_seen_at": "2026-12-15T19:46:10Z"
     },
     {
       "id": "NCT04414345",
@@ -101,7 +170,7 @@
       "url": "https://clinicaltrials.gov/study/NCT04414345",
       "collected_at": "2026-12-14T14:44:42Z",
       "first_seen_at": "2026-12-14T14:44:42Z",
-      "last_seen_at": "2026-12-14T14:44:42Z"
+      "last_seen_at": "2026-12-15T19:46:10Z"
     },
     {
       "id": "NCT07989228",
@@ -296,29 +365,6 @@
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-10-21T05:10:26Z",
       "last_seen_at": "2026-12-12T14:59:57Z"
-    },
-    {
-      "id": "NCT07290062",
-      "event_key": "clinicaltrials:NCT07290062:2026-12-08",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT07290062",
-      "title": "Safety and Pharmacodynamics of INS1202 Gene Therapy in Patients With Amyotrophic Lateral Sclerosis",
-      "sponsor": "Insmed Gene Therapy LLC",
-      "phase": [
-        "PHASE1"
-      ],
-      "recruitment_status": "RECRUITING",
-      "intervention": [
-        "Genetic: INS1202"
-      ],
-      "start_date": "2026-01-09",
-      "last_update_date": "2026-12-08",
-      "url": "https://clinicaltrials.gov/study/NCT07290062",
-      "collected_at": "2026-12-09T11:52:37Z",
-      "first_seen_at": "2026-09-24T05:13:16Z",
-      "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
       "id": "NCT07088159",
