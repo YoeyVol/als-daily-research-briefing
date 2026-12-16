@@ -1,37 +1,13 @@
 {
-  "updated_at": "2026-12-15T19:46:10Z",
+  "updated_at": "2026-12-16T11:52:48Z",
   "new_keys": [
-    "pubmed:43190489",
-    "pubmed:43188780",
-    "pubmed:43187875",
-    "pubmed:43186989",
-    "pubmed:43186979",
-    "pubmed:43186733",
-    "pubmed:43186638",
-    "pubmed:43185958",
-    "pubmed:43183117",
-    "pubmed:43189719",
-    "pubmed:43185712",
-    "pubmed:43185620",
-    "pubmed:43185601",
-    "pubmed:43185490",
-    "pubmed:43185415",
-    "pubmed:43185280",
-    "pubmed:43185026",
-    "pubmed:43184498",
-    "pubmed:43184486",
-    "pubmed:43184461",
-    "pubmed:43184371",
-    "pubmed:43184287",
-    "pubmed:43184232",
-    "pubmed:43184217",
-    "pubmed:43184162",
-    "pubmed:43183896",
-    "pubmed:43183759",
-    "pubmed:43183566",
-    "pubmed:43183296",
-    "pubmed:43189801",
-    "pubmed:43190383"
+    "pubmed:43191359",
+    "pubmed:43194054",
+    "pubmed:43193911",
+    "pubmed:43194135",
+    "pubmed:43194094",
+    "pubmed:43193523",
+    "pubmed:43193655"
   ],
   "items": [
     {
@@ -80,6 +56,28 @@
       "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
+      "id": "43191359",
+      "event_key": "pubmed:43191359",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Can we change the natural history of amyotrophic lateral sclerosis?",
+      "authors": [
+        "Anna Sarnowska"
+      ],
+      "journal": "Neurologia i neurochirurgia polska",
+      "publication_date": "2026-12-15",
+      "pmid": "43191359",
+      "doi": "10.5603/pjnns.116059",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43191359/",
+      "abstract": "",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-16T11:52:48Z",
+      "first_seen_at": "2026-12-16T11:52:48Z",
+      "last_seen_at": "2026-12-16T11:52:48Z"
+    },
+    {
       "id": "43190489",
       "event_key": "pubmed:43190489",
       "source_id": "pubmed",
@@ -111,7 +109,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43146390",
@@ -239,7 +237,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43187875",
@@ -271,7 +269,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43186989",
@@ -301,7 +299,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43186979",
@@ -332,7 +330,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43186733",
@@ -357,7 +355,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43186638",
@@ -380,7 +378,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43185958",
@@ -424,7 +422,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43183117",
@@ -455,7 +453,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43181567",
@@ -492,7 +490,7 @@
       "keywords": [],
       "collected_at": "2026-12-14T14:44:42Z",
       "first_seen_at": "2026-12-14T14:44:42Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43189719",
@@ -526,7 +524,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43180131",
@@ -557,7 +555,7 @@
       ],
       "collected_at": "2026-12-13T13:45:03Z",
       "first_seen_at": "2026-12-13T13:45:03Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43170924",
@@ -2463,7 +2461,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43185620",
@@ -2507,7 +2505,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43185601",
@@ -2542,7 +2540,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43185490",
@@ -2575,7 +2573,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43185415",
@@ -2604,7 +2602,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43185280",
@@ -2632,7 +2630,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43185026",
@@ -2665,7 +2663,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43184498",
@@ -2693,7 +2691,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43184486",
@@ -2721,7 +2719,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43184461",
@@ -2743,7 +2741,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43184371",
@@ -2778,7 +2776,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43184287",
@@ -2816,7 +2814,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43184232",
@@ -2869,7 +2867,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43184217",
@@ -2893,7 +2891,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43184162",
@@ -2927,7 +2925,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43183896",
@@ -2960,7 +2958,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43183759",
@@ -2990,7 +2988,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43183566",
@@ -3021,7 +3019,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43183296",
@@ -3045,7 +3043,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43176300",
@@ -4501,7 +4499,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43176283",
@@ -4893,7 +4891,7 @@
       ],
       "collected_at": "2026-12-13T13:45:03Z",
       "first_seen_at": "2026-12-13T13:45:03Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43178496",
@@ -4923,7 +4921,7 @@
       ],
       "collected_at": "2026-12-13T13:45:03Z",
       "first_seen_at": "2026-12-13T13:45:03Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43110820",
@@ -6026,7 +6024,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43176698",
@@ -9959,6 +9957,46 @@
       "collected_at": "2026-11-07T06:27:20Z",
       "first_seen_at": "2026-11-07T06:27:20Z",
       "last_seen_at": "2026-11-09T07:02:08Z"
+    },
+    {
+      "id": "43194054",
+      "event_key": "pubmed:43194054",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "An explainable multimodal ultrasound machine-learning model for identifying clinically defined oropharyngeal dysphagia: prospective two-center development and validation.",
+      "authors": [
+        "Haojie Shentu",
+        "Tianhua Yang",
+        "Yunyi Dai",
+        "Ying Wang",
+        "Jiayi Mao",
+        "Junlin Ding",
+        "Li Sheng",
+        "Gelin Chen",
+        "Nan Dong",
+        "Min Zhao",
+        "Yan Chen",
+        "Gaoyi Yang"
+      ],
+      "journal": "Journal of neuroengineering and rehabilitation",
+      "publication_date": "2026-11-05",
+      "pmid": "43194054",
+      "doi": "10.1186/s12984-026-02183-4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194054/",
+      "abstract": "BACKGROUND: Oropharyngeal dysphagia is increasingly prevalent in aging populations and in patients with neurological disorders, and is associated with aspiration, malnutrition, and pneumonia. Videofluoroscopic swallowing study (VFSS) and fiberoptic endoscopic evaluation of swallowing (FEES) remain reference-standard examinations, but their use may be limited in settings requiring repeated or point-of-care assessment. Portable multimodal ultrasound may provide complementary biomechanical information, although standardized ultrasound-based assessment protocols remain under development.\n\nMETHODS: In this prospective two-center study, we enrolled adults with clinically defined dysphagia and healthy controls. Dysphagia status was determined using a standardized clinical framework incorporating swallowing-related assessment scales and bedside swallowing evaluation. All participants underwent a standardized multimodal ultrasound protocol for biomechanical swallowing assessment. Feature selection was performed using a multistage procedure, and seven machine-learning classifiers were developed and compared. Seven classifiers were trained in the training cohort and compared in the internal validation cohort; the locked final model was subsequently evaluated in the independent external test cohort (n = 28). Performance was measured by discrimination, calibration, and clinical utility, with model interpretability analyzed using SHapley Additive exPlanations (SHAP).\n\nRESULTS: Among 236 enrolled participants, 114 had clinically defined dysphagia, mainly related to amyotrophic lateral sclerosis and stroke. Six biomechanical and clinical features were selected for model development, with age included as a covariate. The support vector machine (SVM) model showed the strongest overall performance, with an area under the receiver operating characteristic curve (AUC) of 0.993 (95% confidence interval, 0.976-1.000) in internal validation and 0.938 in the independent external cohort. SHAP analysis identified prolonged tongue contraction time and reduced movement speeds as the most influential predictors.\n\nCONCLUSION: A machine-learning model integrating quantitative multimodal ultrasound features may support the identification of clinically defined oropharyngeal dysphagia as an adjunct to conventional assessment. This portable ultrasound-based approach may facilitate point-of-care risk stratification, but should not be interpreted as replacing VFSS, FEES, or clinical judgment. Further validation in larger and etiologically diverse cohorts is needed to confirm generalizability and clinical utility.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Clinical decision support",
+        "Dysphagia",
+        "Machine learning",
+        "Multimodal ultrasound",
+        "Stroke"
+      ],
+      "collected_at": "2026-12-16T11:52:48Z",
+      "first_seen_at": "2026-12-16T11:52:48Z",
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "43090395",
@@ -22559,6 +22597,48 @@
       "last_seen_at": "2026-10-01T06:24:05Z"
     },
     {
+      "id": "43193911",
+      "event_key": "pubmed:43193911",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Current practice of delivering bad news of amyotrophic lateral sclerosis diagnosis in Asian and Oceanian countries: an international survey from a neurologist's perspective.",
+      "authors": [
+        "Miki Yoshitake",
+        "Kazumoto Shibuya",
+        "Mario Prado",
+        "Gen Sobue",
+        "Nortina Shahrizaila",
+        "Matthew Kiernan",
+        "Seung Hyun Kim",
+        "Kongkiat Kulkantrakorn",
+        "Kengo Nagashima",
+        "Mieko Ogino",
+        "Takahisa Mikami",
+        "Tien-Tzu Laing",
+        "Jiaqi Wang",
+        "Sonoko Misawa",
+        "Satoshi Kuwabara",
+        "PACTALS study group"
+      ],
+      "journal": "BMC neurology",
+      "publication_date": "2026-09-26",
+      "pmid": "43193911",
+      "doi": "10.1186/s12883-026-05433-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193911/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis (ALS) is a rapidly progressive, incurable, and fatal disease caused by motor neuron degeneration. When delivering an ALS diagnosis, it is crucial to provide full information on the prognosis, latest treatment, and unbiased life-prolonging measures. However, the current situation and international disparities remain unclear. The present study aimed to examine current practices and perspectives on delivering ALS diagnosis in Asian and Oceanian countries.\n\nMETHODS: An international online survey comprising 73 questions was conducted among neurologists and physicians treating patients with ALS in Asia and Oceania to evaluate current practices and perspectives regarding the delivery of an ALS diagnosis. The association between the current practice, personal experiences of respondents and the healthcare access and quality (HAQ) index of each country was evaluated. In addition, personal experiences in delivering ALS diagnosis were gathered and qualitatively analyzed.\n\nRESULTS: A total of 424 respondents from 10 countries in Asia and Oceania completed the survey. Of them, 64% were male, the median age was 42 years, and the median experience of delivering an ALS diagnosis was 11 years. Approximately half of the respondents worked in special hospitals or ALS centres. In countries with high HAQ scores, patients tended to visit hospitals at the earlier stages of the disease than those in countries with low HAQ scores. Overall, working in a country with a high HAQ score was independently associated with meeting good standard practice, according to the ALS guideline. Although 85% of the respondents perceived the delivery of an ALS diagnosis as difficult due to lack of time, compassion fatigue, or cultural barriers, only 13% had received training in delivering such a diagnosis. Furthermore, 88% of the respondents felt that delivering an ALS diagnosis is stressful; however, only 40% responded that they had no effective strategies to deal with emotional distress.\n\nCONCLUSIONS: The present survey, the first multinational survey conducted across Asian and Oceanian countries, showed the diversity of the current practice and perspectives of delivering ALS diagnosis in Asian and Oceanian regions. To enhance diagnostic communication in these regions, it is crucial to develop international training modules for delivering ALS diagnosis. In addition, learning stress management strategies may be necessary.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Delivering bad news",
+        "International survey",
+        "Neurologist’s perspective"
+      ],
+      "collected_at": "2026-12-16T11:52:48Z",
+      "first_seen_at": "2026-12-16T11:52:48Z",
+      "last_seen_at": "2026-12-16T11:52:48Z"
+    },
+    {
       "id": "42800647",
       "event_key": "pubmed:42800647",
       "source_id": "pubmed",
@@ -22749,6 +22829,71 @@
       "collected_at": "2026-09-28T05:44:22Z",
       "first_seen_at": "2026-09-28T05:44:22Z",
       "last_seen_at": "2026-09-29T06:01:55Z"
+    },
+    {
+      "id": "43194135",
+      "event_key": "pubmed:43194135",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Nursing care of a patient with amyotrophic lateral sclerosis after washed microbiota transplantation: a case report.",
+      "authors": [
+        "Yulin Song",
+        "Jingyan Gu",
+        "Yan Zhang",
+        "Hongyan Wu",
+        "Jing Cui",
+        "Xiaoya Wang",
+        "Huangyu Zou"
+      ],
+      "journal": "Journal of medical case reports",
+      "publication_date": "2026-09-25",
+      "pmid": "43194135",
+      "doi": "10.1186/s13256-026-06606-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194135/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis (ALS) is a progressive, fatal neurodegenerative disorder characterized by motor neuron degeneration, and is frequently complicated by malnutrition, gastrointestinal manifestations, and gut dysbiosis. To date, no curative therapy exists for ALS, posing substantial challenges for clinical nursing practice. Washed microbiota transplantation (WMT), an advanced variant of fecal microbiota transplantation, reconstructs a healthy gut microbiota to treat intestinal and extra-intestinal disorders. However, reports on WMT for ALS and related nursing experience remain limited globally. Hence, further investigation into this therapeutic combination is warranted.\n\nCASE PRESENTATION: A 48-year-old Chinese female patient was admitted on 22 April 2024, with a four-year history of motor impairment. Her diagnoses included amyotrophic lateral sclerosis, malnutrition, and intestinal dysbiosis. Her past medical history included myocardial bridging, hypertension, thyroid nodules, constipation, and allergies. She had undergone multiple WMT treatments previously, along with tracheostomy, ventriculoperitoneal shunt insertion, and percutaneous endoscopic gastrostomy. On admission, her muscle strength was grade 2 in both upper limbs and grade 3 in both lower limbs, with an Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised (ALSFRS-R) score of 40. The patient received WMT for three consecutive days (23-25 April 2024) and holistic nursing interventions for approximately one month, including donor screening, complication monitoring, percutaneous endoscopic gastrostomy tube care, respiratory management, and discharge planning.\n\nCONCLUSIONS: Following multimodal combined interventions, her serum prealbumin rose to 230 mg/L, indicating improved nutritional status. The ALSFRS-R score remained stable, and no decline in muscle strength was noted. Findings from this single case cannot establish a direct causal link between WMT and these clinical improvements. This case primarily reports the full-course nursing protocol for an ALS patient receiving WMT; available data from this single case are insufficient to confirm direct therapeutic benefits attributable to WMT alone. This clinical observation highlights that standardized, comprehensive nursing care is crucial for ensuring safe implementation of WMT. The findings provide clinical and nursing references for future washed microbiota transplantation applications in amyotrophic lateral sclerosis, and further randomized controlled trials are required to determine the safety and efficacy of WMT.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Case report",
+        "Percutaneous endoscopic gastrostomy tube",
+        "Tracheotomy",
+        "Washed microbiota transplantation"
+      ],
+      "collected_at": "2026-12-16T11:52:48Z",
+      "first_seen_at": "2026-12-16T11:52:48Z",
+      "last_seen_at": "2026-12-16T11:52:48Z"
+    },
+    {
+      "id": "43194094",
+      "event_key": "pubmed:43194094",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Regulation of biological phase separation by molecular chaperones and related factors in amyotrophic lateral sclerosis.",
+      "authors": [
+        "Naohiko Iguchi",
+        "Noriyoshi Isozumi",
+        "Kazuma Sugie",
+        "Eiichiro Mori"
+      ],
+      "journal": "BMC medicine",
+      "publication_date": "2026-09-25",
+      "pmid": "43194094",
+      "doi": "10.1186/s12916-026-05261-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43194094/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative disorder characterized by the selective accumulation of abnormal protein assemblies in motor neurons. Increasing evidence indicates that dysregulated biological phase separation contributes to the aberrant condensation and aggregation of RNA-binding proteins such as FUS and TDP-43. Although previous studies have emphasized phase separation and aggregation mechanisms, less attention has been given to molecular chaperones and related regulatory systems that preserve condensate homeostasis in ALS.\n\nMAIN TEXT: Under physiological conditions, low-complexity (LC) domains enable dynamic and reversible condensate formation. In ALS, these assemblies progressively lose reversibility and transition toward more stable states prone to aggregation. Condensate behavior is shaped not only by the intrinsic properties of LC domains but also by multiple layers of cellular regulation. Molecular chaperones such as HSP70 family proteins, nuclear import receptors including Kapβ2, and enzymatic components of the proteostasis network preserve condensate reversibility, promote assembly remodeling, and limit pathological hardening and aggregation. These systems therefore act as key regulators of phase transitions and condensate homeostasis in ALS. Disruption of these regulatory systems, including the impairment of nuclear import pathways by arginine-rich dipeptide repeat proteins derived from C9ORF72 repeat expansions, further promotes aberrant condensation and aggregation. Recent studies also suggest that zinc finger domains may provide an additional regulatory layer by recognizing LC domain polymers and constraining their growth. This mechanism supports a model in which compact structured domains function as modulators of higher-order assemblies and constrain polymer growth and material transitions.\n\nCONCLUSIONS: Regulation of biological phase transitions and condensate homeostasis appears central to ALS pathogenesis. Molecular chaperones, nuclear import receptors, and proteostasis networks help preserve reversible assemblies and limit pathological aggregation, whereas disruption of these systems promotes toxic maturation of condensates. Recognition of polymer states by structured domains may represent an additional regulatory layer, and clarifying how these mechanisms operate across ALS-associated proteins may inform future therapeutic strategies.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "RNA binding proteins",
+        "biological phase separation",
+        "protein aggregation",
+        "zinc finger domains"
+      ],
+      "collected_at": "2026-12-16T11:52:48Z",
+      "first_seen_at": "2026-12-16T11:52:48Z",
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "42883851",
@@ -24076,7 +24221,7 @@
       ],
       "collected_at": "2026-12-14T14:44:42Z",
       "first_seen_at": "2026-12-14T14:44:42Z",
-      "last_seen_at": "2026-12-15T19:46:09Z"
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "42851615",
@@ -28192,6 +28337,31 @@
       "last_seen_at": "2026-09-15T23:48:30Z"
     },
     {
+      "id": "43193523",
+      "event_key": "pubmed:43193523",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "A voice-biomarker foundation model for ALS monitoring and Parkinson's screening.",
+      "authors": [
+        "Arturo Loaiza-Bonilla",
+        "Pranav Arora",
+        "Nathan Hayman",
+        "Andres Deik"
+      ],
+      "journal": "NPJ digital medicine",
+      "publication_date": "2026-09-04",
+      "pmid": "43193523",
+      "doi": "10.1038/s41746-026-03206-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193523/",
+      "abstract": "Speech production integrates respiratory, laryngeal, articulatory, prosodic, linguistic and executive control, so neurodegeneration can leave measurable acoustic traces before conventional clinical scales change. Two decades of work have identified credible candidate speech and voice biomarkers for amyotrophic lateral sclerosis (ALS) and Parkinson's disease (PD), yet the field remains fragmented into small, single-condition, single-language models, many of which do not reproduce when evaluated on speakers entirely unseen during training (all recordings from each participant are confined to one data partition, preventing identity leakage between training and testing). In this Perspective we argue that a testable next step is a clinically grounded voice-biomarker foundation model (a single self-supervised backbone, pretrained on large, diverse, ethically sourced, multi-condition speech and adapted to explicit contexts of use), rather than further bespoke classifiers. We propose ALS bulbar-progression monitoring as a suitable lead context of use because some speech-derived measures appear more responsive than the coarse ALSFRS-R speech item; one ALS speech-analytics platform has received Breakthrough Device designation, an expedited-review status that is neither marketing authorization nor endpoint qualification. We use PD screening as a test case carrying the field's central cautionary lessons about data leakage, modest real-world operating points, and the potential value of articulation-rich over phonation-only tasks. We separate established evidence from inference and proposed research, define what would justify the \"foundation model\" label, specify minimum methodological and governance standards, state the limitations candidly, and outline a prospective-validation and regulatory roadmap. To our knowledge, no speech- or voice-derived endpoint for ALS or PD was qualified by FDA or EMA as of the time of this publication; the foundation-model case is therefore presented as a research agenda, not an achieved capability.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-16T11:52:48Z",
+      "first_seen_at": "2026-12-16T11:52:48Z",
+      "last_seen_at": "2026-12-16T11:52:48Z"
+    },
+    {
       "id": "42922691",
       "event_key": "pubmed:42922691",
       "source_id": "pubmed",
@@ -29326,6 +29496,43 @@
         "prevalence",
         "sleep disorders"
       ]
+    },
+    {
+      "id": "43193655",
+      "event_key": "pubmed:43193655",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Disruption of the TDP-43/RILP axis impairs autophagic flux and stress granule homeostasis.",
+      "authors": [
+        "Roberta Romano",
+        "Victoria S Del Fiore",
+        "Flora Guerra",
+        "Giulia Girolimetti",
+        "Matteo Calcagnile",
+        "Giorgia Ruotolo",
+        "Silvia Tomaselli",
+        "Jessica Diana Rosati",
+        "Francesca Luisa Conforti",
+        "Pietro Alifano",
+        "Cecilia Bucci"
+      ],
+      "journal": "Cellular and molecular life sciences : CMLS",
+      "publication_date": "2026-08-29",
+      "pmid": "43193655",
+      "doi": "10.1007/s00018-026-06366-z",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43193655/",
+      "abstract": "TDP-43 has many functions, including the regulation of autophagy and stress granule dynamics, and mutations in TDP-43 are causative of amyotrophic lateral sclerosis (ALS). Among these, the G376D mutation is associated with TDP-43 cytoplasmic mislocalization and mitochondrial and lysosomal dysfunctions. We discovered that upon TDP-43 silencing, the abundance of RILP, a RAB7A effector, decreases. Similarly, expression of the ALS-causative G376D mutant protein reduces RILP intracellular levels, compromising the autophagic flux. RILP overexpression restores the autophagic flux and reduces stress granule marker levels, demonstrating that RILP can overcome TDP-43 malfunctioning. Mechanistically, we show that TDP-43 controls RILP expression mainly at a translational level. L-leucine restored RILP levels in TDP-43-depleted and TDP-43G376D-expressing cells, whereas inhibition of mTOR signaling or protein synthesis abolished this effect. Polysome profiling further demonstrated that TDP-43 depletion reduces the association of RILP mRNA with heavy polysomes, supporting impaired translational efficiency. RILP downregulation and defective autophagic flux were confirmed in iPSC-derived TDP-43G376D motor neurons, where RILP overexpression improved autophagy and cell viability. In addition, TDP-43 co-immunoprecipitates with both RILP and RAB7A, although only RILP interacts directly with TDP-43. The interaction occurs between the RILP C-terminus and amino acids 320-346 of TDP-43. Interestingly, the TDP-43 mutant displays a stronger interaction with RILP, and its expression reduces RILP-RAB7A interaction, suggesting that pathogenic TDP-43 perturbs the functional coupling between them. These data identify RILP as a new TDP-43 interactor and reveal that disruption of the TDP-43/RILP/RAB7A axis, induced by TDP-43G376D, contributes to defective autophagy that characterizes ALS and possibly other neurodegenerative disorders.",
+      "mesh_terms": [],
+      "keywords": [
+        "Autophagy",
+        "Lysosomes",
+        "Neurodegeneration",
+        "Neurodegenerative disease"
+      ],
+      "collected_at": "2026-12-16T11:52:48Z",
+      "first_seen_at": "2026-12-16T11:52:48Z",
+      "last_seen_at": "2026-12-16T11:52:48Z"
     },
     {
       "id": "42811035",
