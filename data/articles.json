@@ -1,15 +1,36 @@
 {
-  "updated_at": "2026-12-16T11:52:48Z",
+  "updated_at": "2026-12-17T06:24:53Z",
   "new_keys": [
-    "pubmed:43191359",
-    "pubmed:43194054",
-    "pubmed:43193911",
-    "pubmed:43194135",
-    "pubmed:43194094",
-    "pubmed:43193523",
-    "pubmed:43193655"
+    "pubmed:43198543",
+    "pubmed:43199302",
+    "pubmed:43199176",
+    "pubmed:43198980",
+    "pubmed:43198098",
+    "pubmed:43198291"
   ],
   "items": [
+    {
+      "id": "43198543",
+      "event_key": "pubmed:43198543",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "A balancing act for amyotrophic lateral sclerosis research.",
+      "authors": [
+        "The Lancet Neurology"
+      ],
+      "journal": "The Lancet. Neurology",
+      "publication_date": "2027-01-01",
+      "pmid": "43198543",
+      "doi": "10.1016/S1474-4422(26)00442-4",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198543/",
+      "abstract": "",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-17T06:24:52Z",
+      "first_seen_at": "2026-12-17T06:24:52Z",
+      "last_seen_at": "2026-12-17T06:24:52Z"
+    },
     {
       "id": "43168123",
       "event_key": "pubmed:43168123",
@@ -56,6 +77,128 @@
       "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
+      "id": "43199302",
+      "event_key": "pubmed:43199302",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Roles for TDP-43 oxidation and PP1-GADD34 in ALS/FTD.",
+      "authors": [
+        "Hannah E Ball",
+        "Yvette C Wong"
+      ],
+      "journal": "Trends in molecular medicine",
+      "publication_date": "2026-12-16",
+      "pmid": "43199302",
+      "doi": "10.1016/j.molmed.2026.11.008",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199302/",
+      "abstract": "Recent research has highlighted TAR DNA-binding protein 43 (TDP-43)'s oxidation by mitochondrial oxidative phosphorylation and its dynamic crosstalk with protein phosphatase 1 (PP1) and its cofactor GADD34. Importantly, this pathway may become misregulated in TDP-43-associated diseases such as amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD). In this forum, we discuss this mechanistic crosstalk and potential therapeutic angles for neurodegeneration.",
+      "mesh_terms": [],
+      "keywords": [
+        "GADD34",
+        "PP1",
+        "TDP-43",
+        "amyotrophic lateral sclerosis (ALS)",
+        "frontotemporal dementia (FTD)",
+        "mitochondria"
+      ],
+      "collected_at": "2026-12-17T06:24:52Z",
+      "first_seen_at": "2026-12-17T06:24:52Z",
+      "last_seen_at": "2026-12-17T06:24:52Z"
+    },
+    {
+      "id": "43199176",
+      "event_key": "pubmed:43199176",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Are you sure it is functional? Keep motor neuron disease on your radar: lessons from 12 patients.",
+      "authors": [
+        "Monica M Kurtis",
+        "Maria-Luisa Almarcha-Menargues",
+        "Alejandro Horga",
+        "Arturo Casajus",
+        "Jesus Esteban-Perez",
+        "Isabel Pareés"
+      ],
+      "journal": "Journal of neurology, neurosurgery, and psychiatry",
+      "publication_date": "2026-12-16",
+      "pmid": "43199176",
+      "doi": "10.1136/jnnp-2026-340251",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43199176/",
+      "abstract": "",
+      "mesh_terms": [],
+      "keywords": [
+        "EMG",
+        "FUNCTIONAL NEUROLOGICAL DISORDER",
+        "MOTOR NEURON DISEASE",
+        "MOVEMENT DISORDERS",
+        "NEUROMUSCULAR"
+      ],
+      "collected_at": "2026-12-17T06:24:52Z",
+      "first_seen_at": "2026-12-17T06:24:52Z",
+      "last_seen_at": "2026-12-17T06:24:52Z"
+    },
+    {
+      "id": "43198980",
+      "event_key": "pubmed:43198980",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Sex differences in ventilatory support across acute and chronic settings: a scoping review.",
+      "authors": [
+        "Ana Machado",
+        "Miguel Jiménez-Gómez",
+        "Jiali Cai",
+        "Ana Cysneiros",
+        "Dries Testelmans",
+        "Esther Irene Schwarz",
+        "Marieke Duiverman",
+        "Carla Ribeiro"
+      ],
+      "journal": "European respiratory review : an official journal of the European Respiratory Society",
+      "publication_date": "2026-12-16",
+      "pmid": "43198980",
+      "doi": "10.1183/16000617.0235-2026",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198980/",
+      "abstract": "BACKGROUND: Sex-related differences in the delivery and outcomes of ventilatory support and positive airway pressure (PAP) have been increasingly recognised, but evidence remains limited across acute and chronic settings. This scoping review mapped the available evidence on sex differences in acute ventilatory support, home mechanical ventilation (HMV) and PAP therapy for sleep disordered breathing (SDB).\n\nMETHODS: A scoping review was conducted following PRISMA-ScR guidelines. Three databases were searched on 29 April 2026. Eligible studies included adults receiving ventilatory support or PAP in acute or chronic settings that reported sex-stratified data or analyses of sex differences.\n\nRESULTS: Of 7936 records identified, 108 studies met the inclusion criteria, including 22 in acute respiratory failure, 14 in HMV and 72 in PAP for SDB. Evidence on prescription rates and ventilator settings was limited. In acute care, women were generally less likely to receive invasive mechanical ventilation and, in acute respiratory distress syndrome, received less lung-protective ventilation. In chronic HMV, men were more frequently prescribed ventilatory support, particularly for amyotrophic lateral sclerosis and obesity-hypoventilation syndrome. Findings regarding adherence, treatment effectiveness and mortality were inconsistent across HMV and PAP studies. Although PAP improved symptoms and clinical outcomes in both sexes, sex-specific differences in adherence and long-term outcomes varied substantially between studies.\n\nCONCLUSIONS: Sex appears to influence access to ventilatory support, ventilatory management and clinical outcomes. However, the evidence is heterogeneous and rarely reports prespecified sex-specific outcomes, limiting firm conclusions. Prospective studies designed to evaluate sex differences are needed to support equitable respiratory care.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-17T06:24:52Z",
+      "first_seen_at": "2026-12-17T06:24:52Z",
+      "last_seen_at": "2026-12-17T06:24:52Z"
+    },
+    {
+      "id": "43198098",
+      "event_key": "pubmed:43198098",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Interpretable subject-level classification of neurodegenerative diseases using sparse MODWT-based spectral entropy features.",
+      "authors": [
+        "Abdulnasir Yildiz",
+        "Hasan Zan"
+      ],
+      "journal": "Medical engineering & physics",
+      "publication_date": "2026-12-16",
+      "pmid": "43198098",
+      "doi": "10.1088/1873-4030/aecf83",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198098/",
+      "abstract": "We evaluated whether temporal variation in plantar force spectral entropy could distinguish each of three patient groups from healthy controls in separate binary comparisons. We analyzed bilateral vertical ground reaction force recordings from 64 participants in the PhysioNet GaitNDD database, including 13 with amyotrophic lateral sclerosis (ALS), 20 with Huntington's disease (HD), 15 with Parkinson's disease (PD) and 16 healthy controls. We extracted 16 spectral entropy descriptors from four subbands of the maximal overlap discrete wavelet transform. Within each outer leave-one-subject-out fold, inner subject-wise validation selected the neighborhood component analysis regularization parameter and the number of descriptors. We averaged linear support vector machine scores across segments to classify each held-out participant. The median numbers of descriptors retained per outer fold were two for ALS, three for HD and two for PD. Accuracy was 93.1% for ALS (27/29, 95% confidence interval [CI] 78.0-98.1%), 91.7% for HD (33/36, 95% CI 78.2-97.1%) and 90.3% for PD (28/31, 95% CI 75.1-96.7%). The corresponding areas under the receiver operating characteristic curve (AUCs) were 0.942 (95% CI 0.813-1.000), 0.975 (95% CI 0.909-1.000) and 0.967 (95% CI 0.888-1.000). In every fold that retained the within-segment standard deviation of spectral entropy in the 1.56-3.13 Hz subband, higher values of this descriptor increased the score for the patient class, holding the other descriptors constant. For HD, the entropy model achieved a higher AUC than both the stride-timing model and the model based on age, sex and gait speed. For PD, only the stride-timing comparison favored the entropy model. For ALS, both paired AUC differences were inconclusive. These findings support independent evaluation of plantar force spectral entropy, particularly in HD.",
+      "mesh_terms": [],
+      "keywords": [
+        "Gait analysis",
+        "Interpretable machine learning",
+        "MODWT",
+        "Neurodegenerative diseases",
+        "Spectral entropy",
+        "Subject-level classification"
+      ],
+      "collected_at": "2026-12-17T06:24:52Z",
+      "first_seen_at": "2026-12-17T06:24:52Z",
+      "last_seen_at": "2026-12-17T06:24:52Z"
+    },
+    {
       "id": "43191359",
       "event_key": "pubmed:43191359",
       "source_id": "pubmed",
@@ -75,7 +218,7 @@
       "keywords": [],
       "collected_at": "2026-12-16T11:52:48Z",
       "first_seen_at": "2026-12-16T11:52:48Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43190489",
@@ -109,7 +252,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43146390",
@@ -237,7 +380,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43187875",
@@ -269,7 +412,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43186989",
@@ -299,7 +442,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43186979",
@@ -330,7 +473,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43186733",
@@ -355,7 +498,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43186638",
@@ -378,7 +521,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43185958",
@@ -422,7 +565,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43183117",
@@ -453,7 +596,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43181567",
@@ -490,7 +633,7 @@
       "keywords": [],
       "collected_at": "2026-12-14T14:44:42Z",
       "first_seen_at": "2026-12-14T14:44:42Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43189719",
@@ -524,7 +667,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43180131",
@@ -1026,6 +1169,40 @@
       "collected_at": "2026-12-10T14:45:50Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
       "last_seen_at": "2026-12-12T14:59:57Z"
+    },
+    {
+      "id": "43198291",
+      "event_key": "pubmed:43198291",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Patient-device asynchrony during mechanical insufflation and exsufflation: impact of individualized titration guided by pressure-flow curves.",
+      "authors": [
+        "Stephany Ivonne Briones Alvarado",
+        "Daniel López Padilla",
+        "Soledad López Martín",
+        "Elena Ojeda Castilleja",
+        "Alicia Cerezo Lajas",
+        "Teresa Gómez García",
+        "Luis Puente Maestu",
+        "Javier De Miguel Diéz"
+      ],
+      "journal": "Respiratory medicine and research",
+      "publication_date": "2026-12-08",
+      "pmid": "43198291",
+      "doi": "10.1016/j.resmer.2026.101342",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43198291/",
+      "abstract": "BACKGROUND: Mechanical insufflation-exsufflation (MI-E) constitutes a cornerstone strategy for the management of ineffective cough in patients with amyotrophic lateral sclerosis (ALS). However, parameter titration is typically performed using standardized protocols, often overlooking patient-device synchrony. We hypothesized that an individualized titration strategy would reduce asynchronies and improve cough peak flow (CPF).\n\nMETHODS: A prospective subanalysis of the AMTOS study utilizing a single-center, randomized, parallel-group, repeated-measures design. The study included 15 patients with ALS and a baseline CPF < 270 L/min, who were assigned to either conventional or personalized titration. The objectives were to compare the frequency of asynchronies, titration parameters, and longitudinal changes in CPF between both cohorts.\n\nRESULTS: While 100% of the patients in the conventional titration group exhibited asynchronies throughout the entire follow-up period (time span from the initial visit through the 3-month, 6-month, and 9-month visits), these events progressively decreased across successive control visits in the personalized titration group. The mean increase in CPF was superior with personalized titration and was independently associated with a further enhancement in CPF. Individual maneuvers performed in the absence of asynchrony achieved the greatest CPF gains, whereas short insufflation and short exsufflation asynchronies were associated with progressively diminished physiological responses.\n\nCONCLUSIONS: Individualized titration of MI-E guided by curve analysis reduces patient-device asynchrony and significantly improves CPF in patients with ALS. These results suggest that synchrony may be a physiological determinant of MI-E efficacy and a potential target during the titration process.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Cough peak flow",
+        "Mechanical insufflation-exsufflation",
+        "Patient-device synchrony"
+      ],
+      "collected_at": "2026-12-17T06:24:52Z",
+      "first_seen_at": "2026-12-17T06:24:52Z",
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43155762",
@@ -2461,7 +2638,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43185620",
@@ -2505,7 +2682,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43185601",
@@ -2540,7 +2717,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43185490",
@@ -2573,7 +2750,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43185415",
@@ -2602,7 +2779,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43185280",
@@ -2630,7 +2807,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43185026",
@@ -2663,7 +2840,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43184498",
@@ -2691,7 +2868,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43184486",
@@ -2719,7 +2896,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43184461",
@@ -2741,7 +2918,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43184371",
@@ -2776,7 +2953,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43184287",
@@ -2814,7 +2991,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43184232",
@@ -2867,7 +3044,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43184217",
@@ -2891,7 +3068,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43184162",
@@ -2925,7 +3102,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43183896",
@@ -2958,7 +3135,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43183759",
@@ -2988,7 +3165,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43183566",
@@ -3019,7 +3196,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43183296",
@@ -3043,7 +3220,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43176300",
@@ -4499,7 +4676,7 @@
       ],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43176283",
@@ -6024,7 +6201,7 @@
       "keywords": [],
       "collected_at": "2026-12-15T19:46:09Z",
       "first_seen_at": "2026-12-15T19:46:09Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43176698",
@@ -9996,7 +10173,7 @@
       ],
       "collected_at": "2026-12-16T11:52:48Z",
       "first_seen_at": "2026-12-16T11:52:48Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43090395",
@@ -22636,7 +22813,7 @@
       ],
       "collected_at": "2026-12-16T11:52:48Z",
       "first_seen_at": "2026-12-16T11:52:48Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "42800647",
@@ -22862,7 +23039,7 @@
       ],
       "collected_at": "2026-12-16T11:52:48Z",
       "first_seen_at": "2026-12-16T11:52:48Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "43194094",
@@ -22893,7 +23070,7 @@
       ],
       "collected_at": "2026-12-16T11:52:48Z",
       "first_seen_at": "2026-12-16T11:52:48Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "42883851",
@@ -24221,7 +24398,7 @@
       ],
       "collected_at": "2026-12-14T14:44:42Z",
       "first_seen_at": "2026-12-14T14:44:42Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "42851615",
@@ -28359,7 +28536,7 @@
       "keywords": [],
       "collected_at": "2026-12-16T11:52:48Z",
       "first_seen_at": "2026-12-16T11:52:48Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "42922691",
@@ -29532,7 +29709,7 @@
       ],
       "collected_at": "2026-12-16T11:52:48Z",
       "first_seen_at": "2026-12-16T11:52:48Z",
-      "last_seen_at": "2026-12-16T11:52:48Z"
+      "last_seen_at": "2026-12-17T06:24:52Z"
     },
     {
       "id": "42811035",
