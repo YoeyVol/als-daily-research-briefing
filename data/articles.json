@@ -1,10 +1,11 @@
 {
-  "updated_at": "2026-12-19T05:37:50Z",
+  "updated_at": "2026-12-20T05:31:01Z",
   "new_keys": [
-    "pubmed:43207675",
-    "pubmed:43206469",
-    "pubmed:43206476",
-    "pubmed:43207008"
+    "pubmed:43213193",
+    "pubmed:43213096",
+    "pubmed:43212957",
+    "pubmed:43212933",
+    "pubmed:43212513"
   ],
   "items": [
     {
@@ -106,7 +107,7 @@
       ],
       "collected_at": "2026-12-18T05:46:59Z",
       "first_seen_at": "2026-12-18T05:46:59Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "43199574",
@@ -165,7 +166,7 @@
       "keywords": [],
       "collected_at": "2026-12-18T05:46:59Z",
       "first_seen_at": "2026-12-18T05:46:59Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "43199567",
@@ -200,7 +201,7 @@
       "keywords": [],
       "collected_at": "2026-12-18T05:46:59Z",
       "first_seen_at": "2026-12-18T05:46:59Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "43199302",
@@ -865,7 +866,7 @@
       ],
       "collected_at": "2026-12-18T05:46:59Z",
       "first_seen_at": "2026-12-18T05:46:59Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "43180131",
@@ -2192,7 +2193,7 @@
       ],
       "collected_at": "2026-12-19T05:37:50Z",
       "first_seen_at": "2026-12-19T05:37:50Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "43176402",
@@ -2842,6 +2843,115 @@
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
       "last_seen_at": "2026-12-05T08:15:39Z"
+    },
+    {
+      "id": "43213193",
+      "event_key": "pubmed:43213193",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Abstract Supplement: Drug Development.",
+      "authors": [
+        "Marcia Taylor",
+        "Sahana Bhima Rao",
+        "Aditi Kanwar",
+        "Kunal Keskar",
+        "Xiaojing Liu",
+        "Lucia Lopez-Vasquez",
+        "Luzhe Pan",
+        "Nikki Nguyen",
+        "Joy Oresajo",
+        "Jagadeesh Prasad Pasangulapati",
+        "Gabby Reyes",
+        "Seung-Pil Yang",
+        "Carlos Zepeda",
+        "Mark A Reed",
+        "Donald Weaver",
+        "Christopher Barden"
+      ],
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publication_date": "2026-12-01",
+      "pmid": "43213193",
+      "doi": "10.1002/alz71969_010298",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213193/",
+      "abstract": "BACKGROUND: The essential protein TAR DNA-binding protein 43 (TDP-43) is a transcription repressor normally located in the nucleus can lose its endogenous function when aberrantly aggregated in the cytoplasm. These non-reversible aggregates mediated through a disordered C-terminal domain are present in ALS/NMD, FTD, and LATE. In silico modelling of a proposed pathogenic conformation found transiently in a fraction of the TDP-43 population permits design of small molecules capable of interacting with the identified target. Characterization of alterations to TDP-43 and its truncated forms (TDP-35, TDP-25) by candidate small molecules will be described using different assays looking at read-outs with respect to loss of function (LOF), gain of function (GOF), or both.\n\nMETHODS: Multiple screening methods will be described that permit testing of multiple small molecule candidates and concentration dependent results. Methods examine homotypic protein-protein interactions of TDP constructs from dimer to small, soluble oligomers. Readouts include colorimetric, luminescent, and fluorescent methods of detection.\n\nRESULTS: A curated library of small molecules was developed for testing. These molecules are Lipinski compliant to enrich for candidates that are brain penetrant with good DMPK properties. Concentration dependent results are provided for compounds that are inactive, moderately active, and highly active in the multiple assays. Results are controlled to ensure read-outs are independent of the compound alone (eg autofluorescence of a compound).\n\nCONCLUSION: Multiple screening methods were used to classify small molecules designed to prevent TDP-43 irreversible aggregation. Compounds were able to rescue the loss of cryptic splicing function, maintain stress granule formation, and prevent irreversible cytoplasmic aggregation. These candidates will be tested further as potential therapeutics for TDP-43 proteinopathies.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-20T05:31:01Z",
+      "first_seen_at": "2026-12-20T05:31:01Z",
+      "last_seen_at": "2026-12-20T05:31:01Z"
+    },
+    {
+      "id": "43213096",
+      "event_key": "pubmed:43213096",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Abstract Supplement: Drug Development.",
+      "authors": [
+        "Li Gan"
+      ],
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publication_date": "2026-12-01",
+      "pmid": "43213096",
+      "doi": "10.1002/alz71969_002629",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43213096/",
+      "abstract": "BACKGROUND: Neurodegenerative diseases such as tauopathies and amyotrophic lateral sclerosis ALS are characterized by progressive neuronal dysfunction driven by pathological protein accumulation and maladaptive innate immune responses. Rare human genetic variants can confer remarkable resilience to neurodegeneration, offering critical insight into disease modifying mechanisms. The Christchurch mutation R136S in APOE3 is associated with preserved cognition and reduced tau pathology despite high amyloid burden, while ALS is marked by TDP 43 mislocalization and RNA mis splicing that drive neuronal loss. How innate immune pathways integrate these distinct proteinopathies and whether they can be therapeutically leveraged to promote resilience remain unresolved.\n\nMETHODS: To define shared immune mechanisms of neurodegeneration and resilience, we employed complementary humanized and in vivo models of tauopathy and ALS. Human APOE3 or APOE3S S alleles were introduced into tauopathy mice, and disease outcomes were assessed across synaptic integrity, myelination, electrophysiological network activity, and glial immune signaling. In parallel, cGAS activation was examined in ALS patient tissue, human iPSC derived microglia motor neuron co cultures, and TDP 43 Q331K mice. Pharmacological cGAS inhibition was applied across models, followed by multi cell type transcriptomic analyses, pathological assessment, and functional readouts including cognition and motor performance.\n\nRESULTS: The APOE3S S Christchurch mutation conferred robust protection against tau induced synaptic loss, myelin degeneration, and network dysfunction, while markedly suppressing microglial interferon responses and cGAS STING pathway activation. Strikingly, pharmacological cGAS inhibition in APOE3 tauopathy mice phenocopied the resilient APOE3S S state, preserving synapses and inducing protective transcriptomic programs across neurons and glia. In ALS models, cGAS expression was elevated in activated microglia, and neuronal TDP 43 pathology triggered cGAS activation. cGAS inhibition reduced phosphorylated TDP 43, restored lysosomal and ph CONCLUSION: Together, these findings identify microglial cGAS signaling as a convergent, druggable driver of neurodegeneration across tau and TDP 43 proteinopathies. Therapeutic inhibition of cGAS restores innate immune balance, promotes neural resilience, and preserves circuit and behavioral function, establishing cGAS inhibition as a unifying and translational strategy to modify disease progression in multiple neurodegenerative disorders.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-20T05:31:01Z",
+      "first_seen_at": "2026-12-20T05:31:01Z",
+      "last_seen_at": "2026-12-20T05:31:01Z"
+    },
+    {
+      "id": "43212957",
+      "event_key": "pubmed:43212957",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Abstract Supplement: Drug Development.",
+      "authors": [
+        "Norihiro Yumoto"
+      ],
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publication_date": "2026-12-01",
+      "pmid": "43212957",
+      "doi": "10.1002/alz71969_008774",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212957/",
+      "abstract": "BACKGROUND: Efficiently delivering therapeutic oligonucleotides to neurons remains a primary challenge in neurodegeneration. While many technologies focus on increasing blood-brain barrier (BBB) permeability, they often lack cell-type specificity, leading to ubiquitous distribution and off-target risks. We present an alternative strategy that bypasses the BBB and blood-spinal cord barrier (BSCB) by utilizing the neuromuscular junction (NMJ) as a direct gateway. Our Neuron DDS (NDDS) platform utilizes Synaptotagmin 2 (SYT2) to selectively enter neurons via synaptic vesicle recycling, aiming to achieve high-efficiency uptake and effective intracellular concentrations within targeted neuronal populations.\n\nMETHODS: We evaluated the NDDS platform in murine models and non-human primates (NHP). Mice received systemic injections of NDDS conjugated to a gapmer antisense oligonucleotide (ASO) targeting Malat1. Successful nuclear delivery and endosomal escape were quantified via qPCR-based Malat1 knockdown. Biodistribution was assessed using immunofluorescence and autoradiography. We verified the translatability of this BBB-bypassing mechanism in NHP by monitoring NMJ uptake and subsequent retrograde transport to the central nervous system.\n\nRESULTS: In mice, the NDDS platform effectively delivered ASOs to spinal motor neurons and brainstem ChAT-positive neurons, circumventing the BBB. Significant Malat1 knockdown confirmed functional endosomal escape and nuclear localization. Notably, NDDS signals were detected in the hippocampus. Given that SYT2 is known to be expressed in specific neuronal populations such as Parvalbumin-positive (PV+) GABAergic interneurons, these results suggest that our platform potentially enables selective intervention in deep-brain areas. In NHP, NDDS demonstrated NMJ internalization and retrograde transport, mirroring rodent delivery profiles and demonstrating cross-species scalability.\n\nCONCLUSION: The SYT2-targeted NDDS platform addresses the fundamental delivery gap by bypassing the BBB to ensure payloads reach target neurons at effective concentrations. While currently validated for ALS, the observed hippocampal and deep-brain delivery demonstrates scalability to conditions like Alzheimer's disease. To further expand target neuronal populations and therapeutic versatility, we are exploring advanced engineering such as bispecific antibody designs and antibody grafting. This neuron-selective, BBB-bypassing strategy offers a novel avenue for precise intervention, potentially improving the therapeutic index of nucleic acid agents across the spectrum of neurodegeneration.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-20T05:31:01Z",
+      "first_seen_at": "2026-12-20T05:31:01Z",
+      "last_seen_at": "2026-12-20T05:31:01Z"
+    },
+    {
+      "id": "43212933",
+      "event_key": "pubmed:43212933",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Abstract Supplement: Drug Development.",
+      "authors": [
+        "Sharan Paul",
+        "Joseph Wilkerson",
+        "Wes Ercanbrack",
+        "Karla Figueroa",
+        "William Holland",
+        "Daniel Scoles",
+        "Stefan Pulst"
+      ],
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publication_date": "2026-12-01",
+      "pmid": "43212933",
+      "doi": "10.1002/alz71969_005598",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212933/",
+      "abstract": "BACKGROUND: 5xFAD mice express mutated amyloid precursor protein (APP) and presenilin-1 (PSEN1) and develop intraneuronal Aβ accumulation by 1.5 months, amyloid plaques and gliosis by 2 months, and cognitive deficits by 4-6 months, providing a robust platform for studying AD pathogenesis. Staufen-1 (STAU1), a dsRNA-binding protein (RBP) regulating mRNA transport, stability, translation, and stress granule formation, is overabundant in multiple neurodegenerative diseases1 and is central in a maladaptive feed-forward loop regulating autophagy, mRNA stability and stress granule formation.\n\nMETHODS: We assessed protein expressions of RBPs as well as autophagy, glial, and neuronal markers in the cortex and hippocampus of 5XFAD and wild-type (WT) mice at 6 and 24 weeks of age (n = 5/group) using semi-quantitative Western blot analysis.\n\nRESULTS: We report for the first time a significant overabundance of STAU1 in both brain regions of 5xFAD mice as early as 6 weeks, suggesting a novel role in AD pathology. STAU1 protein, but not mRNA levels, were elevated 2.3±0.4 fold in hippocampus and 2.2 ±0.3 fold in cortex compared with wildtype littermate controls (p < 0.0001). At 6 weeks, mTOR and P62 were elevated associated with increased glial fibrillary acidic protein (GFAP), TDP43 and pTauSer404 and maintained or further elevated at 24 weeks of age.\n\nCONCLUSION: Similar to TDP43 and C9ORF72-linked disease models, STAU1 is post-translationally overabundant in the CNS of 5xFAD mice and associated with impaired autophagy. This occurs early before significant plaque deposition and behavioral abnormalities are seen. We have targeted STAU1 and ataxin-2 (ATXN2) in other disease models using genetic interaction1, knockdown with ASOs and miRNAs and restored molecular and behavioral dysfunction2,3. Early dysregulation of STAU1 in 5xFAD mice suggests that targeting STAU1 may restore autophagic balance and mitigate AD progression, warranting further mechanistic and therapeutic studies. 1. Paul S et al: Staufen1 links RNA stress granules and autophagy in a model of neurodegeneration. Nat Comm (2018)2. Pulst SM, Scoles DR, Paul S: Effects of STAU1/staufen1 on autophagy in neurodegenerative diseases. Autophagy (2023)3. Scoles D et al: Targeting Staufen 1 with antisense oligonucleotides for treating ALS and SCA2. bioRxiv (2022) Funding: U01NS103883, R61/R33NS124965.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-20T05:31:01Z",
+      "first_seen_at": "2026-12-20T05:31:01Z",
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "43204263",
@@ -10200,7 +10310,7 @@
       ],
       "collected_at": "2026-12-18T05:46:59Z",
       "first_seen_at": "2026-12-18T05:46:59Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "43124613",
@@ -22994,7 +23104,7 @@
       ],
       "collected_at": "2026-12-18T05:46:59Z",
       "first_seen_at": "2026-12-18T05:46:59Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "42953823",
@@ -27472,6 +27582,39 @@
       ]
     },
     {
+      "id": "43212513",
+      "event_key": "pubmed:43212513",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Mortality trends and geographic disparities in motor neuron disease among US adults aged 25 years and older, 1999-2024: a serial cross-sectional study using CDC WONDER.",
+      "authors": [
+        "Rui Jiang",
+        "Qiaochu Zhu",
+        "Qianping Jiang",
+        "Tianci Zhao",
+        "Jing Zhou"
+      ],
+      "journal": "BMC public health",
+      "publication_date": "2026-09-12",
+      "pmid": "43212513",
+      "doi": "10.1186/s12889-026-29374-x",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43212513/",
+      "abstract": "OBJECTIVE: To examine long-term trends in mortality from motor neuron disease (MND) among adults aged 25 years and older in the United States from 1999 to 2024 using the CDC WONDER database, and to assess differences by demographic characteristics, geographic region, and urbanization level.\n\nMETHODS: This serial cross-sectional time-trend study used publicly available Underlying Cause of Death data from CDC WONDER. The analysis included deaths among adults aged 25 years and older for which ICD-10 code G12.2 was listed as the underlying cause of death. Outcomes included death counts, age-adjusted mortality rates (AAMRs) generated directly by CDC WONDER for the age-restricted population, crude mortality rates, and 95% confidence intervals. Joinpoint regression was used to estimate annual percentage changes (APCs) and average annual percentage changes (AAPCs). AAMRs were used for overall analyses and analyses stratified by sex, race/ethnicity, census region, state, and urbanization level, whereas age-specific crude mortality rates were used for age-group analyses. Urbanization analyses were restricted to 1999-2020.\n\nRESULTS: From 1999 to 2024, 170,570 MND deaths were recorded among US adults aged 25 years and older. Annual deaths increased from 5,121 to 7,551, representing a 47.45% increase, whereas the AAMR decreased from 2.87 to 2.58 per 100,000 population. The overall AAPC was - 0.50% (95% CI, -1.24 to 0.24), indicating no clear long-term increase in AAMR. Mortality burden was concentrated among adults aged 65 years and older, men, and non-Hispanic White individuals. The South had the largest number of deaths, whereas the Midwest had the highest AAMR. From 1999 to 2020, AAMRs were higher in nonmetropolitan than in metropolitan areas.\n\nCONCLUSIONS: From 1999 to 2024, MND deaths increased among US adults aged 25 years and older, but AAMRs did not increase correspondingly. The registered MND mortality burden varied by age, sex, race/ethnicity, geographic region, and urbanization level. These findings suggest that MND-related medical care, respiratory support, rehabilitation management, and public health service needs may continue to increase in the context of population aging; however, stratified and state-level findings should be interpreted as descriptive and exploratory.",
+      "mesh_terms": [],
+      "keywords": [
+        "Age-adjusted mortality rate",
+        "CDC WONDER",
+        "Joinpoint regression",
+        "Mortality",
+        "Motor neuron disease",
+        "Temporal trend"
+      ],
+      "collected_at": "2026-12-20T05:31:01Z",
+      "first_seen_at": "2026-12-20T05:31:01Z",
+      "last_seen_at": "2026-12-20T05:31:01Z"
+    },
+    {
       "id": "42730941",
       "event_key": "pubmed:42730941",
       "source_id": "pubmed",
@@ -27705,7 +27848,7 @@
       "keywords": [],
       "collected_at": "2026-12-19T05:37:50Z",
       "first_seen_at": "2026-12-19T05:37:50Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "43114285",
@@ -28250,7 +28393,7 @@
       "keywords": [],
       "collected_at": "2026-12-19T05:37:50Z",
       "first_seen_at": "2026-12-19T05:37:50Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "42866729",
@@ -29489,7 +29632,17 @@
       "doi": "10.1186/s13073-026-01744-5",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43207008/",
       "abstract": "BACKGROUND: A variety of common and rare genetic factors have been implicated in the development of amyotrophic lateral sclerosis (ALS), and the evidence is that a genetic component is present in most affected individuals. However, our current understanding of ALS genetics causally explains only a small proportion of sporadic cases which represent over 90% of all people with ALS. This limits the utility of genetic testing in screening, diagnosis and management to the 15-20% of people with ALS who carry a known pathogenic variant. Capsule Networks (CapsNets) are a deep learning method that has demonstrated strong performance in using genotyping data to predict individuals at risk for ALS. However, their use is constrained by a lack of generalised, flexible, and externally validated implementations across comprehensive datasets that account for the technical, biological, and clinical heterogeneity found in real-world disease scenarios.\n\nMETHODS: In this study, we build upon this method to address existing limitations using large-scale datasets from over 47,000 individuals from 13 countries, genotyped with nine different genotyping platforms. We developed a new model that is validated across diverse ALS populations, can handle discrepancies between genotyping technologies, and is applicable to individual external samples.\n\nRESULTS: Training on a large, multinational dataset substantially improved model performance across populations, achieving a mean accuracy of 81% in leave-half-out validation across 12 national cohorts (36,090 individuals). In an independently generated and quality-controlled test dataset comprising 3,948 individuals from five European countries, the model achieved an AUC of 0.79, outperforming conventional polygenic risk scores and other machine-learning approaches. In simulations of population screening reflecting the lifetime risk of ALS in the general population, the model achieved a positive predictive value comparable to published estimates for screening based on major ALS-causing mutations, such as FUS and C9orf72. Importantly, the framework enables individual external samples from different genotyping platforms to be analysed without retraining the model or jointly processing training and test data.\n\nCONCLUSIONS: Our results demonstrate that this flexible and externally validated method could support genetic risk stratification and, following further prospective clinical validation, future diagnostic support in sporadic ALS. Complementing current genetic testing approaches based on known ALS mutations, it has the potential to extend genetic risk assessment to all individuals, regardless of their family history or the presence of known ALS mutations.",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Amyotrophic Lateral Sclerosis",
+        "Humans",
+        "Deep Learning",
+        "Genomics",
+        "Risk Assessment",
+        "Genetic Predisposition to Disease",
+        "Genotype",
+        "Genetic Risk Score",
+        "Genetic Testing"
+      ],
       "keywords": [
         "Amyotrophic lateral sclerosis",
         "Capsule networks",
@@ -29502,7 +29655,7 @@
       ],
       "collected_at": "2026-12-19T05:37:50Z",
       "first_seen_at": "2026-12-19T05:37:50Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "42805693",

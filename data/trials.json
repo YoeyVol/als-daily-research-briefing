@@ -1,8 +1,6 @@
 {
-  "updated_at": "2026-12-19T05:37:50Z",
-  "new_keys": [
-    "clinicaltrials:NCT07017946:2026-12-18"
-  ],
+  "updated_at": "2026-12-20T05:31:01Z",
+  "new_keys": [],
   "items": [
     {
       "id": "NCT07017946",
@@ -26,7 +24,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07017946",
       "collected_at": "2026-12-19T05:37:50Z",
       "first_seen_at": "2026-12-19T05:37:50Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "NCT07989228",
@@ -50,7 +48,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07989228",
       "collected_at": "2026-12-18T05:47:00Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "NCT07987694",
@@ -74,7 +72,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07987694",
       "collected_at": "2026-12-18T05:47:00Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "NCT07983547",
@@ -99,7 +97,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07983547",
       "collected_at": "2026-12-18T05:47:00Z",
       "first_seen_at": "2026-12-10T14:45:50Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "NCT06803784",
@@ -123,7 +121,7 @@
       "url": "https://clinicaltrials.gov/study/NCT06803784",
       "collected_at": "2026-12-18T05:47:00Z",
       "first_seen_at": "2026-12-18T05:47:00Z",
-      "last_seen_at": "2026-12-19T05:37:50Z"
+      "last_seen_at": "2026-12-20T05:31:01Z"
     },
     {
       "id": "NCT07990801",
