@@ -1,11 +1,15 @@
 {
-  "updated_at": "2026-12-20T05:31:01Z",
+  "updated_at": "2026-12-21T06:04:40Z",
   "new_keys": [
-    "pubmed:43213193",
-    "pubmed:43213096",
-    "pubmed:43212957",
-    "pubmed:43212933",
-    "pubmed:43212513"
+    "pubmed:43217411",
+    "pubmed:43214514",
+    "pubmed:43217959",
+    "pubmed:43217596",
+    "pubmed:43216903",
+    "pubmed:43217889",
+    "pubmed:43216404",
+    "pubmed:43215770",
+    "pubmed:43215336"
   ],
   "items": [
     {
@@ -74,6 +78,143 @@
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
       "last_seen_at": "2026-12-14T14:44:42Z"
+    },
+    {
+      "id": "43217959",
+      "event_key": "pubmed:43217959",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "From dysbiosis to disease modification: Triangulating causal evidence for the gut microbiome in Alzheimer's disease, Parkinson's disease, and amyotrophic lateral sclerosis.",
+      "authors": [
+        "Qamar Abuhassan",
+        "Ghaleb Oriquat",
+        "Wafaa Mohammed Ali",
+        "Ruba Fuad Baamer",
+        "Jihad Ameen Muglan",
+        "Rasim M Salih",
+        "Ahmed Adnan Eiada",
+        "Adham Akhmedov"
+      ],
+      "journal": "Progress in neuro-psychopharmacology & biological psychiatry",
+      "publication_date": "2026-12-20",
+      "pmid": "43217959",
+      "doi": "10.1016/j.pnpbp.2026.112066",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217959/",
+      "abstract": "Although gut microbiome alterations are increasingly implicated in neurodegenerative disorders, distinguishing causal microbial contributions from downstream disease-associated changes remains a major challenge. This critical narrative review aims to evaluate the strength of causal evidence linking the gut microbiome to Parkinson's disease (PD), Alzheimer's disease (AD), and amyotrophic lateral sclerosis (ALS), while distinguishing potential disease drivers, context-dependent modifiers, and secondary correlates. Unlike reviews primarily organized around microbial associations or gut-brain signaling pathways, we apply a cross-disease evidence-triangulation framework encompassing eight domains: reproducible association, temporal precedence, mechanistic specificity, experimental transfer, rescue or reversibility, human genetic inference, biological target engagement, and randomized neurological outcomes. Particular emphasis is placed on identifying discordance between experimental findings, human observational evidence, and clinical intervention results. PD demonstrates the most extensive convergence of evidence, including prodromal microbial alterations, experimental modulation of α-synuclein-related phenotypes, and defined microbial effects on levodopa metabolism; however, clinical intervention outcomes remain inconsistent. In AD, reproducible microbial and metabolic associations are supported by mechanistic plausibility, but temporal and interventional evidence remains insufficient to establish disease modification. ALS presents compelling preclinical microbial-metabolic mechanisms despite limited human evidence and no demonstrated functional benefit in a randomized trial of fecal microbiota transplantation. Collectively, these findings support a disease- and stage-dependent modifier model rather than a universal microbiome-driven origin of neurodegeneration. Future investigations should integrate longitudinal functional multi-omics, mechanistically informed patient stratification, and trials that connect microbial target engagement to sustained neurological benefit.",
+      "mesh_terms": [],
+      "keywords": [
+        "Causal inference",
+        "Gut microbiome",
+        "Microbiota–gut–brain axis",
+        "Neurodegeneration"
+      ],
+      "collected_at": "2026-12-21T06:04:39Z",
+      "first_seen_at": "2026-12-21T06:04:39Z",
+      "last_seen_at": "2026-12-21T06:04:39Z"
+    },
+    {
+      "id": "43217596",
+      "event_key": "pubmed:43217596",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Perceptions and sentiments toward dietary patterns, supplement use, and feeding adaptations among users of the Amyotrophic Lateral Sclerosis subreddit: a mixed-methods study.",
+      "authors": [
+        "Hamid Abbasi",
+        "Niloofar Taheri",
+        "Shoroog M Allogmanny",
+        "Hoda Zahedi",
+        "Parisa Taheri Tanjani",
+        "Saeid Doaei"
+      ],
+      "journal": "Neurodegenerative disease management",
+      "publication_date": "2026-12-20",
+      "pmid": "43217596",
+      "doi": "10.1080/17582024.2026.2775901",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217596/",
+      "abstract": "AIM: Nutritional management remains underaddressed in amyotrophic lateral sclerosis (ALS) care despite evidence linking malnutrition to poorer disease outcomes. This study examines the perceptions and emotions toward dietary patterns, supplement use, and feeding adaptations among users of the r/ALS subreddit.\n\nMATERIALS AND METHODS: This mixed-methods study analyzed 85 English-language comments of 60 users from the r/ALS subreddit through September 2025. Quantitative sentiment analysis employed four lexicons, while reflexive thematic analysis generated themes through crystallization sessions. RStudio (v2025.05.0) along with R (v4.3.3) was used.\n\nRESULTS: Sentiment analysis indicated predominantly positive attitudes toward nutritional interventions for ALS, with the most frequent scores falling between 0.1 and 0.15. Five key themes were generated, including frustration with clinical dismissal of dietary concerns, widespread experimentation with ketogenic, plant-based, and personalized diets, supplement use ranging from cannabis-derived products with some clinical evidence to a variety of unproven compounds, progressive adoption of dysphagia-friendly strategies and eventual tube feeding, and reliance on peer support to navigate nutritional transitions and quality of life trade-offs. Users living with ALS and their caregivers consistently prioritized palatable whole foods over supplements.\n\nCONCLUSIONS: Users of the r/ALS subreddit demonstrate proactive nutritional self-management exceeding current evidence. Future research should develop patient-centered interventions and ethical frameworks for online community engagement.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Reddit",
+        "diet",
+        "self-management",
+        "supplement"
+      ],
+      "collected_at": "2026-12-21T06:04:39Z",
+      "first_seen_at": "2026-12-21T06:04:39Z",
+      "last_seen_at": "2026-12-21T06:04:39Z"
+    },
+    {
+      "id": "43216903",
+      "event_key": "pubmed:43216903",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Mutant FUS increases m6A levels through ALKBH5 repression, and their normalization alleviates ALS pathology in vivo.",
+      "authors": [
+        "Gaia Di Timoteo",
+        "Adriano Setti",
+        "Francesca Margarita",
+        "Angelo D'Angelo",
+        "Andrea Giuliani",
+        "Martina C Biagi",
+        "Michela Di Salvio",
+        "Tiziana Santini",
+        "Raffaele Garraffo",
+        "Gianluca Cestra",
+        "Irene Bozzoni"
+      ],
+      "journal": "EMBO reports",
+      "publication_date": "2026-12-19",
+      "pmid": "43216903",
+      "doi": "10.1038/s44319-026-01056-0",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216903/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a neurodegenerative disease characterized by progressive motor neuron loss. Alterations in stress granule (SG) dynamics are observed in ALS models involving the RNA-binding proteins FUS and reflect mutant FUS toxicity. We previously showed that m6A levels are elevated in FUS-associated ALS cellular models and that METTL3 inhibition restores physiological m⁶A levels and rescues aberrant SG phenotypes. We now extend these findings in vivo, showing that partial reduction of Drosophila Mettl3 ameliorates locomotor deficits and neuromuscular junction abnormalities in flies expressing human FUSP525L. In human cellular models, we identify reduced expression of the m⁶A eraser ALKBH5 as a contributor to m⁶A accumulation. Our data support a model in which cytoplasmic mutant FUS binds the ALKBH5 transcript and impairs ALKBH5 protein production, altering m6A homeostasis. We further show that ALKBH5 downregulation contributes to RNA and protein alterations in FUS-associated ALS and identify ALKBH5-responsive targets, including ACSL3, that contribute to abnormal SG phenotypes.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-21T06:04:39Z",
+      "first_seen_at": "2026-12-21T06:04:39Z",
+      "last_seen_at": "2026-12-21T06:04:39Z"
+    },
+    {
+      "id": "43217889",
+      "event_key": "pubmed:43217889",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Long-term outcomes of ultra-high-dose methylcobalamin in amyotrophic lateral sclerosis by disease duration: An exploratory post-hoc integrated analysis of a randomized phase 2/3 trial and open-label extension.",
+      "authors": [
+        "Yuishin Izumi",
+        "Yuki Kogo",
+        "Takayuki Ishida",
+        "Taisei Tsuruda",
+        "Takao Takase",
+        "Tamotsu Ueda",
+        "Takaya Maeda",
+        "Tomoo Ogawa",
+        "Ryosuke Oki",
+        "Ryuji Kaji"
+      ],
+      "journal": "Journal of the neurological sciences",
+      "publication_date": "2026-12-18",
+      "pmid": "43217889",
+      "doi": "10.1016/j.jns.2026.126285",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217889/",
+      "abstract": "BACKGROUND: Ultra-high-dose methylcobalamin has shown short-term efficacy in early amyotrophic lateral sclerosis (ALS). However, its long-term impact and the influence of disease duration on treatment response remain unclear. We explored the relationship between disease duration and long-term outcomes associated with ultra-high-dose methylcobalamin.\n\nMETHODS: This was an exploratory post-hoc integrated analysis of data from a 182-week randomized, double-blind (DB), placebo-controlled phase 2/3 trial and its open-label extension (OLE). In total, 373 patients with disease duration ≤3 years were randomized to receive placebo (PBO) or methylcobalamin (25 mg [MBL25] or 50 mg [MBL50], intramuscularly twice weekly) during the DB period; those entering the OLE received MBL50. The event, defined as death or full ventilation support, Revised ALS Functional Rating Scale (ALSFRS-R), and ALS Milano-Torino stage (ALS-MITOS), were evaluated. Event hazard ratios (HRs) through Week 254 were estimated across cumulative, nested disease-duration thresholds defined at 1-month intervals.\n\nRESULTS: No significant differences were observed in the overall population. Event HRs were < 1, with nominal significance observed up to 14 months (MBL50-initiated group [MBL50-50] vs. PBO-initiated group [PBO-MBL50]: HR 0.55 [95% confidence interval (CI) 0.32, 0.92], p < 0.05). Among patients with disease duration ≤14 months, the decline in ALSFRS-R score was smaller with MBL50-50 vs. PBO-MBL50 at DB Week 182 (least squares mean difference [95% CI]: 10.35 [4.46, 16.23], p < 0.001), and progression to ALS-MITOS stage 2 was delayed in MBL50-50 (HR [95% CI]: 0.66 [0.43, 1.03]).\n\nCONCLUSIONS: Early ultra-high-dose methylcobalamin initiation was associated with longer time to event and more favorable functional outcomes.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Clinical trials",
+        "Disease progression",
+        "Event-free survival",
+        "Methylcobalamin",
+        "Vitamin B12"
+      ],
+      "collected_at": "2026-12-21T06:04:39Z",
+      "first_seen_at": "2026-12-21T06:04:39Z",
+      "last_seen_at": "2026-12-21T06:04:39Z"
     },
     {
       "id": "43205769",
@@ -1713,6 +1854,37 @@
       "last_seen_at": "2026-12-11T15:36:46Z"
     },
     {
+      "id": "43214514",
+      "event_key": "pubmed:43214514",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "β-methylamino-l-alanine (BMAA) induces a pre-senescent state in human neurons that is attenuated by Withanone.",
+      "authors": [
+        "Kazumi Hirano",
+        "Myat Nyein Khine",
+        "Mitsuki Tsuno",
+        "Renu Wadhwa",
+        "Kenji Tsuchiya"
+      ],
+      "journal": "Biochemistry and biophysics reports",
+      "publication_date": "2026-12-07",
+      "pmid": "43214514",
+      "doi": "10.1016/j.bbrep.2026.102925",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43214514/",
+      "abstract": "β-Methylamino-l-alanine (BMAA) is a non-proteinogenic amino acid produced by various cyanobacteria and diatoms and has been widely detected in aquatic food webs. Chronic exposure to BMAA has been implicated in the etiology of neurodegenerative diseases such as Alzheimer's disease (AD) and amyotrophic lateral sclerosis (ALS). Although BMAA-induced neurotoxicity has been widely reported, the biological effects at low concentrations remain insufficiently understood. In the present study, low concentrations of BMAA (10-1000 nM) did not affect the proliferation or survival of human neurons and neural stem cells. Meanwhile, we demonstrate that neurons exposed to low concentrations of BMAA exhibit nuclear accumulation of γH2A.X and increased H3K9me2 levels, consistent with heterochromatin formation, without activation of canonical senescence-associated responses as marked by unchanged levels of SA-β-Gal, senescence-associated secretory phenotype (SASP) factors, and Lamin B1. These findings suggest initiation of genomic stress by BMAA rather than a fully established cellular senescence phenotype. Similar nuclear accumulation of γH2A.X was also observed in human cerebral organoids following prolonged BMAA exposure. Interestingly, BMAA induced the expression of amyloid precursor protein (APP), suggesting that BMAA may elevate the risk of AD. Furthermore, 2.5 μM Withanone, a bioactive withanolide from Ashwagandha (Withania somnifera) with established anti-stress activities, significantly attenuated BMAA-induced DNA damage. Taken together, our results reveal that sub-toxic concentrations of BMAA subtly disrupt neuronal homeostasis and promote a stress-associated \"pre-senescent\" state. This early cellular response may represent a previously underappreciated mechanism by which chronic low-level BMAA exposure contributes to the initiation or progression of neurodegenerative processes.",
+      "mesh_terms": [],
+      "keywords": [
+        "BMAA (β-methylamino-l-alanine)",
+        "Human neuron",
+        "Neurodegenerative disease",
+        "Pre-senescent state"
+      ],
+      "collected_at": "2026-12-21T06:04:39Z",
+      "first_seen_at": "2026-12-21T06:04:39Z",
+      "last_seen_at": "2026-12-21T06:04:39Z"
+    },
+    {
       "id": "43161680",
       "event_key": "pubmed:43161680",
       "source_id": "pubmed",
@@ -1811,6 +1983,36 @@
       "collected_at": "2026-12-08T11:09:34Z",
       "first_seen_at": "2026-12-08T11:09:34Z",
       "last_seen_at": "2026-12-10T14:45:50Z"
+    },
+    {
+      "id": "43217411",
+      "event_key": "pubmed:43217411",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "A protocol for stimulus presentation and EEG recording in an auditory ERP-based brain-computer interface using OpenBCI Cyton.",
+      "authors": [
+        "Mikito Ogino"
+      ],
+      "journal": "MethodsX",
+      "publication_date": "2026-12-05",
+      "pmid": "43217411",
+      "doi": "10.1016/j.mex.2026.104285",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43217411/",
+      "abstract": "Event-related potential (ERP) brain-computer interfaces (BCIs) give people with amyotrophic lateral sclerosis (ALS) a way to communicate, and low-cost electroencephalogram (EEG) devices can broaden access to them. Whether such a device works as an ERP-based BCI depends not only on the device itself but also on how the equipment and software around it are set up and used, and these settings are rarely reported. We describe the stimulus and recording chains of a low-cost auditory ERP-based BCI built on an OpenBCI Cyton board: audio, USB and radio settings, physical assembly, electrode application and impedance criteria, and deployment on three computing platforms. Each step states what to do and how to confirm from the recording itself that it worked, and the settings are collected in a checklist. Two healthy participants used the system in the laboratory and two participants with ALS used it at the bedside, over 516 trials and 20,640 presentations. Every participant showed the ERP components of the auditory oddball, and a classifier selected the attended tone above chance in all four. Stimulus intervals were within one 4 ms sampling period in 89-99% of presentations and the sampling rate within 250 ± 1 Hz in every trial.Specifies how the equipment and software around an OpenBCI Cyton board are set up for an auditory ERP-based BCI.Validated in two healthy participants and two patients with ALS over 21 sessions: every participant showed the auditory ERP and the classifier selected the attended tone above chance.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Brain–computer interface",
+        "Electroencephalography",
+        "Event-related potentials",
+        "OpenBCI",
+        "Stimulus and recording chain protocol for a low-cost auditory ERP-based BCI on the OpenBCI Cyton board",
+        "Stimulus timing"
+      ],
+      "collected_at": "2026-12-21T06:04:39Z",
+      "first_seen_at": "2026-12-21T06:04:39Z",
+      "last_seen_at": "2026-12-21T06:04:39Z"
     },
     {
       "id": "43143615",
@@ -1936,6 +2138,42 @@
       "collected_at": "2026-12-06T08:00:14Z",
       "first_seen_at": "2026-12-06T08:00:14Z",
       "last_seen_at": "2026-12-09T11:52:37Z"
+    },
+    {
+      "id": "43216404",
+      "event_key": "pubmed:43216404",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "TAK1-RIPK1 signaling at the crossroads of inflammation, regulated cell death and tissue regeneration.",
+      "authors": [
+        "Karthika Padmavathy",
+        "Ashwini Raja",
+        "Pavithira Sekar",
+        "Preethi Selvaraj",
+        "Lavanya Ragavanandam",
+        "Madhan Jeyaraman"
+      ],
+      "journal": "Pathology, research and practice",
+      "publication_date": "2026-12-04",
+      "pmid": "43216404",
+      "doi": "10.1016/j.prp.2026.156775",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43216404/",
+      "abstract": "Transforming growth factor-β-activated kinase 1 (TAK1, MAP3K7) and receptor-interacting protein kinase 1 (RIPK1) sit at the same node of tumour necrosis factor (TNF) and innate immune signalling, yet they pull in opposite directions. TAK1 is recruited to ubiquitinated RIPK1 within the TNF receptor 1 signalling complex, where it drives NF-κB and MAPK-dependent survival transcription and, through IKK, phosphorylates RIPK1 to keep its kinase activity switched off. When TAK1 is lost, inhibited by drugs, or sabotaged by bacterial effectors, that restraint fails: RIPK1 autophosphorylates at Ser161 and then Ser166, leaves the receptor complex, and nucleates complex IIb, driving RIPK1 kinase-dependent apoptosis, RIPK3-MLKL necroptosis, or caspase-8-dependent gasdermin D cleavage and pyroptosis, depending on the cellular context. These transitions are resolved on three distinct timescales - ubiquitin scaffold assembly within seconds, phospho-checkpoint writing within minutes, and NF-κB-dependent transcriptional buffering over hours - and the death threshold differs by an order of magnitude between epithelial, endothelial, myeloid and stem cell compartments. The same axis is not simply destructive. Sublethal RIPK1 signalling, necroptotic release of damage-associated molecular patterns, and TAK1-dependent NF-κB output shape the proliferative and immune programmes that drive epithelial restitution, liver regeneration and muscle stem cell renewal, so that both excessive and insufficient pathway activity impair repair. This narrative review synthesises evidence from mouse genetics, structural and phosphoproteomic studies, human monogenic disease and clinical trials of RIPK1 and TAK1 inhibitors. We frame the axis as a phosphorylation-dependent rheostat rather than a binary switch, map the checkpoints that set its position together with their cell-type-specific thresholds and their hierarchy relative to upstream receptors, and summarise why early clinical results with RIPK1 inhibitors in amyotrophic lateral sclerosis and ulcerative colitis have been disappointing while opportunities in acute injury and oncology remain open. We propose context-stratified targeting, biomarker-guided dosing and repair-aware endpoints as priorities for translation.",
+      "mesh_terms": [],
+      "keywords": [
+        "Inflammatory disease",
+        "Necroptosis",
+        "PANoptosis",
+        "RIPK1",
+        "Regulated cell death",
+        "TAK1 (MAP3K7)",
+        "TNF signalling",
+        "Tissue regeneration"
+      ],
+      "collected_at": "2026-12-21T06:04:39Z",
+      "first_seen_at": "2026-12-21T06:04:39Z",
+      "last_seen_at": "2026-12-21T06:04:39Z"
     },
     {
       "id": "43140270",
@@ -2193,7 +2431,7 @@
       ],
       "collected_at": "2026-12-19T05:37:50Z",
       "first_seen_at": "2026-12-19T05:37:50Z",
-      "last_seen_at": "2026-12-20T05:31:01Z"
+      "last_seen_at": "2026-12-21T06:04:39Z"
     },
     {
       "id": "43176402",
@@ -2845,6 +3083,67 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43215770",
+      "event_key": "pubmed:43215770",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Abstract Supplement: Public Health.",
+      "authors": [
+        "Abdul Rehman Nasir",
+        "Bryce Bowler",
+        "Chetan Ahire",
+        "Rachel Dolan",
+        "Claire Delpirou Nouh"
+      ],
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publication_date": "2026-12-01",
+      "pmid": "43215770",
+      "doi": "10.1002/alz71970_009485",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215770/",
+      "abstract": "BACKGROUND: The contribution of thyroid dysregulation to neurodegenerative diseases and abnormal aging remains insufficiently understood. Thyroid hormones are essential for neuronal development, maturation, and homeostasis, and they regulate numerous proteins involved in apoptotic pathways. Hormonal imbalance may lead to oxidative stress, mitochondrial dysfunction, and microglial disturbances that can shift immune responses toward a pro‑inflammatory M1 phenotype. Emerging evidence suggests that low thyroid hormone levels may play a significant role in neurodegeneration, particularly in Alzheimer's disease (AD), by impairing reactive oxygen species (ROS) clearance, increasing amyloid‑β accumulation, promoting tau phosphorylation, and enhancing hippocampal vulnerability to apoptosis. These mechanisms may also contribute to neuroinflammation and broader neurodegenerative processes. Given the complexity of these pathways and potential synergistic or additive effects from other biological factors, improved understanding could inform prevention strategies, clinical trial design, and therapeutic target development.\n\nMETHODS: We conducted a 5‑year retrospective analysis using electronic medical record data to evaluate the prevalence of thyroid dysfunction across major neurodegenerative diseases and vascular dementia.\n\nRESULTS: Among 5,788 patients diagnosed with a neurodegenerative condition or vascular dementia, hypothyroidism was most frequently associated with AD and vascular dementia. Intermediate prevalence was observed in frontotemporal dementia, Parkinson's disease, and amyotrophic lateral sclerosis. Hypothyroidism was rare in Huntington's disease, though the sample size was limited. Across all diagnostic groups, hypothyroidism occurred more frequently in women, with the highest proportions in vascular dementia and AD. Hyperthyroidism was uncommon in all cohorts, including AD.\n\nCONCLUSION: Thyroid dysregulation becomes more common with age, and even mild hypothyroidism may disrupt cerebrovascular and neurovascular function while altering microglial immune responses. The higher prevalence of thyroid disease in women may contribute to observed sex differences in neurodegenerative disease risk, particularly in AD. Further studies are needed to elucidate the mechanistic links between thyroid-related vascular dysfunction and neurodegeneration and to determine whether addressing thyroid abnormalities may provide opportunities for prevention or early intervention.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-21T06:04:39Z",
+      "first_seen_at": "2026-12-21T06:04:39Z",
+      "last_seen_at": "2026-12-21T06:04:39Z"
+    },
+    {
+      "id": "43215336",
+      "event_key": "pubmed:43215336",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Abstract Supplement: Public Health.",
+      "authors": [
+        "Charlotte B Luster",
+        "Bobak Abdolmohammadi",
+        "Michael J Mastrodicasa",
+        "Brenna Finegan",
+        "Christopher J Nowinski",
+        "Evan D Feigel",
+        "Adam J White",
+        "Eric J Connors",
+        "Craig Rovito",
+        "Ross D Zafonte",
+        "Michael L Alosco",
+        "Ann C McKee",
+        "Jesse Mez",
+        "Daniel H Daneshvar"
+      ],
+      "journal": "Alzheimer's & dementia : the journal of the Alzheimer's Association",
+      "publication_date": "2026-12-01",
+      "pmid": "43215336",
+      "doi": "10.1002/alz71970_000363",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43215336/",
+      "abstract": "BACKGROUND: Studies have found elevated rates of neurodegenerative mortality among individuals with exposure to repetitive head impacts (RHI), including National Football League (NFL) players. This investigation addressed prior methodological limitations, including selection bias, subjective diagnoses, and retrospective reporting, by analyzing the relationship between rTBI and neurodegenerative mortality in a fully enumerated, 5.8-fold larger cohort of NFL players.\n\nMETHODS: A retrospective, population-based cohort study of all current and former NFL athletes who debuted between 1960 and 2019 and played at least one regular or postseason NFL game. National Death Index records from 1979-2023 were matched to athlete data in the Hidden Game Sports/24-7 Baseball LLC database. Standardized mortality ratios (SMRs) compared to an age, sex, race, and calendar-year matched general population were calculated using National Institute for Occupational Safety and Health data. Secondary analyses evaluated neurodegenerative mortality differences by position, race, career duration, and age using directly standardized rate ratios (SRRs) based on non-speed position, White race, 1-4-year career duration, and over 60-years-old.\n\nRESULTS: A total of 19,824 athletes were followed for a cumulative 518,833 years (mean = 26.2 years, SD = 16.2), with 1,994 decedents. NFL players exhibited lower all-cause (SMR = 0.70; 95%CI:0.67-0.74), cancer (SMR = 0.64; 95%CI:0.58-0.71), cardiovascular disease (SMR = 0.74; 95%CI: 0.68-0.81), injury (SMR = 0.55; 95%CI:0.46-0.66), suicide (SMR = 0.50; 95%CI:0.38-0.66), and other cause (SMR = 0.78; 95%CI:0.73-0.84) mortality but increased neurodegenerative mortality (SMR = 3.94; 95%CI:3.38-4.56), relative to an age-, sex-, race-, and calendar-year-adjusted general population. Mortality was elevated for amyotrophic lateral sclerosis (SMR = 4.55; 95%CI = 3.13-6.38), all-cause dementia (SMR = 3.80; 95%CI = 3.11-4.60), and Parkinson's disease (SMR = 3.88; 95%CI:2.76-5.30). Greater neurodegenerative mortality was observed among speed position players (SRR = 1.67; 95%CI:1.09-2.57), players with careers ≥5 seasons (SRR = 1.86; 95%CI:1.38-2.51), and deaths before age 60 (SRR = 3.47; 95%CI:1.11-10.90).\n\nCONCLUSION: Neurodegenerative mortality was nearly four times higher in NFL players compared to the general population. Greater risk was observed in younger players, speed-position players, and those with longer careers. Findings support an NDD-excluded selection through athletic resilience survivor (STARS) effect, with lower mortality observed for all other causes. Together, these results strengthen evidence of exposure-related neurodegenerative mortality in NFL players.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-21T06:04:39Z",
+      "first_seen_at": "2026-12-21T06:04:39Z",
+      "last_seen_at": "2026-12-21T06:04:39Z"
+    },
+    {
       "id": "43213193",
       "event_key": "pubmed:43213193",
       "source_id": "pubmed",
@@ -2879,7 +3178,7 @@
       "keywords": [],
       "collected_at": "2026-12-20T05:31:01Z",
       "first_seen_at": "2026-12-20T05:31:01Z",
-      "last_seen_at": "2026-12-20T05:31:01Z"
+      "last_seen_at": "2026-12-21T06:04:39Z"
     },
     {
       "id": "43213096",
@@ -2901,7 +3200,7 @@
       "keywords": [],
       "collected_at": "2026-12-20T05:31:01Z",
       "first_seen_at": "2026-12-20T05:31:01Z",
-      "last_seen_at": "2026-12-20T05:31:01Z"
+      "last_seen_at": "2026-12-21T06:04:39Z"
     },
     {
       "id": "43212957",
@@ -2923,7 +3222,7 @@
       "keywords": [],
       "collected_at": "2026-12-20T05:31:01Z",
       "first_seen_at": "2026-12-20T05:31:01Z",
-      "last_seen_at": "2026-12-20T05:31:01Z"
+      "last_seen_at": "2026-12-21T06:04:39Z"
     },
     {
       "id": "43212933",
@@ -2951,7 +3250,7 @@
       "keywords": [],
       "collected_at": "2026-12-20T05:31:01Z",
       "first_seen_at": "2026-12-20T05:31:01Z",
-      "last_seen_at": "2026-12-20T05:31:01Z"
+      "last_seen_at": "2026-12-21T06:04:39Z"
     },
     {
       "id": "43204263",
@@ -27612,7 +27911,7 @@
       ],
       "collected_at": "2026-12-20T05:31:01Z",
       "first_seen_at": "2026-12-20T05:31:01Z",
-      "last_seen_at": "2026-12-20T05:31:01Z"
+      "last_seen_at": "2026-12-21T06:04:39Z"
     },
     {
       "id": "42730941",
@@ -27848,7 +28147,7 @@
       "keywords": [],
       "collected_at": "2026-12-19T05:37:50Z",
       "first_seen_at": "2026-12-19T05:37:50Z",
-      "last_seen_at": "2026-12-20T05:31:01Z"
+      "last_seen_at": "2026-12-21T06:04:39Z"
     },
     {
       "id": "43114285",
@@ -28393,7 +28692,7 @@
       "keywords": [],
       "collected_at": "2026-12-19T05:37:50Z",
       "first_seen_at": "2026-12-19T05:37:50Z",
-      "last_seen_at": "2026-12-20T05:31:01Z"
+      "last_seen_at": "2026-12-21T06:04:39Z"
     },
     {
       "id": "42866729",
@@ -29655,7 +29954,7 @@
       ],
       "collected_at": "2026-12-19T05:37:50Z",
       "first_seen_at": "2026-12-19T05:37:50Z",
-      "last_seen_at": "2026-12-20T05:31:01Z"
+      "last_seen_at": "2026-12-21T06:04:39Z"
     },
     {
       "id": "42805693",
