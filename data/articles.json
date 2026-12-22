@@ -1,15 +1,14 @@
 {
-  "updated_at": "2026-12-21T06:04:40Z",
+  "updated_at": "2026-12-22T06:56:54Z",
   "new_keys": [
-    "pubmed:43217411",
-    "pubmed:43214514",
-    "pubmed:43217959",
-    "pubmed:43217596",
-    "pubmed:43216903",
-    "pubmed:43217889",
-    "pubmed:43216404",
-    "pubmed:43215770",
-    "pubmed:43215336"
+    "pubmed:43219803",
+    "pubmed:43223098",
+    "pubmed:43219186",
+    "pubmed:43223099",
+    "pubmed:43220947",
+    "pubmed:43219539",
+    "pubmed:43222495",
+    "pubmed:43218454"
   ],
   "items": [
     {
@@ -80,6 +79,77 @@
       "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
+      "id": "43220947",
+      "event_key": "pubmed:43220947",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "[Microglia: guardians or contributors to neurodegenerative diseases?].",
+      "authors": [
+        "Camille Roux",
+        "Matthieu Prieur",
+        "Hélène Hirbec",
+        "Cécile Delarasse",
+        "Séverine Boillée",
+        "Marion Szelechowski"
+      ],
+      "journal": "Medecine sciences : M/S",
+      "publication_date": "2026-12-21",
+      "pmid": "43220947",
+      "doi": "10.1051/medsci/2026207",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43220947/",
+      "abstract": "Neurodegenerative diseases have long been studied from the perspective of neurons. However, advances in genetics, imaging, and single-cell transcriptomics have established that microglia play a key role in the onset and/or progression of these diseases. Beyond their physiological roles in tissue surveillance, phagocytosis, and the maintenance of homeostasis in the central nervous system, microglia respond to protein aggregates, undergo profound age-related alterations, and engage in complex interactions with resident glial cells as well as with peripheral immune populations. In this review, we discuss both convergent and disease-specific microglial mechanisms, notably in Alzheimer's disease, Parkinson's disease, amyotrophic lateral sclerosis, and age-related macular degeneration. We highlight how aging, regional specialization, and neuro-immune interactions shape the states and functions of microglia, and we examine how these processes contribute to chronic neuroinflammation and neurodegeneration. Overall, these advances are redefining our understanding of the mechanisms underlying neurodegenerative disease and paving the way for new therapeutic interventions.",
+      "mesh_terms": [
+        "Humans",
+        "Microglia",
+        "Neurodegenerative Diseases",
+        "Animals",
+        "Aging",
+        "Neuroinflammatory Diseases"
+      ],
+      "keywords": [],
+      "collected_at": "2026-12-22T06:56:53Z",
+      "first_seen_at": "2026-12-22T06:56:53Z",
+      "last_seen_at": "2026-12-22T06:56:53Z"
+    },
+    {
+      "id": "43219803",
+      "event_key": "pubmed:43219803",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Theories, mechanisms of action, and behavior change techniques targeting the psychological well-being of motor neuron disease carers: A systematic review.",
+      "authors": [
+        "Paul Cafarella",
+        "Anna Chur-Hansen",
+        "Mitchell Nicmanis",
+        "Tanja Effing"
+      ],
+      "journal": "Palliative & supportive care",
+      "publication_date": "2026-12-21",
+      "pmid": "43219803",
+      "doi": "10.1017/S147895152610457X",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219803/",
+      "abstract": "OBJECTIVES: The primary aims of this research were to evaluate the level of theory application and to identify and map the links between behavior change techniques (BCTs) and mechanisms of action (MoAs) in studies targeting the psychological well-being (PWB) of motor neurone disease (MND) caregivers.\n\nMETHODS: A mixed-methods systematic review was conducted based on Joanna Briggs Institute methodology and Preferred Reporting Items for Systematic Reviews and Meta-Analyses guidelines. The level of theory application was evaluated and classified, and the intervention content was coded to identify BCTs, which were subsequently mapped to their corresponding MoAs.\n\nRESULTS: Twenty-five manuscripts, describing 20 unique studies, were included. Only 2 of these 20 studies explicitly stated and tested a theory, while most (55%) used constructs that were not embedded within a theoretical framework. Less than half of the possible 93 BCTs were identified and mapped to their corresponding MoAs.\n\nSIGNIFICANCE OF RESULTS: Limited theoretical integration was evident, and most BCTs remained unexplored. Mapping revealed recurring MoAs, highlighting the narrow scope of tested strategies and the need for more systematic, theory-driven development to optimize the coherence, transparency, and effectiveness of interventions targeting the PWB of MND caregivers.",
+      "mesh_terms": [
+        "Humans",
+        "Motor Neuron Disease",
+        "Caregivers",
+        "Psychological Well-Being",
+        "Behavior Therapy"
+      ],
+      "keywords": [
+        "Motor neurone disease",
+        "carers",
+        "interventions",
+        "psychological well-being",
+        "theory"
+      ],
+      "collected_at": "2026-12-22T06:56:53Z",
+      "first_seen_at": "2026-12-22T06:56:53Z",
+      "last_seen_at": "2026-12-22T06:56:53Z"
+    },
+    {
       "id": "43217959",
       "event_key": "pubmed:43217959",
       "source_id": "pubmed",
@@ -111,7 +181,7 @@
       ],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-21T06:04:39Z"
+      "last_seen_at": "2026-12-22T06:56:53Z"
     },
     {
       "id": "43217596",
@@ -144,7 +214,7 @@
       ],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-21T06:04:39Z"
+      "last_seen_at": "2026-12-22T06:56:53Z"
     },
     {
       "id": "43216903",
@@ -176,7 +246,40 @@
       "keywords": [],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-21T06:04:39Z"
+      "last_seen_at": "2026-12-22T06:56:53Z"
+    },
+    {
+      "id": "43223098",
+      "event_key": "pubmed:43223098",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Functional status and prognostic predictors in the last six months of life in amyotrophic lateral sclerosis.",
+      "authors": [
+        "Bernardo Machado Antunes",
+        "Miguel Oliveira Santos",
+        "Vasco Barão de Sá",
+        "Diana Lopes",
+        "Inês Alves",
+        "Mamede de Carvalho"
+      ],
+      "journal": "Journal of the neurological sciences",
+      "publication_date": "2026-12-18",
+      "pmid": "43223098",
+      "doi": "10.1016/j.jns.2026.126286",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223098/",
+      "abstract": "INTRODUCTION: In late-stage Amyotrophic Lateral Sclerosis (ALS), transition to palliative care often leads to formal neurological follow-up discontinuation. Revised ALS Functional Rating Scale (ALSFRS-R) data near the end of life are scarce. This study aimed to investigate ALSFRS-R and clinical features during the final six months of life as prognostic indicators of survival.\n\nMETHODS: We retrospectively enrolled patients who had ALSFRS-R assessment within six months of death. Multivariable linear regression analyses evaluated associations between functional scores, ALSFRS-R decay rate and remaining survival, adjusting for age at onset, sex, onset region, gastrostomy placement and non-invasive ventilation use. Cox proportional hazards models were performed as sensitivity analyses.\n\nRESULTS: We included 586 patients (54.9% male), mean age at onset of 64.4 ± 11.0 years. Total survival was 38.4 ± 28.0 months, with a remaining survival of 2.9 ± 1.7 months since the last ALSFRS-R assessment. Within the final six months of life, the mean ALSFRS-R total score was 19.7 ± 8.5, and did not differ according to onset region. Higher ALSFRS-R total score (p = 0.003), lower disease progression rate (p = 0.007) and younger age at onset were independently associated with longer remaining survival. In the Cox model, ALSFRS-R total score (HR 0.986, 95% CI 0.974-0.998; p = 0.022), decay rate (HR 15.909, 95% CI 1.794-141.06; p = 0.013) and age at onset remained independently associated with survival.\n\nCONCLUSIONS: Total functional status, disease progression rate, and age at onset are associated with remaining survival during the final six months of life, whereas individual ALSFRS-R subscores are not independently associated with survival.",
+      "mesh_terms": [],
+      "keywords": [
+        "ALSFRS-R decay",
+        "Amyotrophic lateral sclerosis",
+        "Phenotype",
+        "Progression",
+        "Survival"
+      ],
+      "collected_at": "2026-12-22T06:56:53Z",
+      "first_seen_at": "2026-12-22T06:56:53Z",
+      "last_seen_at": "2026-12-22T06:56:53Z"
     },
     {
       "id": "43217889",
@@ -214,7 +317,37 @@
       ],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-21T06:04:39Z"
+      "last_seen_at": "2026-12-22T06:56:53Z"
+    },
+    {
+      "id": "43219186",
+      "event_key": "pubmed:43219186",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Bioactive Neuroprotectants and PROTAC-Based Therapeutics in ALS: Advancing Precision CNS Therapy.",
+      "authors": [
+        "Desh Deepak Singh"
+      ],
+      "journal": "Current topics in medicinal chemistry",
+      "publication_date": "2026-12-17",
+      "pmid": "43219186",
+      "doi": "10.2174/0115680266525811261211051128",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219186/",
+      "abstract": "Amyotrophic Lateral Sclerosis (ALS) is a fatal, heterogeneous motor neuron disease driven by convergent disturbances in proteostasis, RNA metabolism, mitochondrial function, oxidative balance, excitotoxicity, and neuroinflammation. Current therapies offer limited disease-modifying benefits, creating a need for mechanistically targeted strategies. This review evaluates neuroprotective bioactive compounds and Proteolysis-Targeting Chimeras (PROTACs) as complementary approaches to precision ALS treatment, with an emphasis on the strength of evidence, central nervous system delivery, target selection, and translational feasibility. Recent literature was critically evaluated across human studies, animal models, cellular systems, and mechanistic reports, while distinguishing canonical small-molecule PROTACs from BioPROTACs, oligonucleotide-based degraders, AUTOTACs, and other targeted-degradation modalities. Bioactive compounds, including polyphenols, flavonoids, terpenoids, and related natural products, can modulate oxidative stress, neuroinflammation, mitochondrial dysfunction, autophagy, and protein homeostasis. However, clinical evidence remains limited by variable exposure and bioavailability. Targeted protein degradation offers a distinct strategy for removing pathogenic proteins. TDP-43, misfolded SOD1, FUS, and selected proteostasis regulators are biologically relevant candidates, but the evidence remains predominantly preclinical. Recent BioPROTAC studies provide proof of concept for conformer- selective SOD1 degradation, whereas blood-brain barrier penetration, neuronal E3-ligase selection, off-target degradation, pharmacokinetics, and manufacturability remain major challenges. Integrating validated neuroprotective mechanisms with carefully selected targeted-degradation platforms may support biomarker-guided, genotype- and proteinopathy-informed ALS therapy. Translation will require rigorous target-engagement biomarkers, disease-relevant models, brainpenetrant chemistry or delivery systems, and prospective clinical validation. Combination approaches should be prioritized only when pharmacological compatibility, exposure, target engagement, and additive or synergistic biological benefit are demonstrated experimentally rather than inferred from mechanistic plausibility alone.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "SOD1 proteostasis",
+        "TDP-43 proteinopathy",
+        "blood-brain barrier",
+        "neuroprotective bioactive compounds.",
+        "proteolysis-targeting chimeras (PROTACs)",
+        "targeted protein degradation"
+      ],
+      "collected_at": "2026-12-22T06:56:53Z",
+      "first_seen_at": "2026-12-22T06:56:53Z",
+      "last_seen_at": "2026-12-22T06:56:53Z"
     },
     {
       "id": "43205769",
@@ -249,6 +382,44 @@
       "collected_at": "2026-12-18T05:46:59Z",
       "first_seen_at": "2026-12-18T05:46:59Z",
       "last_seen_at": "2026-12-20T05:31:01Z"
+    },
+    {
+      "id": "43223099",
+      "event_key": "pubmed:43223099",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Population-based analysis of ALS mortality and geographic variation in Virginia.",
+      "authors": [
+        "Jaime Raymond",
+        "Katie Kurkjian",
+        "Kelly Gwathmey",
+        "Suraya Mohidul",
+        "Peter Hunt",
+        "Theodore Larson",
+        "Laurie Forlano",
+        "D Kevin Horton",
+        "Paul Mehta"
+      ],
+      "journal": "Journal of the neurological sciences",
+      "publication_date": "2026-12-16",
+      "pmid": "43223099",
+      "doi": "10.1016/j.jns.2026.126281",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43223099/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative disease of uncertain etiology. Geographic variation in ALS mortality may generate hypotheses regarding environmental and population-level determinants. We evaluated ALS mortality patterns and geographic variation and spatial patterns in Virginia.\n\nMETHODS: Virginia ALS mortality data for 2000-2024 were analyzed. Age-adjusted mortality rates were calculated using the 2000 U.S. standard population. County- and independent-city-level rates were compared with the statewide rate using rate ratios and 95% confidence intervals, with false discovery rate (FDR) correction. Primary spatial analysis used hierarchical Bayesian BYM2 disease mapping; Global Moran's I and LISA were used as secondary exploratory analyses.\n\nRESULTS: Among 4253 eligible ALS-associated deaths, nine localities had nominally elevated conventional mortality rate ratios; only Roanoke County remained significant after FDR correction (RR = 1.88; 95% CI, 1.57-2.26). Bayesian disease mapping identified six localities with posterior probability ≥0.95 of relative mortality exceeding the statewide age-specific expectation: Roanoke County, Chesterfield, Botetourt, Accomack, Hanover, and Fauquier. Global Moran's I showed weak, nonsignificant positive spatial autocorrelation (I = 0.020; one-sided permutation p = 0.331).\n\nCONCLUSIONS: Virginia demonstrated geographic variation in ALS-associated mortality, including six localities with posterior evidence of elevated relative mortality. Global spatial autocorrelation was not statistically significant. These findings do not establish spatial clustering or increased ALS incidence and warrant further investigation.",
+      "mesh_terms": [],
+      "keywords": [
+        "ALS",
+        "Mortality",
+        "Motor neuron disease",
+        "Neuroepidemiology",
+        "Population health",
+        "Spatial analysis",
+        "Virginia"
+      ],
+      "collected_at": "2026-12-22T06:56:53Z",
+      "first_seen_at": "2026-12-22T06:56:53Z",
+      "last_seen_at": "2026-12-22T06:56:53Z"
     },
     {
       "id": "43199574",
@@ -1882,7 +2053,7 @@
       ],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-21T06:04:39Z"
+      "last_seen_at": "2026-12-22T06:56:53Z"
     },
     {
       "id": "43161680",
@@ -2012,7 +2183,7 @@
       ],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-21T06:04:39Z"
+      "last_seen_at": "2026-12-22T06:56:53Z"
     },
     {
       "id": "43143615",
@@ -2173,7 +2344,7 @@
       ],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-21T06:04:39Z"
+      "last_seen_at": "2026-12-22T06:56:53Z"
     },
     {
       "id": "43140270",
@@ -7336,6 +7507,39 @@
       "last_seen_at": "2026-11-25T08:59:43Z"
     },
     {
+      "id": "43219539",
+      "event_key": "pubmed:43219539",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Bypassing the Blood-Brain Barrier: A Dual-Axis Framework for Huntington's Disease Utilizing Glymphatic-Lymphatic Clearance and In Situ Chaperone Synthesis.",
+      "authors": [
+        "Huan-Wei Chen"
+      ],
+      "journal": "Cureus",
+      "publication_date": "2026-11-20",
+      "pmid": "43219539",
+      "doi": "10.7759/cureus.120006",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43219539/",
+      "abstract": "Huntington's disease (HD) is caused by a cytosine-adenine-guanine (CAG) repeat expansion in the huntingtin (HTT) gene, fully penetrant at 40 or more repeats and present in every cell from birth, with mutant huntingtin (mHTT) pathology concentrated earliest in striatal medium spiny neurons (MSNs). Huntingtin-lowering approaches now include invasive intrathecal and intrastriatal delivery and orally bioavailable splicing modifiers, and none has established clinical benefit in a confirmatory randomized comparison. This review proposes active craniospinal tensioning (ACT), a mechanical, non-pharmacological route that acts on cerebrospinal fluid (CSF) and cerebral venous pressure dynamics rather than requiring any molecule to cross the blood-brain barrier. ACT combines two concurrent mechanisms converging on a single venous-side target within Monro-Kellie/Queckenstedt pressure continuity: suboccipital venous occlusion-rebound, proposed to raise and release intracranial CSF pressure and accelerate venous-side glymphatic efflux, and dural pull-recoil, a reverse Queckenstedt effect in which spinal elongation is proposed to generate a CSF-side pressure gradient that agitates perivascular and interstitial fluid, mobilizing stagnant protein, while its coupled venous component joins occlusion-rebound in accelerating venous-side efflux. Because every MSN will eventually express mHTT regardless of intervention, the proposed route is disease-timeline modulation rather than propagation blocking: in cell and animal models, extracellular seeding-competent mHTT accelerates the stochastic nucleation step by which each MSN transitions to aggregation, so clearing that pool is proposed to reduce seed burden and delay nucleation in MSNs that have not yet crossed their threshold. The magnitude of any delay is unknown, and whether exogenous seeding meaningfully contributes to disease timing in humans, where somatic CAG expansion appears to set the pace, remains to be established. A secondary, hypothesis-generating axis, cerebral venous preconditioning (CVPC), proposes that the same cycle activates heat shock factor 1 (HSF-1) across the neurovascular unit through vessel-wall strain, with a possible contribution from hypoxia-inducible factor 1-alpha (HIF-1α) left open. In HD, this axis faces a disease-specific obstacle, since mHTT drives proteasomal degradation of HSF-1 itself, and the primary claim does not depend on this axis. Because HD is identifiable by genetic testing decades before onset, benefit is predicted to concentrate in premanifest and early-manifest carriers, a stage-dependent gradient that the Huntington's Disease Integrated Staging System (HD-ISS) makes directly testable. Validation is staged, using operator-driven ACT at fixed parameters in carriers at HD-ISS Stages 1-2, with diffusion tensor image analysis along the perivascular space (DTI-ALPS) and plasma neurofilament light chain (NfL) as dual falsification endpoints over at least two years, and any disease-modification claim deferred to a randomized, delayed-start trial before extension to Stage 0 carriers as a preventive application. This framework is entirely theoretical, requires clinical validation, and extends a dual-axis template already proposed for Alzheimer's disease (AD) and amyotrophic lateral sclerosis (ALS).",
+      "mesh_terms": [],
+      "keywords": [
+        "active craniospinal tensioning (act)",
+        "cerebral venous preconditioning (cvpc)",
+        "diffusion tensor image analysis along the perivascular space (dti-alps)",
+        "dural pull-recoil",
+        "glymphatic-lymphatic clearance",
+        "heat shock factor 1 (hsf-1)",
+        "huntington's disease (hd)",
+        "mutant huntingtin (mhtt)",
+        "plasma neurofilament light chain (nfl)",
+        "suboccipital venous occlusion-rebound"
+      ],
+      "collected_at": "2026-12-22T06:56:53Z",
+      "first_seen_at": "2026-12-22T06:56:53Z",
+      "last_seen_at": "2026-12-22T06:56:53Z"
+    },
+    {
       "id": "43141878",
       "event_key": "pubmed:43141878",
       "source_id": "pubmed",
@@ -12256,6 +12460,56 @@
       "collected_at": "2026-11-04T06:53:59Z",
       "first_seen_at": "2026-11-04T06:53:59Z",
       "last_seen_at": "2026-11-06T07:12:53Z"
+    },
+    {
+      "id": "43222495",
+      "event_key": "pubmed:43222495",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Indocyanine green fluorescence angiography is associated with reduced anastomotic leakage after minimally invasive esophagectomy: results of a phase II randomized controlled trial.",
+      "authors": [
+        "Aashish Kamatham",
+        "Jeewan Ram Vishnoi",
+        "Dharma Ram Poonia",
+        "Nivedita Sharma",
+        "Parmod Kumar",
+        "Binit Sureka",
+        "Sameer Taywade",
+        "Puneet Pareek",
+        "Sanjeev Misra"
+      ],
+      "journal": "Diseases of the esophagus : official journal of the International Society for Diseases of the Esophagus",
+      "publication_date": "2026-11-02",
+      "pmid": "43222495",
+      "doi": "10.1093/dote/doag143",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43222495/",
+      "abstract": "Anastomotic leak (AL) remains one of the most feared technical complications of esophagectomy, complicating ~10%-15% of procedures in contemporary high-volume centers and up to 30% in some reports, and is associated with prolonged hospitalization, increased perioperative mortality, and reduced long-term survival. Current practice relies on subjective visual assessment of gastric conduit perfusion, which lacks objective quantification, and poor perfusion at the anastomotic site is a key driver of AL. This phase II randomized controlled trial evaluated the effect of indocyanine green fluorescence angiography (ICG) in reducing AL through objective, real-time perfusion assessment. This single-center, phase II randomized controlled trial enrolled 80 patients with histologically confirmed esophageal cancer undergoing minimally invasive esophagectomy between September 2023 and June 2025. Patients were randomized 1:1 (sealed-envelope technique) to ICG-guided surgery (n = 40) or standard technique (n = 40). In the ICG arm, we administered 10 mg intravenous ICG and assessed real-time perfusion with a near-infrared camera system; fluorescence within 60 seconds defined adequate perfusion and guided conduit revision when needed. The primary outcome was the 30-day AL rate per Esophagectomy Complications Consensus Group (ECCG) criteria; secondary outcomes included intraoperative decision changes and perioperative complications. This trial was designed as a phase II estimation study, and the primary analysis was prespecified to estimate the treatment effect with its 95% confidence interval rather than to test for statistical significance. Demographics were well matched (mean age 51 years; 58.8% male; 70% squamous cell carcinoma). ALs occurred in 2/40 (5.0%) ICG patients versus 7/40 (17.5%) in the control group, with an odds ratio of 0.25 (95% CI 0.05-1.28), an absolute risk reduction of 12.5% (95% CI -1.1 to 26.1), and a relative risk reduction of 71.4% (95% CI -29.2 to 93.7). Both ICG-group leaks were ECCG Type I, as were 6 of 7 (85.7%) control-group leaks; the remaining control leak was Type II, and no Type III leak occurred in either group. Consistent with the prespecified estimation-based analysis, the 95% confidence interval was wide and included unity, and the estimate is intended to inform the design of larger confirmatory trials. Hospital stay did not differ between groups (9.4 ± 2.8 vs 10.3 ± 4.5 days, P = 0.26). Surgical plans were modified in 20/40 (50%) ICG cases, with a mean conduit revision of 2.13 ± 0.93 cm. Operative duration was comparable (525.8 ± 114.9 vs 491.3 ± 110.1 minutes, P = 0.22). No ICG-related adverse events occurred. ICG fluorescence angiography was associated with a lower rate of AL (OR 0.25, 95% CI 0.05-1.28), predominantly of ECCG Type I, in minimally invasive esophagectomy, without prolonging operative time and with an excellent safety profile. These phase II estimates warrant confirmation in adequately powered randomized trials.",
+      "mesh_terms": [
+        "Humans",
+        "Esophagectomy",
+        "Indocyanine Green",
+        "Male",
+        "Anastomotic Leak",
+        "Middle Aged",
+        "Female",
+        "Fluorescein Angiography",
+        "Esophageal Neoplasms",
+        "Aged",
+        "Minimally Invasive Surgical Procedures",
+        "Treatment Outcome"
+      ],
+      "keywords": [
+        "anastomotic leak",
+        "esophageal cancer",
+        "esophagectomy",
+        "fluorescence angiography",
+        "indocyanine green",
+        "minimally invasive surgery"
+      ],
+      "collected_at": "2026-12-22T06:56:53Z",
+      "first_seen_at": "2026-12-22T06:56:53Z",
+      "last_seen_at": "2026-12-22T06:56:53Z"
     },
     {
       "id": "43071379",
@@ -22812,6 +23066,52 @@
       "last_seen_at": "2026-09-15T23:48:30Z"
     },
     {
+      "id": "43218454",
+      "event_key": "pubmed:43218454",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Mutation-specific correction of SOD1 in familial ALS using prime and base editing in human induced pluripotent stem cells.",
+      "authors": [
+        "Keiko Imamura",
+        "Kayoko Tsukita",
+        "Shin Yoshioka",
+        "Aya Okusa",
+        "Hitoshi Mitsunobu",
+        "Knut Woltjen",
+        "Keiji Nishida",
+        "Yuishin Izumi",
+        "Haruhisa Inoue"
+      ],
+      "journal": "BMC medical genomics",
+      "publication_date": "2026-09-30",
+      "pmid": "43218454",
+      "doi": "10.1186/s12920-026-02492-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43218454/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disorder characterized by progressive motor neuron degeneration and respiratory failure. Approximately 10% of ALS cases are familial, with mutations in SOD1 representing a major genetic cause. Preservation of physiological SOD1 function may be important, suggesting that mutation-specific gene correction could serve as a complementary therapeutic strategy.\n\nMETHODS: We sought to establish optimized genome editing configurations for therapeutic correction of two clinically relevant SOD1 mutations: G93A, a widely used mutation in animal models, and L126S, a mutation enriched in Japanese patients. Induced pluripotent stem cells (iPSCs), including patient-derived lines, were employed as disease-relevant human cellular platforms to enable systematic screening and comparative evaluation of genome editing strategies within defined genetic backgrounds. For the G93A mutation, a prime editing approach was implemented, and pegRNA screening was conducted in human iPSCs harboring the mutation, followed by evaluation in mouse iPSCs derived from ALS model mice. For the L126S mutation, three cytosine base editors-BE4, YE1, and AID2S-were screened in combination with guide RNAs in patient-derived iPSCs.\n\nRESULTS: For the G93A mutation, prime editing was performed, and pegRNA screening identified an optimized configuration that achieved approximately 10% precise correction efficiency, with similar editing rates observed in both human and mouse iPSCs. For the L126S mutation, screening of base editors and guide RNAs demonstrated that BE4 achieved the highest correction efficiency, reaching approximately 25% in patient-derived iPSCs, outperforming YE1 and AID2S.\n\nCONCLUSIONS: These findings demonstrate the feasibility of mutation-specific genome correction in human disease-relevant cellular models and highlight the potential of iPSC-based platforms for the preclinical development of mutation-corrective gene therapy for SOD1-associated familial ALS.",
+      "mesh_terms": [
+        "Humans",
+        "Amyotrophic Lateral Sclerosis",
+        "Superoxide Dismutase-1",
+        "Induced Pluripotent Stem Cells",
+        "Animals",
+        "Gene Editing",
+        "Mice",
+        "Mutation",
+        "Disease Models, Animal"
+      ],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Base editing",
+        "Gene therapy",
+        "Prime editing",
+        "SOD1"
+      ],
+      "collected_at": "2026-12-22T06:56:53Z",
+      "first_seen_at": "2026-12-22T06:56:53Z",
+      "last_seen_at": "2026-12-22T06:56:53Z"
+    },
+    {
       "id": "42876567",
       "event_key": "pubmed:42876567",
       "source_id": "pubmed",
@@ -27900,7 +28200,21 @@
       "doi": "10.1186/s12889-026-29374-x",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43212513/",
       "abstract": "OBJECTIVE: To examine long-term trends in mortality from motor neuron disease (MND) among adults aged 25 years and older in the United States from 1999 to 2024 using the CDC WONDER database, and to assess differences by demographic characteristics, geographic region, and urbanization level.\n\nMETHODS: This serial cross-sectional time-trend study used publicly available Underlying Cause of Death data from CDC WONDER. The analysis included deaths among adults aged 25 years and older for which ICD-10 code G12.2 was listed as the underlying cause of death. Outcomes included death counts, age-adjusted mortality rates (AAMRs) generated directly by CDC WONDER for the age-restricted population, crude mortality rates, and 95% confidence intervals. Joinpoint regression was used to estimate annual percentage changes (APCs) and average annual percentage changes (AAPCs). AAMRs were used for overall analyses and analyses stratified by sex, race/ethnicity, census region, state, and urbanization level, whereas age-specific crude mortality rates were used for age-group analyses. Urbanization analyses were restricted to 1999-2020.\n\nRESULTS: From 1999 to 2024, 170,570 MND deaths were recorded among US adults aged 25 years and older. Annual deaths increased from 5,121 to 7,551, representing a 47.45% increase, whereas the AAMR decreased from 2.87 to 2.58 per 100,000 population. The overall AAPC was - 0.50% (95% CI, -1.24 to 0.24), indicating no clear long-term increase in AAMR. Mortality burden was concentrated among adults aged 65 years and older, men, and non-Hispanic White individuals. The South had the largest number of deaths, whereas the Midwest had the highest AAMR. From 1999 to 2020, AAMRs were higher in nonmetropolitan than in metropolitan areas.\n\nCONCLUSIONS: From 1999 to 2024, MND deaths increased among US adults aged 25 years and older, but AAMRs did not increase correspondingly. The registered MND mortality burden varied by age, sex, race/ethnicity, geographic region, and urbanization level. These findings suggest that MND-related medical care, respiratory support, rehabilitation management, and public health service needs may continue to increase in the context of population aging; however, stratified and state-level findings should be interpreted as descriptive and exploratory.",
-      "mesh_terms": [],
+      "mesh_terms": [
+        "Humans",
+        "United States",
+        "Motor Neuron Disease",
+        "Cross-Sectional Studies",
+        "Male",
+        "Female",
+        "Adult",
+        "Middle Aged",
+        "Aged",
+        "Health Status Disparities",
+        "Centers for Disease Control and Prevention, U.S.",
+        "Aged, 80 and over",
+        "Mortality"
+      ],
       "keywords": [
         "Age-adjusted mortality rate",
         "CDC WONDER",
@@ -27911,7 +28225,7 @@
       ],
       "collected_at": "2026-12-20T05:31:01Z",
       "first_seen_at": "2026-12-20T05:31:01Z",
-      "last_seen_at": "2026-12-21T06:04:39Z"
+      "last_seen_at": "2026-12-22T06:56:53Z"
     },
     {
       "id": "42730941",

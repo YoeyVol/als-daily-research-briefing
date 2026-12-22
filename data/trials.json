@@ -1,7 +1,110 @@
 {
-  "updated_at": "2026-12-21T06:04:40Z",
-  "new_keys": [],
+  "updated_at": "2026-12-22T06:56:54Z",
+  "new_keys": [
+    "clinicaltrials:NCT08004217:2026-12-21",
+    "clinicaltrials:NCT07855211:2026-12-21",
+    "clinicaltrials:NCT07099066:2026-12-21",
+    "clinicaltrials:NCT08005569:2026-12-21"
+  ],
   "items": [
+    {
+      "id": "NCT08005569",
+      "event_key": "clinicaltrials:NCT08005569:2026-12-21",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT08005569",
+      "title": "Effect of Individualizad Adaptation of Mechanical Cough Assistance",
+      "sponsor": "Hospital General Universitario Gregorio Marañon",
+      "phase": [
+        "NA"
+      ],
+      "recruitment_status": "COMPLETED",
+      "intervention": [
+        "Device: Mechanical Insufflation-Exsufflation with Fixed Pressures",
+        "Device: Individualized Mechanical Insufflation-Exsufflation"
+      ],
+      "start_date": "2025-03-20",
+      "last_update_date": "2026-12-21",
+      "url": "https://clinicaltrials.gov/study/NCT08005569",
+      "collected_at": "2026-12-22T06:56:54Z",
+      "first_seen_at": "2026-12-22T06:56:54Z",
+      "last_seen_at": "2026-12-22T06:56:54Z"
+    },
+    {
+      "id": "NCT08004217",
+      "event_key": "clinicaltrials:NCT08004217:2026-12-21",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT08004217",
+      "title": "Evaluation of Facial Emotion Recognition Using the FACE Test in Amyotrophic Lateral Sclerosis",
+      "sponsor": "University Hospital, Tours",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "NOT_YET_RECRUITING",
+      "intervention": [
+        "Other: FACE Test (version A, 18 items)",
+        "Other: FACE Test (versions A + B, 36 items)",
+        "Other: Ekman facial emotion recognition test",
+        "Other: Montreal Cognitive Assessment (MoCA)"
+      ],
+      "start_date": "2027-01",
+      "last_update_date": "2026-12-21",
+      "url": "https://clinicaltrials.gov/study/NCT08004217",
+      "collected_at": "2026-12-22T06:56:54Z",
+      "first_seen_at": "2026-12-22T06:56:54Z",
+      "last_seen_at": "2026-12-22T06:56:54Z"
+    },
+    {
+      "id": "NCT07855211",
+      "event_key": "clinicaltrials:NCT07855211:2026-12-21",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07855211",
+      "title": "A Study to Learn About the Safety of BIIB147 and Its Effects in Adults With Amyotrophic Lateral Sclerosis (ALS)",
+      "sponsor": "Biogen",
+      "phase": [
+        "PHASE1",
+        "PHASE2"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Drug: BIIB147",
+        "Drug: Placebo"
+      ],
+      "start_date": "2026-10-07",
+      "last_update_date": "2026-12-21",
+      "url": "https://clinicaltrials.gov/study/NCT07855211",
+      "collected_at": "2026-12-22T06:56:54Z",
+      "first_seen_at": "2026-10-03T05:37:06Z",
+      "last_seen_at": "2026-12-22T06:56:54Z"
+    },
+    {
+      "id": "NCT07099066",
+      "event_key": "clinicaltrials:NCT07099066:2026-12-21",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07099066",
+      "title": "Generation of Cell Banks and Biomarker Isolation From Patients With Amyotrophic Lateral Sclerosis (ALS) (HCD-SLA)",
+      "sponsor": "Human Cell Design",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "COMPLETED",
+      "intervention": [
+        "Other: sampling blood"
+      ],
+      "start_date": "2025-09-01",
+      "last_update_date": "2026-12-21",
+      "url": "https://clinicaltrials.gov/study/NCT07099066",
+      "collected_at": "2026-12-22T06:56:54Z",
+      "first_seen_at": "2026-12-22T06:56:54Z",
+      "last_seen_at": "2026-12-22T06:56:54Z"
+    },
     {
       "id": "NCT07017946",
       "event_key": "clinicaltrials:NCT07017946:2026-12-18",
@@ -1502,31 +1605,6 @@
       "url": "https://clinicaltrials.gov/study/NCT07929792",
       "collected_at": "2026-11-13T07:05:23Z",
       "first_seen_at": "2026-11-11T06:57:53Z",
-      "last_seen_at": "2026-11-15T07:00:00Z"
-    },
-    {
-      "id": "NCT07855211",
-      "event_key": "clinicaltrials:NCT07855211:2026-11-12",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT07855211",
-      "title": "A Study to Learn About the Safety of BIIB147 and Its Effects in Adults With Amyotrophic Lateral Sclerosis (ALS)",
-      "sponsor": "Biogen",
-      "phase": [
-        "PHASE1",
-        "PHASE2"
-      ],
-      "recruitment_status": "RECRUITING",
-      "intervention": [
-        "Drug: BIIB147",
-        "Drug: Placebo"
-      ],
-      "start_date": "2026-10-07",
-      "last_update_date": "2026-11-12",
-      "url": "https://clinicaltrials.gov/study/NCT07855211",
-      "collected_at": "2026-11-13T07:05:23Z",
-      "first_seen_at": "2026-10-03T05:37:06Z",
       "last_seen_at": "2026-11-15T07:00:00Z"
     },
     {
