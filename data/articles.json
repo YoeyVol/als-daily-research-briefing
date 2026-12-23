@@ -1,14 +1,11 @@
 {
-  "updated_at": "2026-12-22T06:56:54Z",
+  "updated_at": "2026-12-23T06:25:13Z",
   "new_keys": [
-    "pubmed:43219803",
-    "pubmed:43223098",
-    "pubmed:43219186",
-    "pubmed:43223099",
-    "pubmed:43220947",
-    "pubmed:43219539",
-    "pubmed:43222495",
-    "pubmed:43218454"
+    "pubmed:43227373",
+    "pubmed:43226110",
+    "pubmed:43225742",
+    "pubmed:43224217",
+    "pubmed:43224229"
   ],
   "items": [
     {
@@ -79,6 +76,57 @@
       "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
+      "id": "43227373",
+      "event_key": "pubmed:43227373",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Join MND Research Online Platform Enabling Research Participation for People Living With Motor Neuron Disease in the United Kingdom: Development and Pilot Study.",
+      "authors": [
+        "Emily Fisher",
+        "Gemma Ryan",
+        "Cara Gates",
+        "Alys Wyn Griffiths",
+        "Esther Hobson",
+        "Carolyn Young",
+        "Christopher McDermott",
+        "Liam Knox"
+      ],
+      "journal": "JMIR formative research",
+      "publication_date": "2026-12-22",
+      "pmid": "43227373",
+      "doi": "10.2196/90949",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43227373/",
+      "abstract": "BACKGROUND: There are numerous barriers to recruiting and engaging people living with motor neuron disease (MND) or amyotrophic lateral sclerosis in research studies. Some MND research requires in-person participation, which can create obstacles to recruitment and engagement. An online research registry can enhance access to MND research.\n\nOBJECTIVE: The objectives were (1) to develop an online research registry for people with MND that supports remote recruitment to research studies and longitudinal patient-reported outcome measure (PROM) completion; (2) to explore how stakeholders assess current barriers to MND research participation and how the online registry can address these; (3) to investigate participant demographics and engagement with the platform in its first 12 months following launch.\n\nMETHODS: We describe the development of the Join MND Research platform, including functionality, data management, and governance. User demographics are reported using summary statistics; overall cohort completion rates and mean user completion rates for PROMs were calculated. Semistructured qualitative interviews were conducted with key stakeholders (people living with MND, informal carers, researchers, and industry professionals) to explore perceived utility. Data were analyzed using thematic analysis.\n\nRESULTS: In the 12-month pilot phase since its launch in December 2024, 100 people with MND have enrolled in Join MND Research. Nine research studies have used Join MND Research for remote recruitment. A total of 3635 (74.3% of 4893 allocated questionnaires) PROMs were collected in the longitudinal dataset, with an approximately 75% completion rate across the allocated PROMs over 12 months. Interviews with 28 stakeholders revealed four themes: (1) challenges in MND research: the impact of deterioration of health and concerns about the potential burden on participants, even in remote research, due to the number of different opportunities presented; (2) benefits of the Join MND Research platform in overcoming these challenges: a centralized system to standardize recruitment and data collection and to capture valuable longitudinal changes; (3) implementation: the need for clear guidelines, robust regulations, data ownership definitions, and long-term sustainability; (4) future recommendations for Join MND Research: the need for the platform to support hybrid data collection, integrating both remote and in-person methods.\n\nCONCLUSIONS: Stakeholders supported the need for Join MND Research, recognizing its potential to overcome key barriers in MND research. However, they raised concerns about the potential measurement burden that will need to be considered in the future. The platform is seen as a promising, helpful tool for advancing research and democratizing participation. Future work will evaluate and refine the platform to ensure accessibility and ethical, sustainable operation.",
+      "mesh_terms": [
+        "Humans",
+        "Motor Neuron Disease",
+        "United Kingdom",
+        "Pilot Projects",
+        "Female",
+        "Male",
+        "Middle Aged",
+        "Aged",
+        "Patient Selection",
+        "Patient Participation",
+        "Adult",
+        "Registries",
+        "Patient Reported Outcome Measures",
+        "Qualitative Research"
+      ],
+      "keywords": [
+        "ALS",
+        "MND",
+        "amyotrophic lateral sclerosis",
+        "motor neuron disease",
+        "research participation",
+        "research recruitment"
+      ],
+      "collected_at": "2026-12-23T06:25:13Z",
+      "first_seen_at": "2026-12-23T06:25:13Z",
+      "last_seen_at": "2026-12-23T06:25:13Z"
+    },
+    {
       "id": "43220947",
       "event_key": "pubmed:43220947",
       "source_id": "pubmed",
@@ -110,7 +158,7 @@
       "keywords": [],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43219803",
@@ -147,7 +195,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43217959",
@@ -181,7 +229,7 @@
       ],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43217596",
@@ -214,7 +262,7 @@
       ],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43216903",
@@ -246,7 +294,7 @@
       "keywords": [],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43223098",
@@ -279,7 +327,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43217889",
@@ -317,7 +365,7 @@
       ],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43219186",
@@ -347,7 +395,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43205769",
@@ -419,7 +467,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43199574",
@@ -2053,7 +2101,7 @@
       ],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43161680",
@@ -2183,7 +2231,7 @@
       ],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43143615",
@@ -2344,7 +2392,7 @@
       ],
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43140270",
@@ -2906,6 +2954,44 @@
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
       "last_seen_at": "2026-12-05T08:15:39Z"
+    },
+    {
+      "id": "43226110",
+      "event_key": "pubmed:43226110",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Mitochondrial dysregulation in neurodegenerative disorders: pathogenic mechanisms, biomarkers, and therapeutic innovations.",
+      "authors": [
+        "Abhishek Chauhan",
+        "Ankit Awasthi"
+      ],
+      "journal": "The Journal of pharmacy and pharmacology",
+      "publication_date": "2026-12-02",
+      "pmid": "43226110",
+      "doi": "10.1093/jpp/rgag175",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43226110/",
+      "abstract": "OBJECTIVES: To provide an integrated overview of mitochondrial dysfunction in major neurodegenerative diseases, focusing on underlying mechanisms, biomarkers, experimental assessment techniques, and mitochondria-targeted therapeutic strategies.\n\nMETHODS: This review examines mitochondrial organization and bioenergetics, disease-associated mitochondrial abnormalities, neuroinflammatory interaction, age-related mitochondrial decline, emerging biomarkers, and experimental approaches for evaluating mitochondrial structure and function.\n\nKEY FINDINGS: Mitochondrial dysfunction involves impaired electron transport chain activity, ATP depletion, excessive reactive oxygen species generation, mitochondrial DNA damage, calcium dysregulation, lipid peroxidation, altered mitochondrial dynamics, defective mitophagy, and impaired axonal transport. These abnormalities contribute to neuronal injury in Parkinson's disease, Alzheimer's disease, Huntington's disease, and amyotrophic lateral sclerosis. Blood and cerebrospinal fluid biomarkers, neuroimaging, respirometry, live-cell imaging, and multi-omics approaches offer opportunities to characterize mitochondrial abnormalities. Antioxidants, mitochondria-targeted drugs, gene therapy, protective peptides, and nanocarrier-based delivery systems represent promising therapeutic approaches, although their clinical effectiveness remains incompletely established.\n\nCONCLUSION: Mitochondrial dysfunction represents an important, interconnected feature of neurodegenerative disorders, but disease heterogeneity and uncertainty regarding disease-specific mechanisms complicate therapeutic development. Future research should prioritize biomarker validation, selective mitochondrial delivery, long-term safety assessment, and rigorous clinical trials to determine whether mitochondria-targeted trials to determine whether mitochondria-targeted interventions provide meaningful therapeutic benefits.",
+      "mesh_terms": [
+        "Humans",
+        "Neurodegenerative Diseases",
+        "Mitochondria",
+        "Biomarkers",
+        "Animals",
+        "Reactive Oxygen Species"
+      ],
+      "keywords": [
+        "ATP",
+        "Alzheimer",
+        "Huntington’s",
+        "Parkinson",
+        "amyotrophic lateral sclerosis",
+        "mitochondrial dysregulation",
+        "neurodegeneration"
+      ],
+      "collected_at": "2026-12-23T06:25:13Z",
+      "first_seen_at": "2026-12-23T06:25:13Z",
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43146220",
@@ -7466,6 +7552,37 @@
       "last_seen_at": "2026-12-04T01:22:14Z"
     },
     {
+      "id": "43225742",
+      "event_key": "pubmed:43225742",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Severe Dysphagia Associated With Anterior Cervical Osteophytes in an Elderly Patient: A Case Report.",
+      "authors": [
+        "Jitty Thomas Joseph",
+        "Maxim Harris",
+        "Sunil James",
+        "Pradeep Karunakaran Thozhuthumparambil"
+      ],
+      "journal": "Cureus",
+      "publication_date": "2026-11-21",
+      "pmid": "43225742",
+      "doi": "10.7759/cureus.120050",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43225742/",
+      "abstract": "Dysphagia is a frequent clinical concern in older adults and may arise from neurological disorders, age-related changes in swallowing function, or structural abnormalities. Anterior cervical osteophytes are an uncommon but clinically important cause of mechanical dysphagia resulting from extrinsic compression of the pharynx or esophagus. We report the case of an 86-year-old man with type 2 diabetes mellitus, previous stroke, and carotid endarterectomy who presented with progressive dysphagia and significant weight loss. Initial investigations focused on excluding malignancy and neurological causes. Upper gastrointestinal endoscopy was unsuccessful because the endoscope could not be advanced, raising suspicion of a mechanical obstruction. A barium swallow demonstrated marked extrinsic esophageal compression by anterior cervical osteophytes, accompanied by significant aspiration. Subsequent videofluoroscopic swallowing study confirmed severe oropharyngeal dysphagia with pharyngeal pooling and aspiration. Cervical spine imaging revealed large anterior osteophytes, reported at C5-C6 on barium swallow, attributed to degenerative cervical spine disease. The patient developed recurrent aspiration pneumonia and severe malnutrition. Surgical intervention was discussed but declined. Following an initial refusal of long-term enteral feeding, the patient subsequently underwent radiologically inserted gastrostomy for nutritional support. Despite supportive management, he died at home approximately one month after discharge. This case highlights the importance of considering anterior cervical osteophytes as a potential contributor to progressive dysphagia in older adults, particularly when multiple underlying causes may coexist and alternative diagnoses, including malignancy and motor neuron disease, cannot be definitively excluded. The key lesson is the importance of identifying and addressing potentially reversible causes of dysphagia, even in patients with multiple comorbidities and diagnostic uncertainty, to prevent further clinical deterioration and preserve swallowing function where possible.",
+      "mesh_terms": [],
+      "keywords": [
+        "diffuse idiopathic skeletal hyperostosis (dish)",
+        "gastrointestinal obstruction",
+        "oropharyngeal dysphagia",
+        "osteophytes",
+        "sarcopenic dysphagia"
+      ],
+      "collected_at": "2026-12-23T06:25:13Z",
+      "first_seen_at": "2026-12-23T06:25:13Z",
+      "last_seen_at": "2026-12-23T06:25:13Z"
+    },
+    {
       "id": "43066866",
       "event_key": "pubmed:43066866",
       "source_id": "pubmed",
@@ -7537,7 +7654,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43141878",
@@ -12509,7 +12626,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "43071379",
@@ -23109,7 +23226,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-22T06:56:53Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "42876567",
@@ -27474,6 +27591,55 @@
       "last_seen_at": "2026-09-19T04:54:17Z"
     },
     {
+      "id": "43224217",
+      "event_key": "pubmed:43224217",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Higher total cholesterol and low-density lipoprotein as prognostic indicators of slower progression and prolonged survival in Chinese ALS patients: a cohort study.",
+      "authors": [
+        "YanXi Heng",
+        "JingSi Jiang",
+        "SiXing Chen",
+        "Min Deng"
+      ],
+      "journal": "BMC neurology",
+      "publication_date": "2026-09-15",
+      "pmid": "43224217",
+      "doi": "10.1186/s12883-026-05399-y",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224217/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disease with highly heterogeneous progression and limited prognostic biomarkers. Altered lipid metabolism has been implicated in ALS pathogenesis, but its prognostic value remains unclear. This study aimed to evaluate the associations between blood lipid levels and ALS progression and survival in a Chinese patient cohort.\n\nMETHODS: A retrospective cohort study was conducted on 1562 ALS patients from Peking University Third Hospital (2007-2016). Propensity score matching and multiple imputation were used to minimize selection bias and address missing data. Baseline lipid profiles were collected, including total cholesterol (TC), triglycerides (TG), high-density lipoprotein (HDL), low-density lipoprotein (LDL), LDL/HDL ratio, apolipoprotein A, apolipoprotein B, and lipoprotein a. The primary outcomes were ALS disease progression rate and survival. Associations were assessed using multivariate linear regression, Kaplan-Meier survival analysis, and Cox proportional hazards models. Sex-stratified analyses and mediation analyses for BMI were also performed.\n\nRESULTS: A total of 221 patients were ultimately included in the analyses. Higher baseline HDL and LDL levels were associated with delayed symptom onset (6.60 and 1.70 years per 1 mmol/L increase, respectively; P < 0.05). Elevated LDL (β = -0.137; P = 0.037) and LDL/HDL ratio (β = -0.149; P = 0.039) were nominally associated with slower functional decline. In male patients, higher total cholesterol and LDL were nominally associated with a lower risk of death or tracheotomy (HR = 0.573 and 0.495, respectively; P < 0.05), whereas no consistent survival associations were observed in female patients. Mediation analysis found no evidence that blood lipids mediated the relationship between BMI and survival.\n\nCONCLUSION: Higher LDL and TC levels showed potential associations with slower disease progression and longer observed survival in Chinese ALS patients, particularly in men. Blood lipids may serve as accessible prognostic biomarkers for ALS management. Further large-scale, multicenter studies are warranted to validate these findings and explore underlying mechanisms.",
+      "mesh_terms": [
+        "Humans",
+        "Amyotrophic Lateral Sclerosis",
+        "Male",
+        "Female",
+        "Disease Progression",
+        "Middle Aged",
+        "Prognosis",
+        "Retrospective Studies",
+        "Cholesterol",
+        "Aged",
+        "Cohort Studies",
+        "Lipoproteins, LDL",
+        "Biomarkers",
+        "China",
+        "Adult",
+        "Kaplan-Meier Estimate",
+        "East Asian People"
+      ],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Biomarker",
+        "Function decline",
+        "Lipids",
+        "Survival"
+      ],
+      "collected_at": "2026-12-23T06:25:13Z",
+      "first_seen_at": "2026-12-23T06:25:13Z",
+      "last_seen_at": "2026-12-23T06:25:13Z"
+    },
+    {
       "id": "42812195",
       "event_key": "pubmed:42812195",
       "source_id": "pubmed",
@@ -29736,6 +29902,51 @@
       "collected_at": "2026-09-18T19:15:01Z",
       "first_seen_at": "2026-09-18T19:15:01Z",
       "last_seen_at": "2026-09-21T05:18:38Z"
+    },
+    {
+      "id": "43224229",
+      "event_key": "pubmed:43224229",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Clinical implications of variants of uncertain significance identified by multi-gene panel analysis in Korean patients with amyotrophic lateral sclerosis.",
+      "authors": [
+        "Jin-Ah Kim",
+        "Jung-Joon Sung",
+        "Joowon Jang",
+        "Jong-Il Kim",
+        "Jee-Soo Lee",
+        "Moon-Woo Seong",
+        "Yoon-Ho Hong"
+      ],
+      "journal": "BMC neurology",
+      "publication_date": "2026-09-05",
+      "pmid": "43224229",
+      "doi": "10.1186/s12883-026-05294-6",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43224229/",
+      "abstract": "BACKGROUND: Amyotrophic lateral sclerosis (ALS) involves complex genetic contributions, leading to an increase in genetic screening in clinical practice. However, interpreting clinical relevance of variants of uncertain significance (VUS) and providing effective counseling remain challenging. This study aimed to evaluate the clinical relevance of VUS in Korean patients with ALS through comprehensive multi-gene panel analysis.\n\nMETHODS: We retrospectively analyzed genetic data from 379 ALS patients tested between January 2018 and December 2023. The multi-gene panel was expanded from 26 genes (2018-2021) to 44 genes (2022-2023). VUS were classified into high (VH) or low (VL) probability of pathogenicity based on 28 American College of Medical Genetics and Genomics criteria. Clinically actionable variants were defined as pathogenic, likely pathogenic (P/LP), or VH variants.\n\nRESULTS: Sixteen P/LP variants and 135 VUS were identified. While P/LP variant rates were comparable between the two panels (~ 4%), VUS were twice as high with the 44-gene panel. VH and clinically actionable variants were most prevalent in patients with onset before the age 40, with their proportions decreasing with age, whereas VL variants showed no age-related feature. The gene panel expansion had little impact on detecting clinically actionable variants in patients with onset age under 40 years (30% vs. 32%, p = 0.76), but increased the detection rate in those over 40 years (11% vs. 22%, p = 0.01).\n\nCONCLUSIONS: This study revealed onset age-dependent clinical implications of VUS and the utility of expanded multi-gene panel to improve the detection of clinically actionable variants particularly in late-onset patients.",
+      "mesh_terms": [
+        "Humans",
+        "Amyotrophic Lateral Sclerosis",
+        "Female",
+        "Male",
+        "Republic of Korea",
+        "Middle Aged",
+        "Retrospective Studies",
+        "Genetic Testing",
+        "Adult",
+        "Genetic Variation",
+        "Aged",
+        "Genetic Predisposition to Disease"
+      ],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Gene panel testing",
+        "Variant of uncertain significance"
+      ],
+      "collected_at": "2026-12-23T06:25:13Z",
+      "first_seen_at": "2026-12-23T06:25:13Z",
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "42764995",

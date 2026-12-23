@@ -1,12 +1,57 @@
 {
-  "updated_at": "2026-12-22T06:56:54Z",
+  "updated_at": "2026-12-23T06:25:13Z",
   "new_keys": [
-    "clinicaltrials:NCT08004217:2026-12-21",
-    "clinicaltrials:NCT07855211:2026-12-21",
-    "clinicaltrials:NCT07099066:2026-12-21",
-    "clinicaltrials:NCT08005569:2026-12-21"
+    "clinicaltrials:NCT07259980:2026-12-22",
+    "clinicaltrials:NCT07990801:2026-12-22"
   ],
   "items": [
+    {
+      "id": "NCT07990801",
+      "event_key": "clinicaltrials:NCT07990801:2026-12-22",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07990801",
+      "title": "Safety and Effectiveness of the Neuralink N1 Brain-Computer Interface for Neural Control of External Devices",
+      "sponsor": "Neuralink Corp",
+      "phase": [
+        "NA"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Device: N1 Implant",
+        "Device: R1 Robot"
+      ],
+      "start_date": "2026-11",
+      "last_update_date": "2026-12-22",
+      "url": "https://clinicaltrials.gov/study/NCT07990801",
+      "collected_at": "2026-12-23T06:25:13Z",
+      "first_seen_at": "2026-12-14T14:44:42Z",
+      "last_seen_at": "2026-12-23T06:25:13Z"
+    },
+    {
+      "id": "NCT07259980",
+      "event_key": "clinicaltrials:NCT07259980:2026-12-22",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07259980",
+      "title": "A Study to Learn More About the Long-Term Safety of Tofersen (Qalsody) in Participants With Superoxide Dismutase 1 (SOD-1) Amyotrophic Lateral Sclerosis (ALS)",
+      "sponsor": "Biogen",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Drug: Tofersen"
+      ],
+      "start_date": "2026-01-02",
+      "last_update_date": "2026-12-22",
+      "url": "https://clinicaltrials.gov/study/NCT07259980",
+      "collected_at": "2026-12-23T06:25:13Z",
+      "first_seen_at": "2026-12-23T06:25:13Z",
+      "last_seen_at": "2026-12-23T06:25:13Z"
+    },
     {
       "id": "NCT08005569",
       "event_key": "clinicaltrials:NCT08005569:2026-12-21",
@@ -29,7 +74,7 @@
       "url": "https://clinicaltrials.gov/study/NCT08005569",
       "collected_at": "2026-12-22T06:56:54Z",
       "first_seen_at": "2026-12-22T06:56:54Z",
-      "last_seen_at": "2026-12-22T06:56:54Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "NCT08004217",
@@ -55,7 +100,7 @@
       "url": "https://clinicaltrials.gov/study/NCT08004217",
       "collected_at": "2026-12-22T06:56:54Z",
       "first_seen_at": "2026-12-22T06:56:54Z",
-      "last_seen_at": "2026-12-22T06:56:54Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "NCT07855211",
@@ -80,7 +125,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07855211",
       "collected_at": "2026-12-22T06:56:54Z",
       "first_seen_at": "2026-10-03T05:37:06Z",
-      "last_seen_at": "2026-12-22T06:56:54Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "NCT07099066",
@@ -103,7 +148,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07099066",
       "collected_at": "2026-12-22T06:56:54Z",
       "first_seen_at": "2026-12-22T06:56:54Z",
-      "last_seen_at": "2026-12-22T06:56:54Z"
+      "last_seen_at": "2026-12-23T06:25:13Z"
     },
     {
       "id": "NCT07017946",
@@ -225,30 +270,6 @@
       "collected_at": "2026-12-18T05:47:00Z",
       "first_seen_at": "2026-12-18T05:47:00Z",
       "last_seen_at": "2026-12-20T05:31:01Z"
-    },
-    {
-      "id": "NCT07990801",
-      "event_key": "clinicaltrials:NCT07990801:2026-12-15",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT07990801",
-      "title": "Safety and Effectiveness of the Neuralink N1 Brain-Computer Interface for Neural Control of External Devices",
-      "sponsor": "Neuralink Corp",
-      "phase": [
-        "NA"
-      ],
-      "recruitment_status": "RECRUITING",
-      "intervention": [
-        "Device: N1 Implant",
-        "Device: R1 Robot"
-      ],
-      "start_date": "2026-11",
-      "last_update_date": "2026-12-15",
-      "url": "https://clinicaltrials.gov/study/NCT07990801",
-      "collected_at": "2026-12-15T19:46:10Z",
-      "first_seen_at": "2026-12-14T14:44:42Z",
-      "last_seen_at": "2026-12-18T05:47:00Z"
     },
     {
       "id": "NCT07290062",
