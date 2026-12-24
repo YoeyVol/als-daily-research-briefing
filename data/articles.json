@@ -1,11 +1,13 @@
 {
-  "updated_at": "2026-12-23T06:25:13Z",
+  "updated_at": "2026-12-24T06:35:23Z",
   "new_keys": [
-    "pubmed:43227373",
-    "pubmed:43226110",
-    "pubmed:43225742",
-    "pubmed:43224217",
-    "pubmed:43224229"
+    "pubmed:43234695",
+    "pubmed:43233480",
+    "pubmed:43231355",
+    "pubmed:43230746",
+    "pubmed:43232121",
+    "pubmed:43232108",
+    "pubmed:43232096"
   ],
   "items": [
     {
@@ -76,6 +78,149 @@
       "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
+      "id": "43234695",
+      "event_key": "pubmed:43234695",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Corrigendum to \"Supplementation with conjugated linoleic acid ameliorates the level of some Nrf2-activated systemic markers in patients with amyotrophic lateral sclerosis: a proof-of-principle study\" [Free Radic. Biol. Med. 250 (2026) 312-320].",
+      "authors": [
+        "T Biscardi",
+        "R Pepe",
+        "E Cortini",
+        "D Luongo",
+        "R Notariale",
+        "M Sharbafshaaer",
+        "F Trojsi",
+        "P Bergamo"
+      ],
+      "journal": "Free radical biology & medicine",
+      "publication_date": "2026-12-24",
+      "pmid": "43234695",
+      "doi": "10.1016/j.freeradbiomed.2026.12.024",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234695/",
+      "abstract": "",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-24T06:35:23Z",
+      "first_seen_at": "2026-12-24T06:35:23Z",
+      "last_seen_at": "2026-12-24T06:35:23Z"
+    },
+    {
+      "id": "43233480",
+      "event_key": "pubmed:43233480",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Modeling Time to Gastrostomy Intervention in Amyotrophic Lateral Sclerosis: Multicohort Longitudinal Trajectory and Survival Analysis.",
+      "authors": [
+        "Juan A Delgado-SanMartin",
+        "Varsha Gupta",
+        "Harry McDonough",
+        "Siying Jane Ong",
+        "Christopher McDermott",
+        "Dennis Wang"
+      ],
+      "journal": "JMIR medical informatics",
+      "publication_date": "2026-12-23",
+      "pmid": "43233480",
+      "doi": "10.2196/93953",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43233480/",
+      "abstract": "BACKGROUND: Harnessing longitudinal data for time-to-event analysis can provide valuable insights into disease progression and help plan clinical interventions for individual patients, with the goal of improving clinical outcomes and quality of life. However, real-world clinical data are characterized by missingness, inconsistencies, and heterogeneity, especially when datasets are aggregated from different sources.\n\nOBJECTIVE: To address the challenges of missingness, inconsistency, and heterogeneity in multisource data of degenerative disease, we propose a framework for explaining time-to-event predictions using multivariate longitudinal trajectories and apply it to time to gastrostomy in patients with amyotrophic lateral sclerosis (ALS).\n\nMETHODS: We analyzed data from 8586 patients with ALS using a 2-stage analytical approach. Joint latent class growth-discrete-time survival analysis was used to identify data-driven reference trajectories of functional decline. New patient markers were mapped to these clusters using Fréchet distances. Two survival models (Cox-PH and Cox XGBoost) and a regression model (XGBoost MAE-margin), using baseline demographics and functional decline features, were used to predict time to gastrostomy.\n\nRESULTS: Distinct classes of functional decline revealed that rapid deterioration in bulbar and swallowing functions is the most critical indicator for intervention, reaching a 50% probability of gastrostomy within 16 to 18 months. Bulbar, swallow, and ALSFRS-R (Revised ALS Functional Rating Scale) onset slopes were the primary predictors of time to gastrostomy. First, we fitted models using only 1 feature, determining that bulbar and swallow early \"onset slopes\" outperformed any model trained on baseline demographics alone, increasing the concordance index by 0.116 to 0.133 and decreasing the median absolute error by 38 to 73 days. The XGBoost MAE-margin regression model using onset slope was the best overall classifier, achieving a concordance index of 0.847 (IQR 0.835-0.860) and a median absolute error of 381 (IQR 361-401) days, which outperformed the clinical standard of identifying patients with more than 10% weight loss from baseline.\n\nCONCLUSIONS: Our framework addresses clinical data heterogeneity through principled feature extraction and unsupervised trajectory mapping, translating individual predictions into interpretable clinical narratives that support timely gastrostomy decisions and, more generally, time to intervention in degenerative diseases.",
+      "mesh_terms": [
+        "Humans",
+        "Amyotrophic Lateral Sclerosis",
+        "Gastrostomy",
+        "Female",
+        "Longitudinal Studies",
+        "Survival Analysis",
+        "Male",
+        "Middle Aged",
+        "Aged",
+        "Disease Progression",
+        "Time-to-Treatment",
+        "Predictive Learning Models"
+      ],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "disease progression",
+        "gastrostomy",
+        "longitudinal studies",
+        "machine learning",
+        "prognosis",
+        "survival analysis"
+      ],
+      "collected_at": "2026-12-24T06:35:23Z",
+      "first_seen_at": "2026-12-24T06:35:23Z",
+      "last_seen_at": "2026-12-24T06:35:23Z"
+    },
+    {
+      "id": "43231355",
+      "event_key": "pubmed:43231355",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Goal Attainment Scale Light Captures Clinically Meaningful Changes in Adolescents and Adults with Spinal Muscular Atrophy Treated with Risdiplam.",
+      "authors": [
+        "Nancy C Ñungo Garzón",
+        "Karolina Aragon-Gawinska",
+        "Inmaculada Pitarch Castellano",
+        "Teresa Sevilla",
+        "David Hervás",
+        "Juan F Vázquez Costa"
+      ],
+      "journal": "Neurology and therapy",
+      "publication_date": "2026-12-23",
+      "pmid": "43231355",
+      "doi": "10.1007/s40120-026-01113-9",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43231355/",
+      "abstract": "INTRODUCTION: This study aimed to evaluate the usefulness of the Goal Attainment Scale (GAS) light for assessing response to risdiplam in adolescents and adults with spinal muscular atrophy (SMA).\n\nMETHODS: In this population-based, longitudinal, ambispective study, patients with SMA aged ≥ 15 years were evaluated before and at 12 and 24 months after risdiplam initiation. Outcome measures included motor scales (SMA Functional Composite Score Revised [SMA-FCR]), pinch strength (MyoPinch), functional scales (Egen Klassifikation 2 [EK2], Amyotrophic Lateral Sclerosis Functional Rating Scale-Revised [ALSFRS-R]), patient and clinician global impression of change (PGIC and CGIC), and GAS light. Longitudinal changes were assessed using linear mixed-effects models adjusted for age and sex. The minimal detectable change (MDC) and anchor-based minimal clinically important change (MCIC; CGIC as anchor) of GAS light were calculated.\n\nRESULTS: Forty-four patients (median age 32 years; 56.8% female) were included: 31.8% non-sitters, 56.8% sitters, and 11.4% walkers. GAS light priorities were consistent with functional status. After 24 months of risdiplam treatment, motor outcomes showed non-significant improvements only in walkers, while functional scales improved significantly only in non-sitters. In contrast, GAS light improved significantly in all functional subgroups. According to the CGIC, 58.1% of patients were minimally improved, 29.0% unchanged, and 12.9% minimally worse at 24 months. The MCIC and MDC for GAS light were 6.5 and 10.65 points, respectively. Twenty of 31 evaluable patients (64.5%) exceeded the cohort-derived MCIC.\n\nCONCLUSION: GAS light is a feasible, patient-centred tool that complements standardised outcome measures in adult SMA by capturing meaningful changes across the functional spectrum where conventional scales lack sensitivity. Clinically meaningful improvements were observed in approximately two thirds of evaluable patients; however, as this was an observational, single-arm study, these improvements should not be directly attributed to risdiplam. Considering these limitations and the potential for bias, these findings require external validation in larger independent cohorts, ideally with blinded outcome assessment and an appropriate comparator.\n\nTRIAL REGISTRATION: ClinicalTrials.gov NCT07231549, retrospectively registered on 17 November 2025.",
+      "mesh_terms": [],
+      "keywords": [
+        "Goal Attainment Scale light",
+        "PROMs",
+        "Risdiplam",
+        "SMA-FCR",
+        "Spinal muscular atrophy"
+      ],
+      "collected_at": "2026-12-24T06:35:23Z",
+      "first_seen_at": "2026-12-24T06:35:23Z",
+      "last_seen_at": "2026-12-24T06:35:23Z"
+    },
+    {
+      "id": "43230746",
+      "event_key": "pubmed:43230746",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Condition-Matched Integrated NMR-CD Analysis by MCR-ALS Resolves Multistate Nucleic Acid Ensembles.",
+      "authors": [
+        "Naoya Iwano",
+        "Taiji Oyama",
+        "Masayuki Tera",
+        "Koji Sode",
+        "Kazuo Nagasawa",
+        "Kazunori Ikebukuro"
+      ],
+      "journal": "Small (Weinheim an der Bergstrasse, Germany)",
+      "publication_date": "2026-12-23",
+      "pmid": "43230746",
+      "doi": "10.1002/smll.77396",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43230746/",
+      "abstract": "Nucleic acids populate multiple interconverting conformations whose relative abundances shift with experimental conditions, yielding ensemble-averaged spectroscopic signals. When NMR and circular dichroism (CD) spectra are acquired under unmatched strand concentration or solution conditions, they may not report on the same conformational ensemble and cannot be quantitatively related to a shared set of spectroscopically distinguishable components. Here, we present an integrated NMR-CD framework based on multivariate curve resolution-alternating least squares (MCR-ALS) for resolving spectroscopically distinguishable components in condition-dependent nucleic acid ensembles. This framework jointly decomposes information-rich NMR and topology-sensitive CD datasets acquired from independently prepared samples with matched strand concentrations and buffer conditions by imposing shared relative-abundance profiles. The decomposition yields modality-specific pure-component spectra and relative-abundance profiles for the same resolved components, reducing competing side-by-side interpretations and enabling component-level relative-abundance estimation. Applied to telomeric DNA, the framework clarifies the basis of discrepancies between NMR- and CD-based structural assignments and quantifies how cation concentration, strand concentration, ligand binding, and pH shift resolved-component relative abundances. These results show that the examined telomeric sequences represent condition-dependent ensembles rather than single dominant topologies. Thus, this MCR-ALS-based integrated NMR-CD framework connects spectroscopic observables to multistate nucleic acid ensembles under matched conditions.",
+      "mesh_terms": [],
+      "keywords": [
+        "G‐quadruplexes",
+        "NMR spectroscopy",
+        "circular dichroism",
+        "conformational ensembles",
+        "multivariate curve resolution"
+      ],
+      "collected_at": "2026-12-24T06:35:23Z",
+      "first_seen_at": "2026-12-24T06:35:23Z",
+      "last_seen_at": "2026-12-24T06:35:23Z"
+    },
+    {
       "id": "43227373",
       "event_key": "pubmed:43227373",
       "source_id": "pubmed",
@@ -124,7 +269,7 @@
       ],
       "collected_at": "2026-12-23T06:25:13Z",
       "first_seen_at": "2026-12-23T06:25:13Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "43220947",
@@ -158,7 +303,7 @@
       "keywords": [],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "43219803",
@@ -195,7 +340,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "43217959",
@@ -327,7 +472,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "43217889",
@@ -395,7 +540,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "43205769",
@@ -467,7 +612,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "43199574",
@@ -2991,7 +3136,7 @@
       ],
       "collected_at": "2026-12-23T06:25:13Z",
       "first_seen_at": "2026-12-23T06:25:13Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "43146220",
@@ -7580,7 +7725,7 @@
       ],
       "collected_at": "2026-12-23T06:25:13Z",
       "first_seen_at": "2026-12-23T06:25:13Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "43066866",
@@ -7654,7 +7799,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "43141878",
@@ -12626,7 +12771,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "43071379",
@@ -23226,7 +23371,7 @@
       ],
       "collected_at": "2026-12-22T06:56:53Z",
       "first_seen_at": "2026-12-22T06:56:53Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "42876567",
@@ -27637,7 +27782,7 @@
       ],
       "collected_at": "2026-12-23T06:25:13Z",
       "first_seen_at": "2026-12-23T06:25:13Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "42812195",
@@ -29946,7 +30091,7 @@
       ],
       "collected_at": "2026-12-23T06:25:13Z",
       "first_seen_at": "2026-12-23T06:25:13Z",
-      "last_seen_at": "2026-12-23T06:25:13Z"
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "42764995",
@@ -32888,6 +33033,112 @@
       "collected_at": "2026-10-13T07:00:32Z",
       "first_seen_at": "2026-10-13T07:00:32Z",
       "last_seen_at": "2026-10-16T04:51:28Z"
+    },
+    {
+      "id": "43232121",
+      "event_key": "pubmed:43232121",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "MR-Guided Transmit/Receive Hemispherical Phased Array for Microbubble-Mediated Ultrasound Brain Therapy: Preclinical Evaluation and Initial Clinical Experience.",
+      "authors": [
+        "Ryan M Jones",
+        "Dallan McMahon",
+        "Pedro Saldanha-Castro",
+        "Yuexi Huang",
+        "Rohan Ramdoyal",
+        "Samuel Gunaseelan",
+        "Thomas Lin",
+        "Lorne Zinman",
+        "Agessandro Abrahao",
+        "Nir Lipsman",
+        "Kullervo Hynynen"
+      ],
+      "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+      "publication_date": "2026-07-01",
+      "pmid": "43232121",
+      "doi": "10.1109/EMBC60369.2026.11836455",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43232121/",
+      "abstract": "The blood-brain barrier (BBB) limits delivery of therapeutics to the brain, posing a major challenge for treatment of brain cancer and neurodegenerative disease. Focused ultrasound (FUS) combined with intravenous microbubbles (MBs) can transiently and locally increase BBB permeability, but achieving safe, well-controlled large-volume exposures in humans remains challenging. We developed a clinical-prototype transmit/receive sparse hemispherical MR-guided FUS (MRgFUS) system with real-time 3D MB imaging-based feedback control. Pre-clinical testing in twelve Yorkshire pigs through exvivo human calvaria $(n>1 0 0 0 0\\ \\text{targets})$ demonstrated repeated large-volume BBB permeability enhancement (∼5 cc per 250-target sonication, max per session ∼15 cc) without MRI-detectable tissue damage and minimal histological petechiae. In a first-in-human phase I trial (NCT07193953), four patients with amyotrophic lateral sclerosis (ALS) received single-session multi-point sonications (153-547 targets total, 4.1-12.7 cc) targeting the bilateral primary motor cortex (M1) following intravenous MB and immunoglobulin infusion. BBB permeability was successfully increased in all participants (contrast-enhanced T1-weighted signal increase 13% ± 3%), with restoration of barrier integrity at 24 hours and minor, transient T2*-weighted hypointensities observed in two patients, corresponding to 1-3% of the treated brain volume and resolving on follow-up imaging. These results demonstrate that this MRgFUS system enables safe, large-volume BBB permeability enhancement in both pre-clinical and early human studies, providing a versatile platform for targeted therapeutic delivery to the brain and supporting future clinical trials in both neurodegenerative and oncologic applications.",
+      "mesh_terms": [
+        "Microbubbles",
+        "Animals",
+        "Humans",
+        "Magnetic Resonance Imaging",
+        "Blood-Brain Barrier",
+        "Ultrasonic Therapy",
+        "Swine",
+        "Brain"
+      ],
+      "keywords": [],
+      "collected_at": "2026-12-24T06:35:23Z",
+      "first_seen_at": "2026-12-24T06:35:23Z",
+      "last_seen_at": "2026-12-24T06:35:23Z"
+    },
+    {
+      "id": "43232108",
+      "event_key": "pubmed:43232108",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Llama-4-ALS: a Locally Deployable LLM, Tuned with LoRa and Dynamic Hierarchical Data Augmentation, Supporting Speller-Based AAC for Individuals with ALS.",
+      "authors": [
+        "Pradyumna Rao",
+        "Jiazhen Hong",
+        "Weinan Wang",
+        "Laleh Najafizadeh"
+      ],
+      "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+      "publication_date": "2026-07-01",
+      "pmid": "43232108",
+      "doi": "10.1109/EMBC60369.2026.11836470",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43232108/",
+      "abstract": "Individuals with amyotrophic lateral sclerosis (ALS) experience severe motor and speech impairments that progressively limit communication, creating a critical need for efficient and reliable augmentative and alternative communication (AAC) systems. Among these systems, spellerbased AAC technologies that rely on text entry face practical and usability challenges due to slow response and limited flexibility in supporting efficient communication. To address these challenges, we present Llama-4-ALS, a locally deployable large language model (LLM) fine-tuned to the communication needs of individuals with ALS using low-rank adaptation (LoRA) and a dynamic hierarchical data augmentation strategy that trains the model to perform word completion (WC) and word prediction (WP) in realistic speller-based typing contexts. Local deployment provides an added benefit of improved user privacy relative to cloud-hosted LLMs. Compared to a general-purpose, cloud-hosted LLM (GPT-4o mini), simulation results show that Llama-4-ALS achieves, on average, a 35.4% increase in keystroke savings, a 66.2% reduction in the number of selections required to complete a sentence, and a 28.1% improvement in semantic performance. Overall, Llama-4-ALS represents a class of need-specific, locally deployable LLMs trained with task-aware data augmentation, demonstrating its potential to reduce interaction burden in speller-based AAC systems, with ALS serving as an example use case.",
+      "mesh_terms": [
+        "Amyotrophic Lateral Sclerosis",
+        "Humans",
+        "Large Language Models",
+        "Communication Devices for People with Disabilities"
+      ],
+      "keywords": [],
+      "collected_at": "2026-12-24T06:35:23Z",
+      "first_seen_at": "2026-12-24T06:35:23Z",
+      "last_seen_at": "2026-12-24T06:35:23Z"
+    },
+    {
+      "id": "43232096",
+      "event_key": "pubmed:43232096",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Comparing EMG Signal Metrics of High-Density Grid-Based and Wearable Electrodes.",
+      "authors": [
+        "Bradley A LeHoty",
+        "Nicholas J Tacca",
+        "David A Friedenberg",
+        "Sherif M Elbasiouny"
+      ],
+      "journal": "Annual International Conference of the IEEE Engineering in Medicine and Biology Society. IEEE Engineering in Medicine and Biology Society. Annual International Conference",
+      "publication_date": "2026-07-01",
+      "pmid": "43232096",
+      "doi": "10.1109/EMBC60369.2026.11837151",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43232096/",
+      "abstract": "High-density surface electromyography (HD-sEMG) enables non-invasive recording of motor unit activity with fine spatiotemporal resolution, making it an important tool for studying neuromuscular control and pathology. However, conventional grid-based HD-sEMG systems require meticulous electrode placement for targeted muscles, contributing to lengthy setup times and potential discomfort that limit use in populations with motor neuron disease (MND). In this pilot comparative evaluation study, we compare a wearable full-coverage HD-sEMG sleeve (Battelle NeuroLife RECLAIM) to a research-grade multichannel grid system (OT Bioelettronica Novecento+) during controlled isometric grip tasks in healthy adult participants. Using the same decomposition pipeline across modalities, we evaluated signal quality, motor unit yield, firing stability, and practical usability metrics. Results indicate that the wearable sleeve achieved comparable motor unit yield and firing stability metrics, with reduced setup times. These findings suggest that the NeuroLife RECLAIM EMG sleeve can serve as a complementary tool to conventional discrete HD-sEMG arrays, offering advantages in synergistic, comprehensive muscle coverage and reduced setup burden that are particularly beneficial for motor neuron disease research.",
+      "mesh_terms": [
+        "Humans",
+        "Electromyography",
+        "Electrodes",
+        "Wearable Electronic Devices",
+        "Adult",
+        "Male",
+        "Signal Processing, Computer-Assisted",
+        "Female",
+        "Motor Neurons"
+      ],
+      "keywords": [],
+      "collected_at": "2026-12-24T06:35:23Z",
+      "first_seen_at": "2026-12-24T06:35:23Z",
+      "last_seen_at": "2026-12-24T06:35:23Z"
     },
     {
       "id": "42782554",
