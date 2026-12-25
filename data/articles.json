@@ -1,13 +1,19 @@
 {
-  "updated_at": "2026-12-24T06:35:23Z",
+  "updated_at": "2026-12-25T06:48:10Z",
   "new_keys": [
-    "pubmed:43234695",
-    "pubmed:43233480",
-    "pubmed:43231355",
-    "pubmed:43230746",
-    "pubmed:43232121",
-    "pubmed:43232108",
-    "pubmed:43232096"
+    "pubmed:43240867",
+    "pubmed:43239872",
+    "pubmed:43239662",
+    "pubmed:43237217",
+    "pubmed:43235607",
+    "pubmed:43234913",
+    "pubmed:43236153",
+    "pubmed:43238155",
+    "pubmed:43238149",
+    "pubmed:43236315",
+    "pubmed:43236698",
+    "pubmed:43235456",
+    "pubmed:43235945"
   ],
   "items": [
     {
@@ -78,6 +84,131 @@
       "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
+      "id": "43240867",
+      "event_key": "pubmed:43240867",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Enhanced Neuronal Ketone-Body Metabolism in the Brain of Leprdb/db Mice with Obesity and Type 2 Diabetes.",
+      "authors": [
+        "Shalini Vidyadharan",
+        "Arun Kumar Sreemantula",
+        "Aparna Akella",
+        "K S Varadarajan",
+        "Sachin Singh",
+        "Jerald Mahesh Kumar",
+        "Arvind Kumar",
+        "Anant Bahadur Patel"
+      ],
+      "journal": "Neurochemistry international",
+      "publication_date": "2026-12-24",
+      "pmid": "43240867",
+      "doi": "10.1016/j.neuint.2026.106312",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43240867/",
+      "abstract": "Type 2 diabetes is associated with cognitive impairment, anxiety, and mood disorders. However, the impact of chronic hyperglycemia on cell type-specific cerebral energy metabolism remains poorly understood. Leprdb/db mice, a well-established model of severe obesity and type 2 diabetes, at 6 months of age, with age-matched controls, were evaluated for locomotor activity, anxiety-like behavior, and cerebral neurometabolism. Neuronal and astrocytic oxidative metabolism was evaluated in the cerebral cortex, hippocampus, and hypothalamus following administration of [2,4-13C2]β-hydroxybutyrate (BHB) and [2-13C]acetate, respectively, using state-of-the-art ex vivo1H-[13C]-nuclear magnetic resonance spectroscopy. The Leprdb/db mice exhibited reduced locomotor activity and an anxiety-like phenotype in the open field and elevated plus maze tests. Incorporation of 13C from [2,4-13C2]BHB into GluC4 and GABAC2 was significantly increased (p≤0.0177) in the hippocampus and hypothalamus of Leprdb/db mice compared with age-matched controls. This led to enhanced BHB oxidation in both glutamatergic and GABAergic neurons across the brain, with the greatest increase observed in the hypothalamus (glutamatergic: 0.136±0.045 vs 0.069±0.010 μmol/g/min, p=0.0028; GABAergic: 0.022±0.009 vs 0.009±0.001 μmol/g/min, p=0.0036). In contrast, 13C labeling of brain amino acids from [2-13C]acetate was unchanged, suggesting that astrocytic oxidative metabolism was not altered (p≥0.5805) in Leprdb/db mice. These metabolic changes were accompanied by increased hypothalamic expression of the neuronal glutamine transporter Snat2, Snat7 as well as Asct2, and reduced Snat5 expression. Additionally, hypothalamic Pomc transcript levels were reduced in these mice. These findings indicate enhanced neuronal oxidative metabolism and region-specific metabolic remodeling in the diabetic brain, a pattern that resembles early metabolic alterations reported in several neurodegenerative disorders, including Alzheimer's disease and amyotrophic lateral sclerosis.",
+      "mesh_terms": [],
+      "keywords": [
+        "(13)C NMR",
+        "Acetate",
+        "Astrocytes",
+        "GABA",
+        "Glutamate",
+        "Hypothalamus",
+        "TCA Cycle"
+      ],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
+    },
+    {
+      "id": "43239872",
+      "event_key": "pubmed:43239872",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Dynamic Rearrangement of Residue-Nucleotide Contacts and Nonspecific Hydrogen Bonding in the Fuzzy FUS RGG1-U5 RNA Complex.",
+      "authors": [
+        "Soichiro Kijima",
+        "Yoshie Iijima",
+        "Akio Kitao"
+      ],
+      "journal": "The journal of physical chemistry. B",
+      "publication_date": "2026-12-24",
+      "pmid": "43239872",
+      "doi": "10.1021/acs.jpcb.6c07311",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239872/",
+      "abstract": "Intrinsically disordered proteins drive liquid-liquid phase separation (LLPS) through dynamic interactions with RNA, known as fuzzy interactions, yet the molecular mechanisms underlying fuzzy complex formation remain poorly understood. Here, we investigated the interactions between a fragment of the wild-type (WT) RGG1 region (Y239-G249) of Fused in Sarcoma (FUS) and a five-nucleotide oligouracil (U5), as well as the corresponding complexes containing the amyotrophic lateral sclerosis (ALS)-associated mutation R244C and functional mutations R244A and R244K, using conventional molecular dynamics, molecular docking, Parallel Cascade Selection Molecular Dynamics (PaCS-MD) simulations, and Markov state modeling. Analysis of the free energy landscapes suggested that the fuzzy interactions involve the dynamic rearrangement of residue-nucleotide contact patterns, which interconverted over low free energy barriers in all complexes. A quantitative measure of landscape interconnectivity based on total persistence did not differ significantly between the WT complex and any of the mutant complexes. Residue 244 formed hydrogen bonds with U5 nonspecifically with respect to atom pairs, and its substitution shortened the lifetime of the contacts at this position and, for R244A and R244C, reduced their number. These findings provide a molecular framework for understanding how dynamic intermolecular contacts generate fuzzy protein-RNA interactions in an isolated 1:1 fragment-U5 system. We propose that this fuzziness may contribute to the multivalent assembly of longer protein-RNA complexes and biomolecular condensates.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
+    },
+    {
+      "id": "43239662",
+      "event_key": "pubmed:43239662",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "SERF1A regulates FUS condensation and stress granule dynamics through RNA-dependent interactions.",
+      "authors": [
+        "Ting Wang",
+        "Yanyang Zhao",
+        "Fangxian Chen",
+        "Kaihui Peng",
+        "Alexander V Fonin",
+        "Xiangyan Shi",
+        "Shi-Zhong Luo"
+      ],
+      "journal": "Acta biochimica et biophysica Sinica",
+      "publication_date": "2026-12-24",
+      "pmid": "43239662",
+      "doi": "10.3724/abbs.2026229",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43239662/",
+      "abstract": "Reduced condensate dynamics are widely assumed to promote pathological aggregation, particularly in stress granules enriched with disease-associated RNA-binding proteins. However, whether this relationship is intrinsically coupled remains unclear. Here, we identify the mammalian small EDRK-rich factor 1A (SERF1A) as a stress granule component that modulates the condensation behavior of the amyotrophic lateral sclerosis-associated RNA-binding protein fused in sarcoma (FUS). Using cellular analyses and reconstituted systems, we show that SERF1A modulates FUS condensation through RNA-dependent interactions. SERF1A reduces the molecular mobility of FUS within condensates while decreasing insoluble FUS accumulation and cytotoxicity under stress conditions. In reconstituted systems, RNA availability strongly influences the interaction between SERF1A and FUS, and disruption of RNA binding impairs the ability of SERF1A to promote co-condensation with FUS. In primary rat spinal cord neurons, SERF1A alleviates FUS-induced neuronal damage and reduces cytoplasmic mislocalization of mutant FUS. Together, these findings identify SERF1A as an RNA-dependent regulator of stress granule organization and suggest that reduced condensate dynamics are not intrinsically coupled to pathological aggregation in stress granules.",
+      "mesh_terms": [],
+      "keywords": [
+        "FUS",
+        "RNA",
+        "intrinsically disordered proteins",
+        "protein aggregation",
+        "stress granules"
+      ],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
+    },
+    {
+      "id": "43237217",
+      "event_key": "pubmed:43237217",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Wavelet-enhanced deep learning for early differential diagnosis of ALS and myopathy from surface EMG: A subject-wise validated framework.",
+      "authors": [
+        "Akbar Hojjati Najafabadi",
+        "Parastoo Namdarian",
+        "Mohammad Vali"
+      ],
+      "journal": "Technology and health care : official journal of the European Society for Engineering and Medicine",
+      "publication_date": "2026-12-24",
+      "pmid": "43237217",
+      "doi": "10.1177/09287329261516558",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43237217/",
+      "abstract": "BackgroundAccurate differential diagnosis of Amyotrophic Lateral Sclerosis (ALS) and myopathy remains challenging due to overlapping electromyographic (EMG) features, and conventional manual interpretation introduces subjectivity and potential diagnostic inaccuracies.ObjectiveThis study proposes a hybrid framework integrating Discrete Wavelet Transform (DWT) with a 1D Convolutional Neural Network (CNN) for automated, accurate three-class classification (healthy, ALS, myopathy) using surface EMG signals.MethodsData from 300 participants (100 per class) were collected at Baqiyatallah Hospital, Tehran. For each subject, 15-s isometric contractions from three muscles (first dorsal interosseous, biceps, tibialis anterior) were recorded at 2000 Hz. After preprocessing, Daubechies-4 (5-level) DWT coefficients and statistical features were extracted and fed into a custom 1D-CNN. The model was evaluated using a rigorous subject-wise 5-fold cross-validation protocol to prevent data leakage.ResultsThe proposed model achieved a mean classification accuracy of 97.8% ± 0.6%, with per-class recall of 99.0% (healthy), 97.0% (ALS), and 97.8% (myopathy). This significantly outperformed a baseline CNN (84.0%) and conventional machine learning models such as Random Forest (94.0%). Notably, only one ALS case was misclassified as healthy, underscoring clinical safety, and an inference time of 42 ms on CPU supports near real-time application.ConclusionDWT-enhanced deep learning significantly improves diagnostic robustness and accuracy, offering a highly promising, computationally efficient tool for computer-aided neuromuscular diagnosis in clinical settings.",
+      "mesh_terms": [],
+      "keywords": [
+        "Neuromuscular disorders",
+        "computer-aided diagnosis",
+        "convolutional neural networks (CNNs)",
+        "discrete wavelet transform",
+        "electromyography (EMG)"
+      ],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
+    },
+    {
       "id": "43234695",
       "event_key": "pubmed:43234695",
       "source_id": "pubmed",
@@ -104,7 +235,69 @@
       "keywords": [],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-24T06:35:23Z"
+      "last_seen_at": "2026-12-25T06:48:10Z"
+    },
+    {
+      "id": "43235607",
+      "event_key": "pubmed:43235607",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Targeting selective extracellular export of mature microRNAs in neurodegenerative diseases: mechanisms, therapeutic opportunities and translational barriers.",
+      "authors": [
+        "Kamalika Mukherjee",
+        "Suvendra N Bhattacharyya"
+      ],
+      "journal": "Expert opinion on therapeutic targets",
+      "publication_date": "2026-12-23",
+      "pmid": "43235607",
+      "doi": "10.1080/14728222.2026.2784665",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235607/",
+      "abstract": "INTRODUCTION: Neurodegeneration combines proteostatic, mitochondrial, synaptic and inflammatory disturbances with altered gene regulation. MicroRNAs (miRNAs) function primarily as post-transcriptional regulators; their activity is also governed by intracellular retention, degradation and extracellular export. Whether selective extracellular mature-miRNA export is a therapeutic control point rather than a consequence of injury remains uncertain.\n\nAREAS COVERED: We distinguish nuclear precursor-miRNA transport from extracellular release of mature miRNAs and review RNA-binding proteins, sequence motifs, organelle routing and neuron-glia extracellular-vesicle (EV) communication. Mechanisms involving HuR/ELAVL1, HuD/ELAVL4 and other sorting factors are critically assessed. We compare direct miRNA intervention, natural or engineered EVs, selective export modulation and synthetic lipid carriers, emphasizing evidence quality and translational limitations.\n\nEXPERT OPINION: Selective miRNA routing could act as a cell-state-dependent rheostat, influencing both donor-cell repression and signals reaching recipient cells. This hypothesis remains preclinical. Validation requires causal tests in disease-relevant central nervous system (CNS) models, quantification of functional cargo delivery and recipient-cell target engagement, comparison with synthetic carriers, and reproducible manufacture and safety assessment. Broad EV inhibition or ELAVL suppression is unlikely to provide the necessary selectivity without further mechanistic definition.",
+      "mesh_terms": [],
+      "keywords": [
+        "alzheimer disease",
+        "amyotrophic lateral sclerosis",
+        "extracellular vesicles",
+        "intercellular communication",
+        "microRNA",
+        "neurodegenerative diseases",
+        "neuroinflammation",
+        "parkinson disease",
+        "post-transcriptional regulation",
+        "therapeutic targeting"
+      ],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
+    },
+    {
+      "id": "43234913",
+      "event_key": "pubmed:43234913",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "The gut microbiome modulates the progression of amyotrophic lateral sclerosis.",
+      "authors": [
+        "M Emilia Panzetta",
+        "Katherine D Mueller",
+        "Jason W Arnold",
+        "Raquel Perry",
+        "Yang Liu",
+        "Richard Bedlack",
+        "Raphael H Valdivia"
+      ],
+      "journal": "Nature microbiology",
+      "publication_date": "2026-12-23",
+      "pmid": "43234913",
+      "doi": "10.1038/s41564-026-02561-7",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43234913/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a devastating neurodegenerative disease that can progress at varying rates between and within patients. However, the factors that influence progression rates remain largely unknown. Here we report distinct microbiome and metabolomic signatures associated with ALS progression. Rapid progression rates were transferable to a genetic mouse model of ALS following a faecal microbiota transplant from patients with accelerated disease. Focusing on microbial and metabolic markers shared by faecal microbiota transplant donors and mouse recipients, we identified Phocaeicola vulgatus as a microbial biomarker of slow progression. We found strain-level differences in P. vulgatus among patients with ALS and isolated a strain that delayed the onset and reduced the severity of motor dysfunction in mice, partially recapitulating the serum metabolic profiles of slow progressors. These findings link the gut microbiota to ALS progression and provide a potential therapeutic route using P. vulgatus strains and associated metabolites.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "43233480",
@@ -152,7 +345,7 @@
       ],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-24T06:35:23Z"
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "43231355",
@@ -185,7 +378,7 @@
       ],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-24T06:35:23Z"
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "43230746",
@@ -218,7 +411,7 @@
       ],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-24T06:35:23Z"
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "43227373",
@@ -269,7 +462,7 @@
       ],
       "collected_at": "2026-12-23T06:25:13Z",
       "first_seen_at": "2026-12-23T06:25:13Z",
-      "last_seen_at": "2026-12-24T06:35:23Z"
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "43220947",
@@ -511,6 +704,38 @@
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
       "last_seen_at": "2026-12-23T06:25:13Z"
+    },
+    {
+      "id": "43236153",
+      "event_key": "pubmed:43236153",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Symptoms viewed as priorities for future drug treatments by people with amyotrophic lateral sclerosis: findings from a 759-person cross-sectional survey.",
+      "authors": [
+        "Ilse Peterson",
+        "Amanda A Lee",
+        "Ramaa Chitale",
+        "Jillian K Brady",
+        "Kaitlyn Pierce",
+        "Ruben P A van Eijk",
+        "Kuldip D Dave",
+        "Sarah Parvanta"
+      ],
+      "journal": "BMJ neurology open",
+      "publication_date": "2026-12-17",
+      "pmid": "43236153",
+      "doi": "10.1136/bmjno-2026-001768",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236153/",
+      "abstract": "OBJECTIVE: Patient-focused outcome measurement requires understanding what aspects of health and treatment impacts are meaningful to people with lived experience of disease. To inform patient-focused outcome measurement in amyotrophic lateral sclerosis (ALS), the ALS Association surveyed US-based people with ALS about the symptoms that they most want to see addressed by future treatments, and then mapped results to recently published conceptual models of ALS signs, symptoms and health impacts.\n\nMETHODS: Participants were asked, with closed-ended questions, to identify their top treatment priorities from a list of nine items: salivation, speaking, swallowing, shoulder and arm strength, hand and finger strength, lower body strength, breathing ability, digestion and cognitive function. All participants were also asked an open-ended question about other symptoms of ALS that they would like addressed by future drug treatments. Responses were collected from 2 April to 31 May 2024. Quantitative data were analysed to identify top treatment priorities and assess correlations with disease onset and affected domains. Free-text responses were analysed with hybrid coding. Treatment priorities identified in the closed-ended and open-ended questions were mapped to three recently published conceptual models.\n\nRESULTS: 759 people with ALS and proxies answered a treatment priorities question. Breathing ability was the most common top priority (51.5%). Priorities were associated with onset and affected domains (p<0.05). There was high consistency between signs and symptoms reported as treatment priorities in our research and concepts in models published by Curtis et al and Nowell et al, supporting their content validity with patient experience data from a large sample.\n\nCONCLUSIONS: This work expands understanding of the signs and symptoms that people with ALS view as priorities for drug treatments. It complements extant literature on meaningful aspects of health in ALS and, with existing conceptual models, can support patient-focused outcome measurement.",
+      "mesh_terms": [],
+      "keywords": [
+        "ALS",
+        "QUALITY OF LIFE"
+      ],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "43219186",
@@ -1449,6 +1674,99 @@
       "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
+      "id": "43238155",
+      "event_key": "pubmed:43238155",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Connexin43 at the Crossroads of Autophagy and Disease.",
+      "authors": [
+        "Sun Kyeon Kim",
+        "Sebin Kim",
+        "Jihye Seo",
+        "Jiwoo Lee",
+        "Dahn Lim",
+        "Jina Kim",
+        "KyeongJin Kim",
+        "Seongju Lee"
+      ],
+      "journal": "Cells",
+      "publication_date": "2026-12-10",
+      "pmid": "43238155",
+      "doi": "10.3390/cells15242253",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238155/",
+      "abstract": "Connexin43 (Cx43), the most ubiquitously expressed gap junction protein, mediates intercellular communication through gap junction channels and hemichannels, and its abundance at the plasma membrane is tightly controlled by rapid turnover. While proteasomal and endo-lysosomal pathways have long been recognized as primary routes of Cx43 degradation, autophagy has emerged as an additional regulator of Cx43 stability and localization, acting through mechanisms involving ubiquitination and endocytic trafficking. Conversely, Cx43 itself modulates autophagy under stress conditions such as hypoxia and oxidative stress, pointing to a reciprocal relationship between Cx43 and the autophagy machinery. Disruption of this Cx43-autophagy axis has been increasingly implicated in cancer and neurodegenerative disorders such as Alzheimer's disease, Parkinson's disease, and amyotrophic lateral sclerosis. However, the extent and even the direction of Cx43 and autophagy alterations vary considerably depending on experimental conditions, cell type, and disease stage, which complicates interpretation across studies. Despite this heterogeneity, the Cx43-autophagy axis represents a potential therapeutic target, with strategies under investigation including Cx43 channel modulators, agents restoring Cx43 expression, and combination approaches with immune checkpoint inhibitors. In this review, we examine the mechanisms linking autophagy to Cx43 degradation, their dysregulation in cancer and neurodegenerative disease, and the context-dependent factors that shape these changes, and we discuss the therapeutic potential and current limitations of targeting this axis.",
+      "mesh_terms": [
+        "Humans",
+        "Autophagy",
+        "Connexin 43",
+        "Animals",
+        "Neurodegenerative Diseases",
+        "Neoplasms"
+      ],
+      "keywords": [
+        "autophagy",
+        "cancer",
+        "connexin43",
+        "hemichannel",
+        "neurodegenerative disease"
+      ],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
+    },
+    {
+      "id": "43238149",
+      "event_key": "pubmed:43238149",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Analysis of Peripheral Blood CD4+ T Cell Subset Dynamics and HLA-DR Expression in ALS Patients.",
+      "authors": [
+        "Mario Vázquez",
+        "Marco Antonio Fernandez",
+        "Belen Alvarez-Palomo",
+        "Iñaki Álvarez",
+        "Mónica Povedano",
+        "Manel Juan",
+        "Raúl Domínguez Rubio",
+        "Michael J Edel"
+      ],
+      "journal": "Cells",
+      "publication_date": "2026-12-10",
+      "pmid": "43238149",
+      "doi": "10.3390/cells15242246",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43238149/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a fatal neurodegenerative disease characterised by progressive motor neuron loss, for which no broadly effective disease-modifying treatment exists. It has been suggested that activated CD4+ T cells are elevated and regulatory T cell (Treg) numbers are reduced in ALS. However, the distribution of CD4+ T cell subsets, MHC class II (HLA-DR) expression across those subsets, and Treg subpopulation dynamics have not been characterised in relation to clinical disease progression. We performed an exploratory, observational, cross-sectional case-control study of peripheral blood from 74 individuals (35 healthy controls and 39 patients with sporadic or familial ALS, including three with primary lateral sclerosis [PLS]) in relation to disease progression rate (fast vs. slow), disease stage (early vs. late), site of onset (spinal vs. bulbar), and riluzole treatment status. After Benjamini-Hochberg correction, the data suggest that disease progression rate was associated with a polarisation-dependent shift in effector memory Th2-polarised CD4+ T cells and that Tregs were increased in fast compared with slow progressors, whereas naive-like Th1 and Th1/17 and terminally differentiated effector Th1/17 CD4+ T cells were reduced (q < 0.05). Effect estimates were similar after exclusion of the patients with PLS, although these differences no longer reached q < 0.05. These exploratory, hypothesis-generating data identify potential immunological correlates of ALS progression rate that require functional validation and replication in larger, prospective, longitudinal cohorts.",
+      "mesh_terms": [
+        "Humans",
+        "Amyotrophic Lateral Sclerosis",
+        "Female",
+        "Male",
+        "HLA-DR Antigens",
+        "CD4-Positive T-Lymphocytes",
+        "Middle Aged",
+        "Disease Progression",
+        "Case-Control Studies",
+        "Aged",
+        "T-Lymphocytes, Regulatory",
+        "Cross-Sectional Studies",
+        "T-Lymphocyte Subsets",
+        "Adult"
+      ],
+      "keywords": [
+        "CD4+ T cells",
+        "HLA-DR",
+        "MHC class II",
+        "amyotrophic lateral sclerosis",
+        "disease progression",
+        "regulatory T cells"
+      ],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
+    },
+    {
       "id": "43172712",
       "event_key": "pubmed:43172712",
       "source_id": "pubmed",
@@ -1585,6 +1903,44 @@
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
       "last_seen_at": "2026-12-13T13:45:03Z"
+    },
+    {
+      "id": "43236315",
+      "event_key": "pubmed:43236315",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Endolysosomal-autophagy dysfunction as a convergent mechanism across neurodegenerative diseases.",
+      "authors": [
+        "Shaymaa Madbouli Abdalla",
+        "Arsha Moorthy",
+        "Clayton Bryce Baer",
+        "Isabel Luna",
+        "Charles Henry Edmiston",
+        "Nash Singh",
+        "Bryce Britt",
+        "Young Mi Oh",
+        "Seong Won Lee"
+      ],
+      "journal": "Frontiers in molecular neuroscience",
+      "publication_date": "2026-12-09",
+      "pmid": "43236315",
+      "doi": "10.3389/fnmol.2026.1999842",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236315/",
+      "abstract": "Neurodegenerative diseases are clinically and genetically heterogeneous, yet many converge on failure of intracellular quality-control pathways that sort, transport, and degrade proteins and organelles. This review compares Huntington's disease (HD), Alzheimer's disease (AD), Parkinson's disease (PD), amyotrophic lateral sclerosis (ALS), frontotemporal degeneration (FTD), and retinal neurodegeneration from the perspective of endosomal trafficking, lysosomal function, and autophagy-dependent degradation. Across these disorders, disease-associated proteins and genetic risk factors disrupt distinct nodes of the endolysosomal-autophagy network, including cargo recognition in Huntington's disease, early endosomal and amyloid precursor protein (APP) trafficking in Alzheimer's disease, GBA1- and Leucine-rich repeat kinase 2 (LRRK2)-associated lysosomal and vesicular defects and impaired mitophagy in Parkinson's disease, C9ORF72- and TBK1-associated endolysosomal defects and impaired selective autophagy pathways in amyotrophic lateral sclerosis, GRN-, TMEM106B-, and C9ORF72-associated lysosomal dysfunction in frontotemporal degeneration, and lysosomal stress in retinal ganglion cells (RGCs) and retinal pigment epithelium (RPE). Despite disease-specific vulnerabilities, impaired lysosomal acidification, defective autophagic flux, abnormal endosomal trafficking, and reduced clearance of toxic proteins or damaged organelles emerge as shared pathogenic themes. These defects amplify synaptic dysfunction, mitochondrial stress, and neuroinflammation, thereby promoting progressive neuronal loss. Importantly, convergence across these disorders is primarily functional rather than necessarily molecular: distinct disease-associated factors perturb different components of the same degradative network. A comparative framework may help identify biomarkers and therapeutic strategies that restore degradative capacity while accounting for disease stage, cell type, and the specific step of the pathway that is impaired.",
+      "mesh_terms": [],
+      "keywords": [
+        "autophagy",
+        "endolysosomal system",
+        "lysosome",
+        "neurodegeneration",
+        "protein aggregation",
+        "proteostasis",
+        "retinal degeneration"
+      ],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "43161255",
@@ -3136,7 +3492,7 @@
       ],
       "collected_at": "2026-12-23T06:25:13Z",
       "first_seen_at": "2026-12-23T06:25:13Z",
-      "last_seen_at": "2026-12-24T06:35:23Z"
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "43146220",
@@ -7666,6 +8022,36 @@
       "last_seen_at": "2026-11-26T08:46:43Z"
     },
     {
+      "id": "43236698",
+      "event_key": "pubmed:43236698",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Transesophageal Echocardiography-Guided Cardiopulmonary Resuscitation: A Report of a Challenging Case.",
+      "authors": [
+        "Julien Higny",
+        "Jean-Philippe Henry"
+      ],
+      "journal": "Cureus",
+      "publication_date": "2026-11-22",
+      "pmid": "43236698",
+      "doi": "10.7759/cureus.120108",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43236698/",
+      "abstract": "Emergency ultrasound represents a fundamental skill in the current practice of critical care medicine. The use of transesophageal echocardiography (TEE) during cardiopulmonary resuscitation (CPR) may help to guide Advanced Life Support (ALS) efforts by identifying reversible pathologies and assessing myocardial contractility. This case report illustrates that point-of-care TEE can be instrumental in the diagnosis and treatment guidance of cardiac arrest and acute aortic syndrome. We describe the case of a 68-year-old man presenting after an out-of-hospital cardiac arrest. The initial rhythm was pulseless electrical activity (PEA). Upon admission to the emergency department, a point-of-care ultrasound (POCUS) followed by a TEE was performed. TEE was pivotal, demonstrating a severe pericardial effusion, an aortic dissection, and cardiac standstill during pulse checks. Given the prognosis and confirmed cardiac standstill, resuscitation efforts were discontinued. The future of ultrasound in cardiac arrest may lie in TEE, as a growing body of evidence supports its integration into resuscitation workflows and clinical decision-making.",
+      "mesh_terms": [],
+      "keywords": [
+        "aortic dissection syndrome",
+        "cardiac resuscitation",
+        "emergency department cpr",
+        "pocus (point of care ultrasound)",
+        "sudden cardiac arrest",
+        "transesophageal echocardiography (tee)"
+      ],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
+    },
+    {
       "id": "43111168",
       "event_key": "pubmed:43111168",
       "source_id": "pubmed",
@@ -7725,7 +8111,7 @@
       ],
       "collected_at": "2026-12-23T06:25:13Z",
       "first_seen_at": "2026-12-23T06:25:13Z",
-      "last_seen_at": "2026-12-24T06:35:23Z"
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "43066866",
@@ -21516,6 +21902,54 @@
       "last_seen_at": "2026-10-09T06:32:42Z"
     },
     {
+      "id": "43235456",
+      "event_key": "pubmed:43235456",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Somatic TARDBP variants identified in human brain with FTLD-TDP-C disrupt morphology and microglia numbers in zebrafish.",
+      "authors": [
+        "Leslie E Sanderson",
+        "Ana Rajicic",
+        "Herma C van der Linde",
+        "Merel O Mol",
+        "Shamiram Melhem",
+        "Tahsin Stefan Barakat",
+        "Jeroen G J van Rooij",
+        "Tjakko J van Ham",
+        "John C van Swieten"
+      ],
+      "journal": "Acta neuropathologica communications",
+      "publication_date": "2026-10-05",
+      "pmid": "43235456",
+      "doi": "10.1186/s40478-026-02417-5",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235456/",
+      "abstract": "Pathogenic germline variants in TARDBP can cause amyotrophic lateral sclerosis (ALS) and frontotemporal lobar degeneration with TDP-43 pathology (FTLD-TDP). Recently, we identified somatic TARDBP variants in the brains of two individuals with semantic dementia and FTLD-TDP type C pathology. These two somatic variants (L41F and R42H) were identified in the N-terminal domain of TARDBP, whereas the vast majority of functional studies so far have focused on C-terminal variants, in which other known pathogenic germline variants are located. We assessed the pathogenicity of the somatic N-terminal variants in vivo using zebrafish in direct comparison to germline TARDBP variants causing ALS and FTLD-TDP (P112H, K263E, and I383V). In line with in silico predictions, we show that somatic variant L41F is poorly tolerated in in vivo toxicity assays, resulting in a toxic gain-of-function when ubiquitously expressed. Furthermore, L41F showed substantial loss-of-function in rescue experiments performed in tardbp-deficient background. Germline variant K263E showed similar outcomes, while somatic variant R42H and germline variant I383V demonstrated lower levels of toxicity and loss-of-function in these assays. An increase in microglia was detected with overexpression of R42H mRNA compared to wild-type, indicating a potential immunogenic effect. Additionally, we created a novel germline N-terminal tardbp single amino acid deletion (G37del) in zebrafish, which caused severe morphological abnormalities. In conclusion, these data provide evidence of the pathogenicity of N-terminal variants, including L41F and R42H, found as somatic variants in FTLD-TDP C, and suggest that possibly germline variants in this domain may not be compatible with life. This might contribute to the absence of pathogenic N-terminal variants in patients, and further reinforces the importance of considering somatic contributions in FTLD-TDP.",
+      "mesh_terms": [
+        "Animals",
+        "Zebrafish",
+        "DNA-Binding Proteins",
+        "Microglia",
+        "Humans",
+        "Brain",
+        "Frontotemporal Lobar Degeneration",
+        "Animals, Genetically Modified",
+        "Zebrafish Proteins",
+        "Amyotrophic Lateral Sclerosis",
+        "Disease Models, Animal",
+        "TDP-43 Proteinopathies"
+      ],
+      "keywords": [
+        "TARDBP",
+        "Frontotemporal lobar degeneration",
+        "TDP-43",
+        "Zebrafish"
+      ],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
+    },
+    {
       "id": "42889786",
       "event_key": "pubmed:42889786",
       "source_id": "pubmed",
@@ -27782,7 +28216,7 @@
       ],
       "collected_at": "2026-12-23T06:25:13Z",
       "first_seen_at": "2026-12-23T06:25:13Z",
-      "last_seen_at": "2026-12-24T06:35:23Z"
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "42812195",
@@ -30091,7 +30525,7 @@
       ],
       "collected_at": "2026-12-23T06:25:13Z",
       "first_seen_at": "2026-12-23T06:25:13Z",
-      "last_seen_at": "2026-12-24T06:35:23Z"
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "42764995",
@@ -33073,7 +33507,7 @@
       "keywords": [],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-24T06:35:23Z"
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "43232108",
@@ -33103,7 +33537,7 @@
       "keywords": [],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-24T06:35:23Z"
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "43232096",
@@ -33138,7 +33572,7 @@
       "keywords": [],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-24T06:35:23Z"
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "42782554",
@@ -33223,6 +33657,31 @@
       "collected_at": "2026-09-18T19:15:01Z",
       "first_seen_at": "2026-09-18T19:15:01Z",
       "last_seen_at": "2026-09-21T05:18:38Z"
+    },
+    {
+      "id": "43235945",
+      "event_key": "pubmed:43235945",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Wrist and Elbow Clonus in Amyotrophic Lateral Sclerosis: A Rare Feature.",
+      "authors": [
+        "Siddharth Maheshwari",
+        "Rajinder K Dhamija",
+        "Mridula Singh",
+        "Sourav Hazra"
+      ],
+      "journal": "The Journal of the Association of Physicians of India",
+      "publication_date": "2026-05-01",
+      "pmid": "43235945",
+      "doi": "10.59556/japi.74.1479",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43235945/",
+      "abstract": "",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-25T06:48:10Z",
+      "first_seen_at": "2026-12-25T06:48:10Z",
+      "last_seen_at": "2026-12-25T06:48:10Z"
     },
     {
       "id": "42877417",
