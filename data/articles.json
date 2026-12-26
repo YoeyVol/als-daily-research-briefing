@@ -1,21 +1,70 @@
 {
-  "updated_at": "2026-12-25T06:48:10Z",
+  "updated_at": "2026-12-26T06:29:38Z",
   "new_keys": [
-    "pubmed:43240867",
-    "pubmed:43239872",
-    "pubmed:43239662",
-    "pubmed:43237217",
-    "pubmed:43235607",
-    "pubmed:43234913",
-    "pubmed:43236153",
-    "pubmed:43238155",
-    "pubmed:43238149",
-    "pubmed:43236315",
-    "pubmed:43236698",
-    "pubmed:43235456",
-    "pubmed:43235945"
+    "pubmed:43242092",
+    "pubmed:43241738",
+    "pubmed:43241661"
   ],
   "items": [
+    {
+      "id": "43242092",
+      "event_key": "pubmed:43242092",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Randomized, Double-Blind, Placebo-Controlled Study of Safety, Tolerability, Pharmacokinetics, and Pharmacodynamics of the PIKfyve Inhibitor VRG50635.",
+      "authors": [
+        "Lars M G Smits",
+        "Jules A A C Heuberger",
+        "Irene Choi",
+        "Robert H Scannevin",
+        "Alistair Stewart",
+        "Robert A Galemmo",
+        "Brian Shook",
+        "Bruce Morimoto",
+        "Sujata Sankar",
+        "Payal Nanavati",
+        "Philip H C Kremer",
+        "Diego Cadavid"
+      ],
+      "journal": "Clinical and translational science",
+      "publication_date": "2027-01-01",
+      "pmid": "43242092",
+      "doi": "10.1111/cts.70805",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242092/",
+      "abstract": "Restoring autophagy impairment implicated in amyotrophic lateral sclerosis by inhibiting PIKfyve, a lipid kinase regulating endolysosomal trafficking and autophagy, may provide therapeutic benefit. This first-in-human, Phase 1, randomized, double-blind, placebo-controlled study evaluated the safety, pharmacokinetics, and pharmacodynamics of VRG50635, an oral prodrug of the brain-penetrating PIKfyve inhibitor VRG50468, in healthy participants. Single oral doses (60-1600 mg) and multiple once-daily doses (200-1200 mg, for up to 14 days) were administered to 76 participants. VRG50635 was generally well tolerated following single doses up to 1600 mg and multiple doses up to 400 mg, with predominantly mild treatment-emergent adverse events. At the highest multiple-dose level (1200 mg), 3 of 10 participants were discontinued due to nausea, malaise, and vomiting. VRG50635 was rapidly converted to VRG50468. Exposure of VRG50468 increased dose-proportionally up to 1000 mg following single dosing and up to 400 mg following multiple dosing, with a pronounced food effect (8-fold high-fat meal; 4.5-fold low-fat meal). Cerebrospinal fluid-to-unbound plasma ratios ranged from 0.083 to 0.134, indicating central nervous system penetration. Plasma glycoprotein nonmetastatic melanoma protein B (GPNMB) showed an exposure-related treatment response, with the largest increase observed at the highest multiple-dose level, where tolerability was limited. GPNMB induction was also observed at lower exposures that were generally well tolerated. Overall, this study informed the exposure range to be evaluated in a subsequent clinical study in people with amyotrophic lateral sclerosis (NCT06215755). Trial Registration: Clinical trial registration: Study VGCS-50635-001 was registered as NL81735.056.22 (September 26, 2022).",
+      "mesh_terms": [
+        "Humans",
+        "Double-Blind Method",
+        "Male",
+        "Middle Aged",
+        "Female",
+        "Adult",
+        "Phosphoinositide-3 Kinase Inhibitors",
+        "Aged",
+        "Young Adult",
+        "Amyotrophic Lateral Sclerosis",
+        "Dose-Response Relationship, Drug",
+        "Prodrugs",
+        "Administration, Oral",
+        "Phosphatidylinositol 3-Kinases"
+      ],
+      "keywords": [
+        "ALS",
+        "GPNMB",
+        "PIKfyve",
+        "Phase 1 clinical trial",
+        "amyotrophic lateral sclerosis",
+        "first‐in‐human",
+        "glycoprotein nonmetastatic melanoma protein",
+        "placebo",
+        "randomized",
+        "safety"
+      ],
+      "collected_at": "2026-12-26T06:29:38Z",
+      "first_seen_at": "2026-12-26T06:29:38Z",
+      "last_seen_at": "2026-12-26T06:29:38Z"
+    },
     {
       "id": "43198543",
       "event_key": "pubmed:43198543",
@@ -118,7 +167,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43239872",
@@ -142,7 +191,7 @@
       "keywords": [],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43239662",
@@ -176,7 +225,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43237217",
@@ -206,7 +255,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43234695",
@@ -235,7 +284,38 @@
       "keywords": [],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
+    },
+    {
+      "id": "43241738",
+      "event_key": "pubmed:43241738",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Sleep-related breathing disorders in SBMA: high prevalence and paradoxical association between lower BMI and obstructive sleep apnea severity.",
+      "authors": [
+        "Ji-Ye Jeon",
+        "Youngji Han",
+        "Minsung Kang",
+        "Jin-Sung Park"
+      ],
+      "journal": "Journal of the neurological sciences",
+      "publication_date": "2026-12-23",
+      "pmid": "43241738",
+      "doi": "10.1016/j.jns.2026.126291",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241738/",
+      "abstract": "INTRODUCTION: Sleep-disordered breathing is an underrecognized complication of spinal and bulbar muscular atrophy (SBMA), but its clinical determinants remain poorly understood. We aimed to characterize sleep-disordered breathing in SBMA and identify clinical factors associated with obstructive sleep apnea (OSA) severity.\n\nMETHODS: Thirty-five adults with genetically confirmed SBMA were prospectively enrolled at a tertiary motor neuron disease center in South Korea and underwent full-night polysomnography. Clinical characteristics, pulmonary function, and polysomnographic parameters were evaluated according to the presence and severity of OSA.\n\nRESULTS: Sleep apnea was identified in 82.8% of patients, including OSA in 68.6% and central sleep apnea in 14.3%. Moderate-to-severe OSA was present in 31.4%. Among patients with OSA, those with moderate-to-severe OSA had significantly lower body mass index (BMI) than those with mild OSA (22.6 ± 1.6 vs. 25.7 ± 3.0 kg/m2, p = 0.008). BMI was inversely correlated with the apnea-hypopnea index (AHI) (r = -0.539, p = 0.010), whereas forced vital capacity (FVC) was not associated with AHI (r = -0.131, p = 0.562).\n\nDISCUSSION: Sleep apnea was common in SBMA, and greater OSA severity was associated with lower BMI, contrasting with the conventional obesity-related pattern of OSA. Conventional measures such as BMI and FVC may therefore not adequately reflect sleep-related respiratory involvement in SBMA.",
+      "mesh_terms": [],
+      "keywords": [
+        "Body mass index",
+        "Kennedy disease",
+        "Obstructive sleep apnea",
+        "Polysomnography",
+        "Spinal and bulbar muscular atrophy"
+      ],
+      "collected_at": "2026-12-26T06:29:38Z",
+      "first_seen_at": "2026-12-26T06:29:38Z",
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43235607",
@@ -269,7 +349,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43234913",
@@ -297,7 +377,7 @@
       "keywords": [],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43233480",
@@ -345,7 +425,7 @@
       ],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43231355",
@@ -378,7 +458,7 @@
       ],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43230746",
@@ -411,7 +491,43 @@
       ],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
+    },
+    {
+      "id": "43241661",
+      "event_key": "pubmed:43241661",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Solid-state NMR studies of aggregated forms of the T-cell intracellular Antigen-1 (TIA-1).",
+      "authors": [
+        "Tejaswini Pradhan",
+        "Riddhiman Sarkar",
+        "Nitin Kachariya",
+        "Kevin M Meighen-Berger",
+        "Purba Daripa",
+        "Magdalena Häupl",
+        "Nadine Schwierz",
+        "Matthias J Feige",
+        "Michael Sattler",
+        "Bernd Reif"
+      ],
+      "journal": "Journal of magnetic resonance (San Diego, Calif. : 1997)",
+      "publication_date": "2026-12-22",
+      "pmid": "43241661",
+      "doi": "10.1016/j.jmr.2026.108235",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43241661/",
+      "abstract": "The T-cell intracellular antigen-1 (TIA-1) is a multifunctional RNA-binding protein that regulates alternative pre-mRNA splicing in the nucleus, is involved in apoptosis, controls mRNA translation and stability in the cytoplasm, and acts as a core nucleating factor for stress granule assembly during cellular adversity. Mutations in the glutamine-rich domain (QRD) of TIA-1 can lead to amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), promoting phase separation and altering stress granule (SG) dynamics. As model for full-length TIA-1, a construct containing the three RNA recognition motifs RRM1, RRM2 and RRM3, as well as the first 44 residues of the QRD, referred to as RRM123-Q44, is employed. We find that RRM123-Q44 aggregates in a concentration-independent manner, while the aggregation for the QRD peptide Q44 follows the expected concentration dependent primary nucleation behaviour. EM images of Q44 and RRM123-Q44 aggregates yield both droplet-like structures and amyloid fibrils. We employ MAS solid-state NMR to identify the rigid core of these TIA-1 aggregates. By comparison of NMR spectra obtained for RRM123-Q44 and Q44, we find that only very few additional side-chain resonances, in particular serine specific correlations, are observed for RRM123-Q44 in the PDSD experiment. We show by mutation that the linker connecting RRM1 and RRM2 is immobilized and rigid in the solid-state. We further demonstrate that this linker affects the aggregation kinetics of RRM123-Q44. INEPT based experiments suggest that the RRM domains remain folded in the aggregated state. Motivated by this observation, we employ a recently published cryo-EM structure of the QRD to investigate the spatial organization of the RRM domains around a TIA-1 fibril core. Our MD simulations show that the conformational flexibility of the connecting loops allows the folded RRM domains to be accommodated around the densely packed amyloid core. We employ a combination of MAS solid-state NMR, Differential Interference Contrast (DIC) microscopy, Electron Microscopy (EM), Thioflavin T (ThT) aggregation assays and Molecular Dynamics simulations to support our findings.",
+      "mesh_terms": [],
+      "keywords": [
+        "Fibrils",
+        "Glutamine-rich domain (QRD)",
+        "Magic angle spinning (MAS) solid-state NMR (ssNMR)",
+        "RNA recognition motif (RRM)"
+      ],
+      "collected_at": "2026-12-26T06:29:38Z",
+      "first_seen_at": "2026-12-26T06:29:38Z",
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43227373",
@@ -735,7 +851,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43219186",
@@ -1713,7 +1829,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43238149",
@@ -1764,7 +1880,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43172712",
@@ -1940,7 +2056,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43161255",
@@ -8049,7 +8165,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43111168",
@@ -21947,7 +22063,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "42889786",
@@ -33507,7 +33623,7 @@
       "keywords": [],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43232108",
@@ -33537,7 +33653,7 @@
       "keywords": [],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "43232096",
@@ -33572,7 +33688,7 @@
       "keywords": [],
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "42782554",
@@ -33681,7 +33797,7 @@
       "keywords": [],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-25T06:48:10Z"
+      "last_seen_at": "2026-12-26T06:29:38Z"
     },
     {
       "id": "42877417",
