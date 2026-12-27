@@ -1,9 +1,9 @@
 {
-  "updated_at": "2026-12-26T06:29:38Z",
+  "updated_at": "2026-12-27T06:20:28Z",
   "new_keys": [
-    "pubmed:43242092",
-    "pubmed:43241738",
-    "pubmed:43241661"
+    "pubmed:43243099",
+    "pubmed:43242344",
+    "pubmed:43242235"
   ],
   "items": [
     {
@@ -63,7 +63,7 @@
       ],
       "collected_at": "2026-12-26T06:29:38Z",
       "first_seen_at": "2026-12-26T06:29:38Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43198543",
@@ -133,6 +133,122 @@
       "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
+      "id": "43243099",
+      "event_key": "pubmed:43243099",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Antisense oligonucleotide delivery to the brain using low intensity pulsed ultrasound-mediated blood-brain barrier opening: a preclinical study.",
+      "authors": [
+        "Pierre De Rossi",
+        "Naim Khedair",
+        "Thomas Vogels",
+        "Anne Guillou-Duvoid",
+        "Béline Jesson",
+        "Valérie Sylvain-Vidal",
+        "Véronique Vidal",
+        "Maarten Loos",
+        "Severine Boillée",
+        "Alexandre Carpentier",
+        "Olivier Pascual",
+        "Michael Canney"
+      ],
+      "journal": "Journal of controlled release : official journal of the Controlled Release Society",
+      "publication_date": "2026-12-26",
+      "pmid": "43243099",
+      "doi": "10.1016/j.jconrel.2026.115665",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43243099/",
+      "abstract": "Antisense oligonucleotides (ASOs) hold promises for treating severe brain diseases driven by genetic mutations or dysregulated gene expression. However, their clinical use is constrained by poor blood-brain barrier (BBB) permeability. To bypass the BBB, approved ASOs currently require repeated, invasive intrathecal injections into the cerebrospinal fluid (CSF); yet even then, only limited amounts of drug reach the brain parenchyma. In this work, we hypothesized that intravenous (IV) ASO administration combined with transient BBB opening via low-intensity pulsed ultrasound (LIPU) and microbubbles could deliver the ASO to the brain parenchyma. We then compared the resulting parenchymal exposure with that achieved by direct CSF injection. The SOD1-G93A transgenic mouse model of ALS was used to compare target gene product downregulation and ASO delivery by intracerebroventricular (ICV) versus IV + LIPU. Microscopy analyses confirmed ASO delivery to the motor cortex with uptake by cortical cells, including MAP2-positive neurons. Behavioral outcomes and neuroinflammation markers were assessed for tolerability. The ASO batch used was subsequently found to be pharmacologically inactive, so the present study addresses delivery and tolerability rather than efficacy. IV administration combined with LIPU increased the number of ASO-positive cells in the brain compared with IV injection alone (SHAM), although ICV injection labeled about 2 to 5 times more cells at a matched dose. Neuroinflammatory profiles were similar between the two approaches, showing no changes in microglial or astrocytic activation. Exploratory analyses of the spinal cord showed that LIPU-mediated BBB opening also increased the number of ASO-positive cells and the proportion of ASO-containing motoneurons relative to IV injection alone, suggesting that BBB opening in the brain could extend therapeutic delivery to broader regions of the central nervous system.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Antisense oligonucleotide",
+        "Exploratory",
+        "Preclinical research",
+        "Therapeutic delivery",
+        "Ultrasound-mediated blood-brain barrier opening"
+      ],
+      "collected_at": "2026-12-27T06:20:28Z",
+      "first_seen_at": "2026-12-27T06:20:28Z",
+      "last_seen_at": "2026-12-27T06:20:28Z"
+    },
+    {
+      "id": "43242344",
+      "event_key": "pubmed:43242344",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "The cognitive-behavioural architecture of amyotrophic lateral sclerosis.",
+      "authors": [
+        "Francesca Palumbo",
+        "Barbara Iazzolino",
+        "Cristina Moglia",
+        "Umberto Manera",
+        "Enrico Matteoni",
+        "Sara Cabras",
+        "Alessandra Maccabeo",
+        "Giorgio Pellegrino",
+        "Emilio Minerva",
+        "Daniela Pascariu",
+        "Vita Passidomo",
+        "Rosario Vasta",
+        "Gabriele Mora",
+        "Stefano Callegaro",
+        "Fabrizio D'Ovidio",
+        "Antonio Canosa",
+        "Andrea Calvo",
+        "Adriano Chiò"
+      ],
+      "journal": "Brain : a journal of neurology",
+      "publication_date": "2026-12-26",
+      "pmid": "43242344",
+      "doi": "10.1093/brain/awag444",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242344/",
+      "abstract": "Cognitive and behavioural impairment affects a substantial proportion of patients with amyotrophic lateral sclerosis (ALS), and is currently described through the categorical Strong consensus criteria. Whether cognitive-behavioural impairment is more appropriately represented as discrete diagnostic categories or as a continuous multidimensional structure remains unresolved. We used a dimensional, person-centred approach to characterise its latent structure in a large population-based cohort. We studied 777 patients (453 men, 324 women; mean age at assessment 65.5 years, SD 11.0) from the Piemonte and Valle d'Aosta Register for ALS, each assessed with the Edinburgh Cognitive and Behavioural ALS Screen and the Frontal Systems Behavior Scale. Seven cognitive and behavioural indicators were entered into a mixed-mode latent class model. Phenotypes were validated against an independent neuropsychological battery, the Strong 2017 classification, and characterised in an exploratory longitudinal subgroup. The latent structure was organised along two weakly associated cognitive and behavioural dimensions (Spearman ρ=0.21, approximately 7% shared variance), giving rise to four reproducible phenotypes: Preserved (33.2%), Cognitive-only (29.5%), Behavioural-only (24.6%), and Severe/FTD (12.7%). Behavioural impairment emerged as an independent axis rather than the severe end of cognitive impairment. The phenotypes were only moderately concordant with the Strong categories (Cramér's V=0.479), the latent model being systematically more sensitive to sub-threshold impairment, and C9orf72 was enriched in the Severe/FTD phenotype (odds ratio 2.61, 95% confidence interval 1.08-6.31). In an exploratory longitudinal subgroup, the dimensional representation detected clinically relevant impairment before it became categorically manifest: patients classified as normal by Strong but dimensionally impaired were substantially more likely to convert to abnormal Strong categories during follow-up (odds ratio 6.97). Behaviour in ALS is not simply severe cognition: it varies along its own axis. The cognitive-behavioural phenotype is better represented as a position within two weakly associated dimensions than as a discrete diagnostic category, consistent with cognitive and behavioural change reflecting partly autonomous components of ALS-associated frontotemporal neurodegeneration rather than successive stages of a single process. The Strong criteria classify patients; the dimensional model locates them, revealing an autonomous behavioural axis that categorical thresholds obscure.",
+      "mesh_terms": [],
+      "keywords": [
+        "ECAS",
+        "amyotrophic lateral sclerosis",
+        "behaviour",
+        "cognition",
+        "frontotemporal dementia",
+        "latent class analysis"
+      ],
+      "collected_at": "2026-12-27T06:20:28Z",
+      "first_seen_at": "2026-12-27T06:20:28Z",
+      "last_seen_at": "2026-12-27T06:20:28Z"
+    },
+    {
+      "id": "43242235",
+      "event_key": "pubmed:43242235",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Apparent QTc prolongation with Bazett correction in amyotrophic lateral sclerosis largely reflects heart-rate-related formula bias: a case-control study.",
+      "authors": [
+        "Jie Gao",
+        "Hao Wu",
+        "Yuchun Chen",
+        "Xueying Ding"
+      ],
+      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+      "publication_date": "2026-12-25",
+      "pmid": "43242235",
+      "doi": "10.1080/21678421.2026.2780575",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43242235/",
+      "abstract": "Objective: Resting heart rate (HR) is elevated in amyotrophic lateral sclerosis (ALS). The Bazett formula overestimates the corrected QT interval (QTc) at higher HRs; we assessed whether QTc prolongation in ALS reflects genuine repolarization abnormality or bias. Methods: In this case-control study, 317 ALS patients were compared with 317 age- and sex-matched controls. Patients were stratified by forced vital capacity. Multivariable linear regression used uncorrected QT as the dependent variable (model 1 adjusted for age, sex, body mass index, diabetes, and hypertension; model 2 additionally included HR). QT was corrected using the Bazett, Fridericia, and Framingham formulae. Results: HR was higher in ALS (79.5 vs. 71.3 bpm, p < 0.001). Uncorrected QT was shorter in ALS before HR adjustment (β = -13.52 ms, p < 0.001) but no longer differed after adjustment (β = -1.13 ms, p = 0.434); each 1-bpm increase shortened QT by 1.60 ms. Bazett-corrected QT (QTcB) was longer in ALS (425.2 vs. 417.6 ms, p < 0.001), but HR remained strongly associated with QTcB (β = 0.91 ms/bpm, p < 0.001), whereas Fridericia and Framingham showed no significant residual association with HR (both p > 0.6). QTcB-Fridericia divergence increased with worsening FVC%pred strata (p < 0.001), whereas Fridericia-corrected QT remained relatively stable. 85.2% of patients with prolonged QTcB were reclassified as normal using either formula. Conclusion: Bazett-corrected QTc prolongation in ALS may largely reflect HR-related bias rather than true prolongation of ventricular repolarization duration. Less HR-dependent formulae (e.g. Fridericia or Framingham) should be preferred.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Bazett formula",
+        "QT interval",
+        "electrocardiogram"
+      ],
+      "collected_at": "2026-12-27T06:20:28Z",
+      "first_seen_at": "2026-12-27T06:20:28Z",
+      "last_seen_at": "2026-12-27T06:20:28Z"
+    },
+    {
       "id": "43240867",
       "event_key": "pubmed:43240867",
       "source_id": "pubmed",
@@ -167,7 +283,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43239872",
@@ -191,7 +307,7 @@
       "keywords": [],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43239662",
@@ -225,7 +341,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43237217",
@@ -255,7 +371,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43234695",
@@ -315,7 +431,7 @@
       ],
       "collected_at": "2026-12-26T06:29:38Z",
       "first_seen_at": "2026-12-26T06:29:38Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43235607",
@@ -349,7 +465,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43234913",
@@ -377,7 +493,7 @@
       "keywords": [],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43233480",
@@ -527,7 +643,7 @@
       ],
       "collected_at": "2026-12-26T06:29:38Z",
       "first_seen_at": "2026-12-26T06:29:38Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43227373",
@@ -851,7 +967,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43219186",
@@ -1829,7 +1945,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43238149",
@@ -1880,7 +1996,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43172712",
@@ -2056,7 +2172,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43161255",
@@ -8165,7 +8281,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "43111168",
@@ -22063,7 +22179,7 @@
       ],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "42889786",
@@ -33797,7 +33913,7 @@
       "keywords": [],
       "collected_at": "2026-12-25T06:48:10Z",
       "first_seen_at": "2026-12-25T06:48:10Z",
-      "last_seen_at": "2026-12-26T06:29:38Z"
+      "last_seen_at": "2026-12-27T06:20:28Z"
     },
     {
       "id": "42877417",
