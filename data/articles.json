@@ -1,7 +1,57 @@
 {
-  "updated_at": "2026-12-28T07:14:43Z",
-  "new_keys": [],
+  "updated_at": "2026-12-29T07:34:32Z",
+  "new_keys": [
+    "pubmed:43250023",
+    "pubmed:43249696",
+    "pubmed:43248201",
+    "pubmed:43246779"
+  ],
   "items": [
+    {
+      "id": "43250023",
+      "event_key": "pubmed:43250023",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Separating Patient Expression From Caregiver Interpretation: A Qualitative Study of Proxy Evidence and Meaning-Making in Community Neuropalliative Care.",
+      "authors": [
+        "Ibrahim Aqtam",
+        "Mustafa Shouli",
+        "Adam Marawaa"
+      ],
+      "journal": "Journal of evaluation in clinical practice",
+      "publication_date": "2027-02-01",
+      "pmid": "43250023",
+      "doi": "10.1111/jep.70840",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250023/",
+      "abstract": "RATIONALE: Person-centred approaches to meaning in palliative care, including philosophical health dialogue (Sense-Making Interviews Looking at Elements of Philosophical Health, SMILE_PH), depend on patients being able to say what matters to them. In progressive neurological illness, this capacity declines, and clinicians and researchers rely increasingly on family caregivers. How such proxy accounts should be weighed as evidence is rarely made explicit.\n\nAIMS AND OBJECTIVES: To examine how meaning-making is expressed, interpreted and contested among people with progressive neurological illness, family caregivers and community clinicians, and to develop a procedure that keeps the source of each claim visible.\n\nMETHOD: Qualitative study in community settings across the West Bank, Palestine. Fifteen patients (Parkinson disease, dementia, amyotrophic lateral sclerosis, multiple sclerosis, progressive supranuclear palsy), eight family caregivers and ten clinicians took part in SMILE_PH-informed interviews in Arabic, analysed using reflexive thematic analysis informed by 4E cognition. Data were coded at three tiers: patient expression, caregiver interpretation and researcher interpretation.\n\nRESULTS: Three themes were developed. Patients expressed what mattered to them through speech and through bodily, relational and object-related responses whose meaning required interpretation. Caregivers acted as interpretive environments and carried substantial interpretive burden and uncertainty; clinicians named the risk of interpretive substitution, in which caregiver accounts come to stand in for the patient's own meaning. Some caregivers distinguished loss of articulation from loss of meaning, but counter-cases showed both loss of reflective engagement and caregiver underestimation of what a patient could express.\n\nCONCLUSION: Separating data provenance from analytic inference offers clinicians and researchers a simple discipline: before acting on a claim about what a patient means, establish whose account it rests on. Inability to articulate should not be equated with absence of meaning, nor should observers assume that they know what patients mean.",
+      "mesh_terms": [
+        "Humans",
+        "Caregivers",
+        "Qualitative Research",
+        "Female",
+        "Male",
+        "Palliative Care",
+        "Middle Aged",
+        "Aged",
+        "Nervous System Diseases",
+        "Proxy",
+        "Interviews as Topic",
+        "Patient-Centered Care"
+      ],
+      "keywords": [
+        "caregivers",
+        "neurodegenerative diseases",
+        "palliative care",
+        "patient‐centred care",
+        "philosophical health",
+        "proxy",
+        "qualitative research"
+      ],
+      "collected_at": "2026-12-29T07:34:31Z",
+      "first_seen_at": "2026-12-29T07:34:31Z",
+      "last_seen_at": "2026-12-29T07:34:31Z"
+    },
     {
       "id": "43242092",
       "event_key": "pubmed:43242092",
@@ -166,7 +216,7 @@
       ],
       "collected_at": "2026-12-27T06:20:28Z",
       "first_seen_at": "2026-12-27T06:20:28Z",
-      "last_seen_at": "2026-12-28T07:14:43Z"
+      "last_seen_at": "2026-12-29T07:34:31Z"
     },
     {
       "id": "43242344",
@@ -212,7 +262,7 @@
       ],
       "collected_at": "2026-12-27T06:20:28Z",
       "first_seen_at": "2026-12-27T06:20:28Z",
-      "last_seen_at": "2026-12-28T07:14:43Z"
+      "last_seen_at": "2026-12-29T07:34:31Z"
     },
     {
       "id": "43242235",
@@ -242,7 +292,7 @@
       ],
       "collected_at": "2026-12-27T06:20:28Z",
       "first_seen_at": "2026-12-27T06:20:28Z",
-      "last_seen_at": "2026-12-28T07:14:43Z"
+      "last_seen_at": "2026-12-29T07:34:31Z"
     },
     {
       "id": "43240867",
@@ -1455,6 +1505,54 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43249696",
+      "event_key": "pubmed:43249696",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Reduced upper cervical spinal cord cross-sectional area in flail arm syndrome: a potential imaging feature for differentiating it from cervical spondylotic myelopathy.",
+      "authors": [
+        "Xuejun Guo",
+        "Qian You",
+        "Zuchang Li",
+        "Guangyao Wang",
+        "Ying Li",
+        "Ming Jiang",
+        "Xin Yan",
+        "Hongtao Hu"
+      ],
+      "journal": "Frontiers in neurology",
+      "publication_date": "2026-12-14",
+      "pmid": "43249696",
+      "doi": "10.3389/fneur.2026.2024624",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43249696/",
+      "abstract": "OBJECTIVE: Flail arm syndrome (FAS) is a distinct clinical variant of amyotrophic lateral sclerosis, characterized by progressive upper-limb weakness and wasting. Differentiating FAS from cervical spondylotic myelopathy (CSM) can be challenging because of their overlapping clinical presentations. We investigated upper cervical spinal cord cross-sectional area (CSA) in FAS and its potential value for distinguishing FAS from CSM.\n\nMETHODS: Twenty-five patients with FAS, 25 with CSM, and 25 healthy controls (HC) were included, with both comparison groups individually age- and sex-matched to the FAS group. CSA was assessed at the C1-C3 levels using the Spinal Cord Toolbox, and mean CSA (mCSA) was calculated. Group differences, correlations with clinical variables, and diagnostic performance were analyzed.\n\nRESULTS: mCSA differed significantly among the three groups (p = 0.002), with the lowest values in FAS. mCSA was lower in FAS than in CSM (p = 0.047) and HC (p = 0.002). After adjustment for MRI field strength, mCSA remained significantly lower in FAS than in both CSM (p = 0.048) and HC (p = 0.003). Level-specific analyses showed significant differences at C2 (p = 0.013) and C3 (p < 0.001), but not at C1. Within the FAS group, mCSA was positively correlated with the upper-limb Medical Research Council sum score (Spearman's ρ = 0.530, p = 0.006), but not with disease duration. For differentiating FAS from CSM, mCSA yielded an AUC of 0.709 (95% CI: 0.563 to 0.854), with 84.0% sensitivity and 60.0% specificity at a cutoff of 74.61 mm2.\n\nCONCLUSION: FAS is associated with upper cervical spinal cord atrophy, with greater reductions toward the caudal upper cervical cord. The positive association between mCSA and upper-limb muscle strength suggests that CSA may reflect clinically relevant motor involvement in FAS. mCSA across the C1-C3 levels may provide complementary information for differentiating FAS from CSM.",
+      "mesh_terms": [
+        "Humans",
+        "Female",
+        "Diagnosis, Differential",
+        "Spondylosis",
+        "Magnetic Resonance Imaging",
+        "Male",
+        "Middle Aged",
+        "Cervical Cord",
+        "Aged",
+        "Amyotrophic Lateral Sclerosis",
+        "Spinal Cord Diseases",
+        "Cervical Vertebrae"
+      ],
+      "keywords": [
+        "cervical spinal cord",
+        "cervical spondylotic myelopathy",
+        "cross-sectional area",
+        "differential diagnosis",
+        "flail arm syndrome"
+      ],
+      "collected_at": "2026-12-29T07:34:31Z",
+      "first_seen_at": "2026-12-29T07:34:31Z",
+      "last_seen_at": "2026-12-29T07:34:31Z"
+    },
+    {
       "id": "43188780",
       "event_key": "pubmed:43188780",
       "source_id": "pubmed",
@@ -1856,6 +1954,89 @@
       "collected_at": "2026-12-13T13:45:03Z",
       "first_seen_at": "2026-12-13T13:45:03Z",
       "last_seen_at": "2026-12-16T11:52:48Z"
+    },
+    {
+      "id": "43248201",
+      "event_key": "pubmed:43248201",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Metabolic effects of rapamycin in amyotrophic lateral sclerosis patients: secondary analysis of an RCT.",
+      "authors": [
+        "Elisabetta Zucchi",
+        "Federico Banchelli",
+        "Ilaria Martinelli",
+        "Giulia Gianferrari",
+        "Nicolò Mesini",
+        "Andrea Ghezzi",
+        "Andrea Cossarizza",
+        "Pegah Masrori",
+        "Fabiola De Marchi",
+        "Christian Lunetta",
+        "Eleonora Dalla Bella",
+        "Gianni Soraru'",
+        "Andrea Calvo",
+        "Jessica Mandrioli",
+        "RAP-ALS study group"
+      ],
+      "journal": "Frontiers in pharmacology",
+      "publication_date": "2026-12-11",
+      "pmid": "43248201",
+      "doi": "10.3389/fphar.2026.1817628",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43248201/",
+      "abstract": "INTRODUCTION: Rapamycin is an immunosuppressive agent that has been shown to promote the in vitro expansion of Tregs, a subset of CD4+T cells with immunomodulatory functions whose frequency inversely correlates with the rate of disease progression in ALS. Rapamycin has been previously tested in a phase II trial on ALS patients to investigate whether it could enhance Treg expansion in vivo. The first aim of this study was to test whether rapamycin induced modifications in the metabolic parameters of ALS patients. Secondly, we interrogated whether these rapamycin-induced changes could affect Tregs and other clinical outcomes.\n\nMETHODS: During the RAP-ALS trial, 63 patients with ALS were allocated to rapamycin (n = 42, with two treatment arms receiving 1 or 2 mg/m2/day) or placebo (n = 21) (ClinicalTrials.gov registration: NCT03359538), standard laboratory parameters were measured at several time points, together with the ALS Functional Rating Scale-revised (ALSFRS-r) and forced vital capacity (FVC). Non-linear longitudinal trends were evaluated for laboratory data. Moreover, the association between the biological and clinical outcomes, namely, Tregs, ALSFRS-r and FVC, with candidate explanatory variables, including previously reported explanatory lab values and rapamycin-affected variables, was explored.\n\nRESULTS: In the rapamycin-treated patients, total and LDL cholesterol, and triglycerides rose compared to placebo, with average values at week 18 of 236.0 mg/dl, 151.7 mg/dl and 159.4 mg/dl, respectively (versus 219.6 mg/dl, 136.8 mg/dl, and 133.2 mg/dl in the placebo arm). Creatinine declined more slowly in the rapamycin arm. C-reactive protein (CRP) increased during rapamycin treatment, while hemoglobin-related parameters tended to decrease, both with reversion to baseline ranges during follow-up. ALSFRS-r and FVC declined without significant differences between the two treatment arms, with creatinine showing closer temporal associations with these clinical measures variations compared to plasma NfL values (for each 0.1 mg/dl increase in creatinine, the ALSFRS-r varied on average of +1.22 points/month, 95%CI 0.64-1.80, p < 0.001).\n\nCONCLUSION: In this brief course of rapamycin treatment, ALS patients had lowered values of haemoglobin-related parameters and raised CRP and cholesterol values. These laboratory modifications did not affect the biological and clinical outcomes of the trial, though they shed light on the multiple mechanisms of action of rapamycin.",
+      "mesh_terms": [],
+      "keywords": [
+        "ALS",
+        "Tregs",
+        "cholesterol",
+        "creatinine",
+        "rapamycin"
+      ],
+      "collected_at": "2026-12-29T07:34:31Z",
+      "first_seen_at": "2026-12-29T07:34:31Z",
+      "last_seen_at": "2026-12-29T07:34:31Z"
+    },
+    {
+      "id": "43246779",
+      "event_key": "pubmed:43246779",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "The crosstalk between peripheral innate immunity and protein misfolding: implications for neuroinflammation and neurodegeneration.",
+      "authors": [
+        "Sunda Do",
+        "Sungwon You",
+        "Chansik Oh",
+        "Eunkyeoung Kim",
+        "Seong-Wook Kim",
+        "Sangyong Jung"
+      ],
+      "journal": "Frontiers in immunology",
+      "publication_date": "2026-12-11",
+      "pmid": "43246779",
+      "doi": "10.3389/fimmu.2026.2035663",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43246779/",
+      "abstract": "Protein misfolding-driven neurodegeneration involves bidirectional interactions between the central nervous system (CNS) and peripheral innate immunity. Neurodegenerative diseases (NDDs), including Alzheimer's disease (AD), Parkinson's disease (PD), and amyotrophic lateral sclerosis (ALS), share inflammatory pathways associated with misfolded proteins but exhibit distinct peripheral immune alterations. This review examines the context-dependent roles of peripheral innate immune cells in protein clearance, neuroinflammation, and neuronal injury. Experimental studies demonstrate protective and detrimental immune functions, whereas clinical studies primarily identify associations between peripheral immune alterations and disease characteristics. These include altered amyloid-beta (Aβ) clearance and myeloid responses in AD, α-synuclein (α-syn)-associated immune activation in PD, and circulating inflammatory markers associated with disease progression in ALS. Here, we propose that peripheral innate immunity may act as a stage-dependent disease modifier. Although altered inflammatory resolution pathways have been reported in AD, whether resolution failure induces maladaptive trained immunity in peripheral innate immune cells remains unestablished in AD, PD, and ALS. Clarifying these relationships is critical for developing disease-specific biomarkers and targeted immunomodulatory strategies.",
+      "mesh_terms": [
+        "Humans",
+        "Immunity, Innate",
+        "Animals",
+        "Protein Folding",
+        "Neuroinflammatory Diseases",
+        "Neurodegenerative Diseases",
+        "Proteostasis Deficiencies"
+      ],
+      "keywords": [
+        "innate immune memory",
+        "neurodegeneration",
+        "neuroinflammation",
+        "peripheral innate immunity",
+        "protein misfolding"
+      ],
+      "collected_at": "2026-12-29T07:34:31Z",
+      "first_seen_at": "2026-12-29T07:34:31Z",
+      "last_seen_at": "2026-12-29T07:34:31Z"
     },
     {
       "id": "43170924",

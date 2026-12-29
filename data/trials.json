@@ -1,7 +1,108 @@
 {
-  "updated_at": "2026-12-28T07:14:43Z",
-  "new_keys": [],
+  "updated_at": "2026-12-29T07:34:32Z",
+  "new_keys": [
+    "clinicaltrials:NCT08013265:2026-12-28",
+    "clinicaltrials:NCT07883590:2026-12-28",
+    "clinicaltrials:NCT07862959:2026-12-28",
+    "clinicaltrials:NCT07193953:2026-12-28"
+  ],
   "items": [
+    {
+      "id": "NCT08013265",
+      "event_key": "clinicaltrials:NCT08013265:2026-12-28",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT08013265",
+      "title": "Global Observational Study of Donor Umbilical Cord Stem Cell and Exosome Therapies Evaluating Safety and Outcomes for Neurological, Neurodegenerative, Musculoskeletal, Autoimmune, Urology, Cardiac, Pulmonary, Renal, Liver, Diabetes, Autism, Fertility",
+      "sponsor": "R3 Stem Cell",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "RECRUITING",
+      "intervention": [
+        "Biological: Umbilical cord allograft procedure"
+      ],
+      "start_date": "2026-11-01",
+      "last_update_date": "2026-12-28",
+      "url": "https://clinicaltrials.gov/study/NCT08013265",
+      "collected_at": "2026-12-29T07:34:32Z",
+      "first_seen_at": "2026-12-29T07:34:32Z",
+      "last_seen_at": "2026-12-29T07:34:32Z"
+    },
+    {
+      "id": "NCT07883590",
+      "event_key": "clinicaltrials:NCT07883590:2026-12-28",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07883590",
+      "title": "A Study of LY3873862 in Participants With Sporadic or Familial Amyotrophic Lateral Sclerosis (ALS).",
+      "sponsor": "Eli Lilly and Company",
+      "phase": [
+        "PHASE1"
+      ],
+      "recruitment_status": "NOT_YET_RECRUITING",
+      "intervention": [
+        "Drug: LY3873862",
+        "Drug: CYP450 Drug Cocktail",
+        "Drug: Placebo"
+      ],
+      "start_date": "2026-12",
+      "last_update_date": "2026-12-28",
+      "url": "https://clinicaltrials.gov/study/NCT07883590",
+      "collected_at": "2026-12-29T07:34:32Z",
+      "first_seen_at": "2026-10-21T05:10:26Z",
+      "last_seen_at": "2026-12-29T07:34:32Z"
+    },
+    {
+      "id": "NCT07862959",
+      "event_key": "clinicaltrials:NCT07862959:2026-12-28",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07862959",
+      "title": "Early Access Program for ION363 (Ulefnersen) in Children, Adolescents and Adults With FUS-associated Amyotrophic Lateral Sclerosis (FUS-ALS)",
+      "sponsor": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "AVAILABLE",
+      "intervention": [
+        "Drug: ION363"
+      ],
+      "start_date": "",
+      "last_update_date": "2026-12-28",
+      "url": "https://clinicaltrials.gov/study/NCT07862959",
+      "collected_at": "2026-12-29T07:34:32Z",
+      "first_seen_at": "2026-10-08T06:31:38Z",
+      "last_seen_at": "2026-12-29T07:34:32Z"
+    },
+    {
+      "id": "NCT07193953",
+      "event_key": "clinicaltrials:NCT07193953:2026-12-28",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT07193953",
+      "title": "Intravenous Immunoglobulin (IVIG) and Blood-Brain Barrier Disruption in Amyotrophic Lateral Sclerosis (ALS)",
+      "sponsor": "Sunnybrook Health Sciences Centre",
+      "phase": [
+        "PHASE1"
+      ],
+      "recruitment_status": "ACTIVE_NOT_RECRUITING",
+      "intervention": [
+        "Device: Next Generation Dome Helmet Focused Ultrasound",
+        "Drug: Intravenous immunoglobulin (IVIG), 10% solution for infusion",
+        "Drug: Definity® Vial for (Perflutren Lipid Microsphere) Injectable Suspension"
+      ],
+      "start_date": "2025-04-15",
+      "last_update_date": "2026-12-28",
+      "url": "https://clinicaltrials.gov/study/NCT07193953",
+      "collected_at": "2026-12-29T07:34:32Z",
+      "first_seen_at": "2026-11-20T07:39:17Z",
+      "last_seen_at": "2026-12-29T07:34:32Z"
+    },
     {
       "id": "NCT07990801",
       "event_key": "clinicaltrials:NCT07990801:2026-12-22",
@@ -1287,31 +1388,6 @@
       "last_seen_at": "2026-11-22T07:18:25Z"
     },
     {
-      "id": "NCT07193953",
-      "event_key": "clinicaltrials:NCT07193953:2026-11-19",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT07193953",
-      "title": "Intravenous Immunoglobulin (IVIG) and Blood-Brain Barrier Disruption in Amyotrophic Lateral Sclerosis (ALS)",
-      "sponsor": "Sunnybrook Health Sciences Centre",
-      "phase": [
-        "PHASE1"
-      ],
-      "recruitment_status": "ACTIVE_NOT_RECRUITING",
-      "intervention": [
-        "Device: Next Generation Dome Helmet Focused Ultrasound",
-        "Drug: Intravenous immunoglobulin (IVIG), 10% solution for infusion",
-        "Drug: Definity® Vial for (Perflutren Lipid Microsphere) Injectable Suspension"
-      ],
-      "start_date": "2025-04-15",
-      "last_update_date": "2026-11-19",
-      "url": "https://clinicaltrials.gov/study/NCT07193953",
-      "collected_at": "2026-11-20T07:39:17Z",
-      "first_seen_at": "2026-11-20T07:39:17Z",
-      "last_seen_at": "2026-11-22T07:18:25Z"
-    },
-    {
       "id": "NCT06527222",
       "event_key": "clinicaltrials:NCT06527222:2026-11-18",
       "source_id": "clinicaltrials_gov",
@@ -1503,31 +1579,6 @@
       "url": "https://clinicaltrials.gov/study/NCT07934914",
       "collected_at": "2026-11-14T06:54:34Z",
       "first_seen_at": "2026-11-14T06:54:34Z",
-      "last_seen_at": "2026-11-16T07:08:01Z"
-    },
-    {
-      "id": "NCT07883590",
-      "event_key": "clinicaltrials:NCT07883590:2026-11-13",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT07883590",
-      "title": "A Study of LY3873862 in Participants With Sporadic or Familial Amyotrophic Lateral Sclerosis (ALS).",
-      "sponsor": "Eli Lilly and Company",
-      "phase": [
-        "PHASE1"
-      ],
-      "recruitment_status": "NOT_YET_RECRUITING",
-      "intervention": [
-        "Drug: LY3873862",
-        "Drug: CYP450 Drug Cocktail",
-        "Drug: Placebo"
-      ],
-      "start_date": "2026-11",
-      "last_update_date": "2026-11-13",
-      "url": "https://clinicaltrials.gov/study/NCT07883590",
-      "collected_at": "2026-11-14T06:54:34Z",
-      "first_seen_at": "2026-10-21T05:10:26Z",
       "last_seen_at": "2026-11-16T07:08:01Z"
     },
     {
@@ -2619,29 +2670,6 @@
       "collected_at": "2026-10-09T06:32:43Z",
       "first_seen_at": "2026-10-09T06:32:43Z",
       "last_seen_at": "2026-10-11T06:14:38Z"
-    },
-    {
-      "id": "NCT07862959",
-      "event_key": "clinicaltrials:NCT07862959:2026-10-07",
-      "source_id": "clinicaltrials_gov",
-      "source_name": "ClinicalTrials.gov",
-      "category": "Clinical Trials",
-      "nct_id": "NCT07862959",
-      "title": "Early Access Program for Ulefnersen in Children, Adolescents and Adults With FUS-associated Amyotrophic Lateral Sclerosis (FUS-ALS)",
-      "sponsor": "Otsuka Pharmaceutical Development & Commercialization, Inc.",
-      "phase": [
-        "NOT_APPLICABLE"
-      ],
-      "recruitment_status": "AVAILABLE",
-      "intervention": [
-        "Drug: Ulefnersen"
-      ],
-      "start_date": "",
-      "last_update_date": "2026-10-07",
-      "url": "https://clinicaltrials.gov/study/NCT07862959",
-      "collected_at": "2026-10-08T06:31:38Z",
-      "first_seen_at": "2026-10-08T06:31:38Z",
-      "last_seen_at": "2026-10-10T06:15:26Z"
     },
     {
       "id": "NCT06126315",
