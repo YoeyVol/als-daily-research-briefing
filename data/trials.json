@@ -1,12 +1,57 @@
 {
-  "updated_at": "2026-12-29T07:34:32Z",
+  "updated_at": "2026-12-30T07:02:38Z",
   "new_keys": [
-    "clinicaltrials:NCT08013265:2026-12-28",
-    "clinicaltrials:NCT07883590:2026-12-28",
-    "clinicaltrials:NCT07862959:2026-12-28",
-    "clinicaltrials:NCT07193953:2026-12-28"
+    "clinicaltrials:NCT08016918:2026-12-29",
+    "clinicaltrials:NCT08018205:2026-12-29"
   ],
   "items": [
+    {
+      "id": "NCT08018205",
+      "event_key": "clinicaltrials:NCT08018205:2026-12-29",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT08018205",
+      "title": "Repetitive Transcranial Magnetic Stimulation for Amyotrophic Lateral Sclerosis",
+      "sponsor": "Beijing Tsinghua Chang Gung Hospital",
+      "phase": [
+        "NA"
+      ],
+      "recruitment_status": "NOT_YET_RECRUITING",
+      "intervention": [
+        "Device: Transcranial Magnetic Stimulation",
+        "Device: Transcranial Magnetic Stimulation Sham"
+      ],
+      "start_date": "2027-02-01",
+      "last_update_date": "2026-12-29",
+      "url": "https://clinicaltrials.gov/study/NCT08018205",
+      "collected_at": "2026-12-30T07:02:38Z",
+      "first_seen_at": "2026-12-30T07:02:38Z",
+      "last_seen_at": "2026-12-30T07:02:38Z"
+    },
+    {
+      "id": "NCT08016918",
+      "event_key": "clinicaltrials:NCT08016918:2026-12-29",
+      "source_id": "clinicaltrials_gov",
+      "source_name": "ClinicalTrials.gov",
+      "category": "Clinical Trials",
+      "nct_id": "NCT08016918",
+      "title": "Expanded Access Protocol of NUZ-001 for People With ALS Who Are Unable to Participate in Clinical Trials.",
+      "sponsor": "Neurizon Therapeutics LLC",
+      "phase": [
+        "NOT_APPLICABLE"
+      ],
+      "recruitment_status": "TEMPORARILY_NOT_AVAILABLE",
+      "intervention": [
+        "Drug: NUZ-001"
+      ],
+      "start_date": "",
+      "last_update_date": "2026-12-29",
+      "url": "https://clinicaltrials.gov/study/NCT08016918",
+      "collected_at": "2026-12-30T07:02:38Z",
+      "first_seen_at": "2026-12-30T07:02:38Z",
+      "last_seen_at": "2026-12-30T07:02:38Z"
+    },
     {
       "id": "NCT08013265",
       "event_key": "clinicaltrials:NCT08013265:2026-12-28",
@@ -28,7 +73,7 @@
       "url": "https://clinicaltrials.gov/study/NCT08013265",
       "collected_at": "2026-12-29T07:34:32Z",
       "first_seen_at": "2026-12-29T07:34:32Z",
-      "last_seen_at": "2026-12-29T07:34:32Z"
+      "last_seen_at": "2026-12-30T07:02:38Z"
     },
     {
       "id": "NCT07883590",
@@ -53,7 +98,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07883590",
       "collected_at": "2026-12-29T07:34:32Z",
       "first_seen_at": "2026-10-21T05:10:26Z",
-      "last_seen_at": "2026-12-29T07:34:32Z"
+      "last_seen_at": "2026-12-30T07:02:38Z"
     },
     {
       "id": "NCT07862959",
@@ -76,7 +121,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07862959",
       "collected_at": "2026-12-29T07:34:32Z",
       "first_seen_at": "2026-10-08T06:31:38Z",
-      "last_seen_at": "2026-12-29T07:34:32Z"
+      "last_seen_at": "2026-12-30T07:02:38Z"
     },
     {
       "id": "NCT07193953",
@@ -101,7 +146,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07193953",
       "collected_at": "2026-12-29T07:34:32Z",
       "first_seen_at": "2026-11-20T07:39:17Z",
-      "last_seen_at": "2026-12-29T07:34:32Z"
+      "last_seen_at": "2026-12-30T07:02:38Z"
     },
     {
       "id": "NCT07990801",

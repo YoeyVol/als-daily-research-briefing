@@ -1,10 +1,14 @@
 {
-  "updated_at": "2026-12-29T07:34:32Z",
+  "updated_at": "2026-12-30T07:02:38Z",
   "new_keys": [
-    "pubmed:43250023",
-    "pubmed:43249696",
-    "pubmed:43248201",
-    "pubmed:43246779"
+    "pubmed:43254272",
+    "pubmed:43253546",
+    "pubmed:43252825",
+    "pubmed:43250917",
+    "pubmed:43250878",
+    "pubmed:43250687",
+    "pubmed:43253889",
+    "pubmed:43252780"
   ],
   "items": [
     {
@@ -50,7 +54,7 @@
       ],
       "collected_at": "2026-12-29T07:34:31Z",
       "first_seen_at": "2026-12-29T07:34:31Z",
-      "last_seen_at": "2026-12-29T07:34:31Z"
+      "last_seen_at": "2026-12-30T07:02:38Z"
     },
     {
       "id": "43242092",
@@ -177,6 +181,226 @@
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
       "last_seen_at": "2026-12-14T14:44:42Z"
+    },
+    {
+      "id": "43254272",
+      "event_key": "pubmed:43254272",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Neural commitment reveals noncoding-biased R-loop remodeling in C9orf72-associated amyotrophic lateral sclerosis.",
+      "authors": [
+        "Zsolt Ráduly",
+        "Mariam Younis",
+        "Zeina Esmandar",
+        "Dyari Qadir",
+        "Éva Nagy",
+        "Zoltán Szabó",
+        "Patrizia Bossolasco",
+        "Vincent Géli",
+        "Antonia Ratti",
+        "Lóránt Székvölgyi"
+      ],
+      "journal": "The Journal of biological chemistry",
+      "publication_date": "2026-12-29",
+      "pmid": "43254272",
+      "doi": "10.1016/j.jbc.2026.113905",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43254272/",
+      "abstract": "R-loops are three-stranded nucleic acid structures implicated in amyotrophic lateral sclerosis (ALS), but how pathogenic GGGGCC hexanucleotide repeat expansion in C9orf72 reshapes R-loop landscapes across cell states remains unclear. We profiled donor-derived induced pluripotent stem cells (iPSCs; three controls, four carriers) and neural stem cells (NSCs; two controls, four carriers), integrating genome-wide R-loop mapping, messenger RNA (mRNA) and small RNA sequencing, and Hi-C. We also profiled blood leukocytes from four expansion carriers with ALS and five healthy controls and analyzed five public DNA methylation cohorts. Carrier-control comparisons identified 31 differential R-loop peaks in iPSCs and 459 in NSCs, a 15-fold increase after neural commitment. In NSCs, 79.5% of differential R-loops mapped to pseudogenes or noncoding RNA genes. The transcriptomic response showed the opposite cell-state bias (156 differentially expressed genes in iPSCs versus 84 in NSCs), while only three neural microRNAs changed. Hi-C analysis performed in a carrier-control NSC pair showed altered A/B compartment balance, 28% fewer chromatin loops, and weaker loop-associated contacts in the carrier. Cross-layer integration revealed little spatial convergence: no gene showed both differential R-loop enrichment and expression change associated with compartment switching. Unexpectedly, the C9orf72 locus was not an R-loop hotspot in any cultured line, irrespective of repeat length, and its promoter CpG island was unmethylated across iPSC, NSC, and blood cohorts. In contrast, blood leukocytes from ALS expansion carriers showed an enhanced R-loop adjacent to the repeat. Thus, neural commitment is associated with predominantly noncoding R-loop remodeling, whereas repeat-proximal enrichment varies with cellular context.",
+      "mesh_terms": [],
+      "keywords": [
+        "ALS",
+        "C9orf72",
+        "DNA methylation",
+        "DRIP-seq",
+        "Hi-C",
+        "R-loop",
+        "RNA:DNA hybrid",
+        "amyotrophic lateral sclerosis",
+        "frontotemporal dementia",
+        "induced pluripotent stem cell",
+        "neural commitment"
+      ],
+      "collected_at": "2026-12-30T07:02:38Z",
+      "first_seen_at": "2026-12-30T07:02:38Z",
+      "last_seen_at": "2026-12-30T07:02:38Z"
+    },
+    {
+      "id": "43253546",
+      "event_key": "pubmed:43253546",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "A qualitative study exploring patient experiences and views on disease-modifying ALS therapies.",
+      "authors": [
+        "Amy Madeline Louise Clift",
+        "Liam Knox",
+        "Donna Rowen",
+        "Amina Chaouch",
+        "Anthony Hanratty",
+        "Caroline Bidder",
+        "Elizabeth MacDonald",
+        "Emma Wood",
+        "Helen Copsey",
+        "Kathryn Slevin",
+        "Lucy Fumat",
+        "Christopher McDermott",
+        "Alys Griffiths"
+      ],
+      "journal": "Neurodegenerative disease management",
+      "publication_date": "2026-12-29",
+      "pmid": "43253546",
+      "doi": "10.1080/17582024.2026.2783326",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253546/",
+      "abstract": "AIM: Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative disease with no cure. Disease-modifying drugs currently offer only modest benefits and vary in efficacy, route of administration, potential side effects, and costs. This study explores poorly understood patient perspectives to identify key treatment priorities.\n\nPATIENTS AND METHODS: The study identified people with ALS across six centers across England and Wales. Qualitative semi-structured interviews were conducted, and a reflexive thematic analysis approach was undertaken to collate codes and develop themes. Demographic data was collected and analyzed to guide theoretical sampling and increase representation.\n\nRESULTS: Seventeen people with ALS were interviewed and five main themes were identified: 1) embracing realistic expectations for treatment outcomes, 2) optimizing treatment delivery and experience, 3) pressure and absence of true choice, 4) desire for self-sufficiency or equivalent control in drug administration, and 5) consideration of benefit and risk.\n\nCONCLUSIONS: Despite the heterogeneity of ALS, participant's shared fundamental preferences centered on a drug's effectiveness, ease of integration into their lives and their maintained autonomy and navigated complex trade-offs between clinical benefit and treatment burden. Healthcare professionals and drug developers should understand and be guided by these preferences to improve shared decision making and the design of future therapies.",
+      "mesh_terms": [],
+      "keywords": [
+        "ALS",
+        "MND",
+        "drugs",
+        "medications",
+        "preferences",
+        "views"
+      ],
+      "collected_at": "2026-12-30T07:02:38Z",
+      "first_seen_at": "2026-12-30T07:02:38Z",
+      "last_seen_at": "2026-12-30T07:02:38Z"
+    },
+    {
+      "id": "43252825",
+      "event_key": "pubmed:43252825",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Deciphering the role of intrinsically disordered regions of FUS RRM in recognizing U1 snRNA.",
+      "authors": [
+        "Swarnadip Mitra",
+        "Farindra Kumar Mahto",
+        "Atanu Maity",
+        "Ranjit Prasad Bahadur"
+      ],
+      "journal": "Journal of biomolecular structure & dynamics",
+      "publication_date": "2026-12-29",
+      "pmid": "43252825",
+      "doi": "10.1080/07391102.2026.2781948",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252825/",
+      "abstract": "Fused in sarcoma (FUS) is an RNA-binding protein associated with neurodegenerative disorders such as amyotrophic lateral sclerosis and frontotemporal dementia. Along with its structured RNA recognition motif, FUS contains two intrinsically disordered regions (IDRs) that play important roles in RNA recognition. However, structural mechanism and dynamics of these IDRs in recognizing RNA remain elusive. We have used molecular dynamics simulations to investigate the structure and dynamics of the two IDRs, flanking the RRM domain of human FUS, in both Apo and U1 snRNA-bound states. Comparison of structural parameters and molecular interactions reveals that RNA binding stabilizes the IDRs and reduces their conformational flexibility by reorganizing intra-protein contacts and correlated movements. RNA binding also rearranges backbone dihedral angles of the IDRs and limits secondary structure formation. Interestingly, the two IDRs exhibit distinct modes of RNA recognition. The N-terminal IDR interacts mainly with the nucleotides located near the terminal regions of the stem-loop snRNA. On the other hand, the C-terminal IDR preferentially associates with the central double-stranded region through extensive interactions with the minor groove of the snRNA. Even within IDRs, we identify specific residues that frequently interact with the snRNA by forming persistent hydrogen bonds. Truncation of these IDRs causes substantial loss of binding affinity of FUS RRM with snRNA. Overall, our findings suggest that the flanking IDRs of FUS RRM are not merely flexible linkers, but actively participate in RNA recognition through distinct interaction mechanisms. These results provide molecular-level insights into the functional roles of IDRs in recognizing stem-loop RNA.",
+      "mesh_terms": [],
+      "keywords": [
+        "Intrinsically disordered proteins",
+        "fused in sarcoma",
+        "intrinsically disordered regions",
+        "molecular dynamic simulation",
+        "neurodegeneration",
+        "protein–RNA complex"
+      ],
+      "collected_at": "2026-12-30T07:02:38Z",
+      "first_seen_at": "2026-12-30T07:02:38Z",
+      "last_seen_at": "2026-12-30T07:02:38Z"
+    },
+    {
+      "id": "43250917",
+      "event_key": "pubmed:43250917",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Motor cortical inhibition and facilitation in amyotrophic lateral sclerosis: a threshold-tracking TMS study.",
+      "authors": [
+        "Amirul Ab Ghapar",
+        "Nathan Pavey",
+        "Yukiko Tsuji",
+        "Aicee Dawn Calma",
+        "Matthew C Kiernan",
+        "Parvathi Menon",
+        "Steve Vucic"
+      ],
+      "journal": "Neurobiology of disease",
+      "publication_date": "2026-12-28",
+      "pmid": "43250917",
+      "doi": "10.1016/j.nbd.2026.107739",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250917/",
+      "abstract": "Cortical hyperexcitability is an important pathophysiological feature of amyotrophic lateral sclerosis (ALS), but the contribution of long-latency inhibitory circuits and their relationship to short-latency inhibitory and facilitatory mechanisms remain incompletely defined. Threshold-tracking transcranial magnetic stimulation was used to assess short-interval intracortical inhibition (SICI), short-interval intracortical facilitation (SICF), long-interval intracortical inhibition (LICI), cortical silent period (CSP) duration, and motor-evoked potential (MEP) amplitude in 28 patients with ALS and 17 neuromuscular disease controls. The temporal profile of LICI differed significantly between ALS and neuromuscular disease controls (diagnosis × ISI interaction, F₅,₂₁₅ = 2.756, P = 0.020), without a significant main effect of diagnosis (F₁,₄₃ = 3.192, P = 0.081). . SICI was markedly reduced across interstimulus intervals of 1-7 ms (P < 0.001), with maximal separation at 3 ms (P < 0.001). CSP duration was shortened and SICF enhanced (both P < 0.001), while MEP/CMAP ratio was increased (P = 0.021). SICI correlated with SICF and CSP duration but not with LICI. A composite model incorporating SICI, LICI, and CSP showed excellent discriminatory performance, driven principally by SICI. Cortical hyperexcitability in ALS reflects is characterised by a non-uniform disturbance of of intracortical inhibitory and facilitatory circuits, with predominant impairment of short-latency inhibition, an altered temporal profile of long-latency inhibition and enhanced facilitation.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Cortical silent period",
+        "Gamma-aminobutyric acid",
+        "Long-interval intracortical inhibition",
+        "Short-interval intracortical inhibition",
+        "Transcranial magnetic stimulation"
+      ],
+      "collected_at": "2026-12-30T07:02:38Z",
+      "first_seen_at": "2026-12-30T07:02:38Z",
+      "last_seen_at": "2026-12-30T07:02:38Z"
+    },
+    {
+      "id": "43250878",
+      "event_key": "pubmed:43250878",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "A small-molecule fluorescent probe for imaging putative pathological stress granules in ALS models.",
+      "authors": [
+        "Ying-Chen Zhou",
+        "Yi-Fei Liu",
+        "Jian Wang",
+        "Shuo-Bin Chen",
+        "Jia-Heng Tan",
+        "Cui Zhou"
+      ],
+      "journal": "Bioorganic & medicinal chemistry letters",
+      "publication_date": "2026-12-28",
+      "pmid": "43250878",
+      "doi": "10.1016/j.bmcl.2026.130857",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250878/",
+      "abstract": "Stress granules (SGs) are dynamic RNA-protein assemblies implicated in neurodegeneration. Small-molecule probes that function in disease-related models could broaden SG imaging beyond conventional stress experiments. Here we report NATA-5, a red-emitting styryl hemicyanine that labels SGs in living and fixed HeLa cells. It stained SGs formed after treatment with sodium arsenite, thapsigargin, or sodium selenite, as well as after nutrient deprivation. We then tested NATA-5 in models expressing FUS P525L, a mutant linked to amyotrophic lateral sclerosis (ALS) that can be recruited to SGs. The probe labeled putative pathological SGs associated with FUS P525L in HeLa cells and dissected tissues from an ALS-related Drosophila model. Compared with control flies, tissues from the ALS-related model showed more prominent NATA-5 staining. RNA-binding and nuclease experiments suggested that RNA contributes to the cellular staining of NATA-5. These findings extend small-molecule SG imaging to ALS-related models and offer a new tool for studying SG changes relevant to neurodegenerative disease.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "Fluorescent probe",
+        "Hemicyanine",
+        "RNA",
+        "Stress granule"
+      ],
+      "collected_at": "2026-12-30T07:02:38Z",
+      "first_seen_at": "2026-12-30T07:02:38Z",
+      "last_seen_at": "2026-12-30T07:02:38Z"
+    },
+    {
+      "id": "43250687",
+      "event_key": "pubmed:43250687",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Brain-body interactions in Alzheimer's disease: Pathogenesis, blood biomarkers, and therapy.",
+      "authors": [
+        "Dong-Yu Fan",
+        "Shan Huang",
+        "Qiu Jiang",
+        "Xuan-Yue Wang",
+        "Weihong Song",
+        "Colin L Masters",
+        "Yan-Jiang Wang"
+      ],
+      "journal": "Neuron",
+      "publication_date": "2026-12-28",
+      "pmid": "43250687",
+      "doi": "10.1016/j.neuron.2026.12.007",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43250687/",
+      "abstract": "Alzheimer's disease (AD) unfolds within an aging body whose peripheral systems continuously communicate with the brain. We outline a brain-body perspective that extends beyond brain-centric models to recognize interactions between central and peripheral mechanisms. We propose an aging-genetics-environment (AGE) framework, in which interactions among these domains may help explain heterogeneity in AD onset and progression, positioning systemic factors as modifiers of disease trajectory rather than established initiators. We evaluate evidence linking peripheral immune, metabolic, vascular, barrier, and lymphatic pathways to neuroinflammation and amyloid-β (Aβ) and tau pathology, distinguishing clinical, longitudinal/epidemiological, biomarker-based, preclinical, and speculative support. We introduce a three-module net-balance model of blood biomarkers that incorporates central production and processing, brain-to-blood transport, and peripheral production and clearance. Finally, we discuss stage-matched therapeutic strategies that may complement brain-directed treatments and compare systemic influences across Parkinson's disease, amyotrophic lateral sclerosis, and frontotemporal dementia, highlighting both shared and disease-specific mechanisms.",
+      "mesh_terms": [],
+      "keywords": [
+        "Alzheimer’s disease",
+        "aging-genetics-environment framework",
+        "amyloid-β",
+        "blood biomarkers",
+        "multidomain intervention",
+        "peripheral clearance",
+        "systemic perspective"
+      ],
+      "collected_at": "2026-12-30T07:02:38Z",
+      "first_seen_at": "2026-12-30T07:02:38Z",
+      "last_seen_at": "2026-12-30T07:02:38Z"
     },
     {
       "id": "43243099",
@@ -654,6 +878,48 @@
       "collected_at": "2026-12-24T06:35:23Z",
       "first_seen_at": "2026-12-24T06:35:23Z",
       "last_seen_at": "2026-12-26T06:29:38Z"
+    },
+    {
+      "id": "43253889",
+      "event_key": "pubmed:43253889",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Generation of gene-corrected hiPSC lines and isogenic controls from ALS patients harboring SOD1 A5V, TARDBPM337V, and TARDBP N390D mutations.",
+      "authors": [
+        "Disheet A Shah",
+        "Weidong Xiong",
+        "Imara Meepe",
+        "Erick Galvez",
+        "Yunnyria Lopez Pina",
+        "Susan Lei",
+        "Aaron Frank",
+        "Chunyan Liu",
+        "Ruby Moran",
+        "Tatei Fonseca-Torres",
+        "Andy Perez",
+        "Cristal Gonzalez",
+        "Trevon Sistrunk",
+        "Ignacio Joaquin",
+        "Ramsinh Dodia",
+        "Richard Tran",
+        "Joseph Ignatius Irudayam",
+        "Peter Cho",
+        "Loren Ornelas",
+        "Jonathan Rodriguez",
+        "Dhruv Sareen"
+      ],
+      "journal": "Stem cell research",
+      "publication_date": "2026-12-22",
+      "pmid": "43253889",
+      "doi": "10.1016/j.scr.2026.104161",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43253889/",
+      "abstract": "Mutations in theSOD1 and TARDBP (TDP43) genes cause familial Amyotrophic Lateral Sclerosis (ALS). Mutation-corrected and mutation-retained control lines were generated from three ALS-patient-derived hiPSC lines by correcting SOD1 A5V (c.14C > T); TDP43 M337V (c.1009 A > G), and TDP43 N390D (c.1168 A > G) point mutations using CRISPR/Cas9-mediated homology-directed repair. Quality control confirmed the integrity of the hiPSC lines, which were successfully differentiated into lower motor neurons. These isogenic line pairs provide a platform for investigating ALS disease mechanisms, therapeutic drug screening, and targeted gene therapy development.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-30T07:02:38Z",
+      "first_seen_at": "2026-12-30T07:02:38Z",
+      "last_seen_at": "2026-12-30T07:02:38Z"
     },
     {
       "id": "43241661",
@@ -1550,7 +1816,7 @@
       ],
       "collected_at": "2026-12-29T07:34:31Z",
       "first_seen_at": "2026-12-29T07:34:31Z",
-      "last_seen_at": "2026-12-29T07:34:31Z"
+      "last_seen_at": "2026-12-30T07:02:38Z"
     },
     {
       "id": "43188780",
@@ -1995,7 +2261,7 @@
       ],
       "collected_at": "2026-12-29T07:34:31Z",
       "first_seen_at": "2026-12-29T07:34:31Z",
-      "last_seen_at": "2026-12-29T07:34:31Z"
+      "last_seen_at": "2026-12-30T07:02:38Z"
     },
     {
       "id": "43246779",
@@ -2036,7 +2302,7 @@
       ],
       "collected_at": "2026-12-29T07:34:31Z",
       "first_seen_at": "2026-12-29T07:34:31Z",
-      "last_seen_at": "2026-12-29T07:34:31Z"
+      "last_seen_at": "2026-12-30T07:02:38Z"
     },
     {
       "id": "43170924",
@@ -22688,6 +22954,51 @@
       "collected_at": "2026-10-05T06:04:52Z",
       "first_seen_at": "2026-10-05T06:04:52Z",
       "last_seen_at": "2026-10-07T06:20:13Z"
+    },
+    {
+      "id": "43252780",
+      "event_key": "pubmed:43252780",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Small molecules targeting ARF1 interaction with C9orf72:SMCR8:WDR41 complexes suppress its overactivation implicated in ALS/FTD.",
+      "authors": [
+        "Emma Dixon",
+        "Fereshteh Azimian",
+        "Angelina Joby Chacko",
+        "Rodney Tatum",
+        "Christi Boykin",
+        "Yan-Hua Chen",
+        "Qun Lu"
+      ],
+      "journal": "Scientific reports",
+      "publication_date": "2026-10-03",
+      "pmid": "43252780",
+      "doi": "10.1038/s41598-026-72708-3",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43252780/",
+      "abstract": "The hexanucleotide repeat expansion in C9orf72 gene is the most common genetic cause of amyotrophic lateral sclerosis (ALS)/frontotemporal dementia (FTD). The C9orf72 protein forms a complex with SMCR8 and WDR41 (CSW), which functions as a GTPase-activating protein (GAP) regulating ARF1 and RAB small GTPases. While these findings implicated ARF1-GAP dysregulation in ALS/FTD and supported ARF1 suppression as potential intervention, small molecules that modulate ARF1-CSW interactions are lacking. In this study, we demonstrated upregulation of tyrosine-phosphorylated (Tyr-782) ASAP1 (also known as AMAP1, DDEF1, or Centaurin β4), an ARF-GAP, in human motor cortex of both sporadic ALS and ALS with C9orf72 mutations. Ectopic C9orf72 expression partially mimicked the effects of a known ARF1 inhibitor brefeldin A to disperse Golgi apparatus. Computer-aided rational drug design with high-throughput in-silico screening identified MCULE-5,095,997,944 (Named as SCC944) as a ARF1-CSW modulator. SCC944 binds directly to ARF1 and reduced GTP-bound ARF1 levels upon ARF1 activation. SCC944 demonstrated brefeldin A-like ARF1-dependent alteration of organelle organization including Golgi, microtubules, and mitochondria, but also a protein trafficking pattern that is distinct from brefeldin A mechanism. These studies identified the first small molecule targeting ARF1-CSW interaction and further support ARF1 modulation as a potential therapeutic approach for ALS/FTD.",
+      "mesh_terms": [
+        "Humans",
+        "ADP-Ribosylation Factor 1",
+        "Amyotrophic Lateral Sclerosis",
+        "C9orf72 Protein",
+        "Frontotemporal Dementia",
+        "Carrier Proteins",
+        "Protein Binding",
+        "Golgi Apparatus",
+        "Autophagy-Related Proteins"
+      ],
+      "keywords": [
+        "ALS/FTD",
+        "ARF1 small GTPase",
+        "ASAP1",
+        "C9orf72:SMCR8:WDR41",
+        "Small molecules",
+        "Virtual screening"
+      ],
+      "collected_at": "2026-12-30T07:02:38Z",
+      "first_seen_at": "2026-12-30T07:02:38Z",
+      "last_seen_at": "2026-12-30T07:02:38Z"
     },
     {
       "id": "42843275",
