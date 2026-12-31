@@ -1,9 +1,6 @@
 {
-  "updated_at": "2026-12-30T07:02:38Z",
-  "new_keys": [
-    "clinicaltrials:NCT08016918:2026-12-29",
-    "clinicaltrials:NCT08018205:2026-12-29"
-  ],
+  "updated_at": "2026-12-31T07:06:11Z",
+  "new_keys": [],
   "items": [
     {
       "id": "NCT08018205",
@@ -27,7 +24,7 @@
       "url": "https://clinicaltrials.gov/study/NCT08018205",
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:11Z"
     },
     {
       "id": "NCT08016918",
@@ -50,7 +47,7 @@
       "url": "https://clinicaltrials.gov/study/NCT08016918",
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:11Z"
     },
     {
       "id": "NCT08013265",
@@ -73,7 +70,7 @@
       "url": "https://clinicaltrials.gov/study/NCT08013265",
       "collected_at": "2026-12-29T07:34:32Z",
       "first_seen_at": "2026-12-29T07:34:32Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:11Z"
     },
     {
       "id": "NCT07883590",
@@ -98,7 +95,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07883590",
       "collected_at": "2026-12-29T07:34:32Z",
       "first_seen_at": "2026-10-21T05:10:26Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:11Z"
     },
     {
       "id": "NCT07862959",
@@ -121,7 +118,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07862959",
       "collected_at": "2026-12-29T07:34:32Z",
       "first_seen_at": "2026-10-08T06:31:38Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:11Z"
     },
     {
       "id": "NCT07193953",
@@ -146,7 +143,7 @@
       "url": "https://clinicaltrials.gov/study/NCT07193953",
       "collected_at": "2026-12-29T07:34:32Z",
       "first_seen_at": "2026-11-20T07:39:17Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:11Z"
     },
     {
       "id": "NCT07990801",

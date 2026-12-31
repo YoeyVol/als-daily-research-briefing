@@ -1,14 +1,14 @@
 {
-  "updated_at": "2026-12-30T07:02:38Z",
+  "updated_at": "2026-12-31T07:06:11Z",
   "new_keys": [
-    "pubmed:43254272",
-    "pubmed:43253546",
-    "pubmed:43252825",
-    "pubmed:43250917",
-    "pubmed:43250878",
-    "pubmed:43250687",
-    "pubmed:43253889",
-    "pubmed:43252780"
+    "pubmed:43258555",
+    "pubmed:43257946",
+    "pubmed:43256690",
+    "pubmed:43257381",
+    "pubmed:43255895",
+    "pubmed:43255784",
+    "pubmed:43255316",
+    "pubmed:43256383"
   ],
   "items": [
     {
@@ -54,7 +54,7 @@
       ],
       "collected_at": "2026-12-29T07:34:31Z",
       "first_seen_at": "2026-12-29T07:34:31Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43242092",
@@ -183,6 +183,165 @@
       "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
+      "id": "43258555",
+      "event_key": "pubmed:43258555",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "A multi-tissue genomic resource for amyotrophic lateral sclerosis.",
+      "authors": [
+        "Jack Humphrey",
+        "Ali Oku",
+        "Marta Byrska-Bishop",
+        "Anna O Basile",
+        "Uday S Evani",
+        "André Corvelo",
+        "Alex Tokolyi",
+        "Kailash Bp",
+        "Aline Réal",
+        "Yebin Kim",
+        "Marielle L Bond",
+        "Wayne E Clarke",
+        "Rui Fu",
+        "Heather Geiger",
+        "Sei Chang",
+        "Tatsuhiko Naito",
+        "Beomjin Jang",
+        "Rajeeva Musunuri",
+        "Winston H Dredge",
+        "Rashid Al-Abri",
+        "Benjamin N Hoover",
+        "Dina Manaa",
+        "Jaime McClintock",
+        "Faith P Singh",
+        "Maria H Pedersen",
+        "Alexi Runnels",
+        "Nadia Propp",
+        "Samantha Fennessey",
+        "Hong-Hee Won",
+        "Michael C Zody",
+        "Giuseppe Narzisi",
+        "Nicolas Robine",
+        "Tuuli Lappalainen",
+        "Delphine Fagegaltier",
+        "Gamze Gürsoy",
+        "David A Knowles",
+        "Towfique Raj",
+        "NYGC ALS Consortium",
+        "Matthew B Harms",
+        "Hemali Phatnani"
+      ],
+      "journal": "Cell",
+      "publication_date": "2026-12-30",
+      "pmid": "43258555",
+      "doi": "10.1016/j.cell.2026.11.039",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43258555/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a progressively fatal neurodegenerative disease with substantial genetic and clinical heterogeneity that impedes therapeutic development. Large-scale multi-tissue genomic resources have transformed the study of neuropsychiatric and neurodegenerative diseases, necessitating a similar resource for ALS. Here, we present the full New York Genome Center (NYGC) ALS Consortium dataset, combining whole-genome sequencing from 4,746 donors and bulk RNA sequencing (RNA-seq) from 2,574 samples across 8 brain and spinal cord regions from 695 donors. Our variant catalog, spanning small variants, structural variants, and short tandem repeats, identified likely pathogenic mutations in 15.6% of ALS cases. Gene expression and mRNA splicing analysis revealed shared and region-specific features, highlighting microglial and T cell dysregulation in the spinal cord. Mapping the genetic regulation of expression and splicing across tissues identified associations with 6 ALS risk loci, whereas allele-specific rare variant analysis detected expression effects for C9orf72 and OPTN. All data are immediately publicly available.",
+      "mesh_terms": [],
+      "keywords": [
+        "ALS",
+        "RNA-seq",
+        "amyotrophic lateral sclerosis",
+        "transcriptomics",
+        "whole-genome sequencing"
+      ],
+      "collected_at": "2026-12-31T07:06:10Z",
+      "first_seen_at": "2026-12-31T07:06:10Z",
+      "last_seen_at": "2026-12-31T07:06:10Z"
+    },
+    {
+      "id": "43257946",
+      "event_key": "pubmed:43257946",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "ALSUntangled: #85 methylene blue.",
+      "authors": [
+        "Fatimah Alomar",
+        "Yuyao Sun",
+        "Reinaldo Roberto Yañez Arrey",
+        "Benjamin Barnes",
+        "Tulio Bertorini",
+        "Andrew Brown",
+        "Javier Mascias Cadavid",
+        "Gregory T Carter",
+        "Kara Dyckman",
+        "Eva L Feldman",
+        "Juliette Foucher",
+        "Ethan Greenstein",
+        "Benjamin Helmold",
+        "Carlayne Jackson",
+        "Sartaj Jhooty",
+        "Nan Jiang",
+        "Xiaoyan Li",
+        "Elise Malon",
+        "Christopher Mcdermott",
+        "Devon Porter",
+        "Dylan Ratner",
+        "Kim Staats",
+        "Elia Tito",
+        "Paul Wicks",
+        "Antony Winkel",
+        "Richard Bedlack"
+      ],
+      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+      "publication_date": "2026-12-30",
+      "pmid": "43257946",
+      "doi": "10.1080/21678421.2026.2784615",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257946/",
+      "abstract": "Methylene blue (MB) is a synthetic dye with reduction-oxidation (redox) properties that is primarily used to treat methemoglobinemia, a disorder characterized by impaired oxygen delivery due to abnormal hemoglobin oxidation. MB has been proposed as a potential therapeutic agent in amyotrophic lateral sclerosis (ALS) based on several neuroprotective mechanisms, including mitochondrial protection, antioxidant effects, attenuation of neuroinflammation, reduction of pathological protein aggregation, photosensitizing properties, and modulation of autophagy and ferroptosis. However, preclinical studies in ALS mouse models have failed to demonstrate consistent efficacy. In addition, there are no well-documented case series or clinical trials evaluating MB in people with ALS, leaving a critical gap in human efficacy data. Although MB is generally well tolerated and widely accessible, it has important safety considerations. It can precipitate serotonin syndrome when administered with serotonergic agents, such as selective serotonin reuptake inhibitors. MB is also contraindicated in individuals with glucose-6-phosphate dehydrogenase deficiency, a genetic disorder in which red blood cells are vulnerable to oxidative stress. Administering MB to this population can trigger severe hemolytic anemia. Given the absence of convincing efficacy data and the presence of safety concerns, ALSUntangled does not support the use of MB for slowing ALS disease progression.",
+      "mesh_terms": [],
+      "keywords": [
+        "ALS",
+        "antioxidant effect",
+        "methylene blue",
+        "mitochondrial protection",
+        "motor neuron disease",
+        "off-label treatment"
+      ],
+      "collected_at": "2026-12-31T07:06:10Z",
+      "first_seen_at": "2026-12-31T07:06:10Z",
+      "last_seen_at": "2026-12-31T07:06:10Z"
+    },
+    {
+      "id": "43256690",
+      "event_key": "pubmed:43256690",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Clinical and Biofluid Correlates of Motor Unit Number Estimation in Amyotrophic Lateral Sclerosis.",
+      "authors": [
+        "Veria Vacchiano",
+        "Andrea Mastrangelo",
+        "Vitantonio Di Stasi",
+        "Francesca Morabito",
+        "Maria Pia Giannoccaro",
+        "Giovanni Rizzo",
+        "Lucrezia Serra",
+        "Barbara Polischi",
+        "Vincenzo Donadio",
+        "Piero Parchi",
+        "Rocco Liguori"
+      ],
+      "journal": "Annals of clinical and translational neurology",
+      "publication_date": "2026-12-30",
+      "pmid": "43256690",
+      "doi": "10.1002/acn3.70620",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256690/",
+      "abstract": "MScanFit motor unit number estimation (MUNE) quantifies motor unit loss, but its relationship with biofluid biomarkers in amyotrophic lateral sclerosis (ALS) remains unexplored. Seventy-three ALS patients underwent MScanFit MUNE and quantitative electromyography (qEMG) in three muscles, along with biofluid biomarker analysis. MScanFit MUNE closely mirrored qEMG measures of denervation and reinnervation. In tibialis anterior (TA), fewer motor units were associated with higher creatine kinase and plasma p-tau levels. Both p-tau181 and p-tau217 were independently associated with motor unit loss in TA, also after excluding patients with Alzheimer's disease co-pathology. Plasma p-tau may thus reflect lower motor neuron degeneration in ALS.",
+      "mesh_terms": [],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "motor unit number estimation",
+        "neurophysiological biomarkers",
+        "plasma p‐tau181",
+        "quantitative EMG"
+      ],
+      "collected_at": "2026-12-31T07:06:10Z",
+      "first_seen_at": "2026-12-31T07:06:10Z",
+      "last_seen_at": "2026-12-31T07:06:10Z"
+    },
+    {
       "id": "43254272",
       "event_key": "pubmed:43254272",
       "source_id": "pubmed",
@@ -223,7 +382,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43253546",
@@ -264,7 +423,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43252825",
@@ -296,7 +455,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43250917",
@@ -319,7 +478,7 @@
       "pmid": "43250917",
       "doi": "10.1016/j.nbd.2026.107739",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43250917/",
-      "abstract": "Cortical hyperexcitability is an important pathophysiological feature of amyotrophic lateral sclerosis (ALS), but the contribution of long-latency inhibitory circuits and their relationship to short-latency inhibitory and facilitatory mechanisms remain incompletely defined. Threshold-tracking transcranial magnetic stimulation was used to assess short-interval intracortical inhibition (SICI), short-interval intracortical facilitation (SICF), long-interval intracortical inhibition (LICI), cortical silent period (CSP) duration, and motor-evoked potential (MEP) amplitude in 28 patients with ALS and 17 neuromuscular disease controls. The temporal profile of LICI differed significantly between ALS and neuromuscular disease controls (diagnosis × ISI interaction, F₅,₂₁₅ = 2.756, P = 0.020), without a significant main effect of diagnosis (F₁,₄₃ = 3.192, P = 0.081). . SICI was markedly reduced across interstimulus intervals of 1-7 ms (P < 0.001), with maximal separation at 3 ms (P < 0.001). CSP duration was shortened and SICF enhanced (both P < 0.001), while MEP/CMAP ratio was increased (P = 0.021). SICI correlated with SICF and CSP duration but not with LICI. A composite model incorporating SICI, LICI, and CSP showed excellent discriminatory performance, driven principally by SICI. Cortical hyperexcitability in ALS reflects is characterised by a non-uniform disturbance of of intracortical inhibitory and facilitatory circuits, with predominant impairment of short-latency inhibition, an altered temporal profile of long-latency inhibition and enhanced facilitation.",
+      "abstract": "Cortical hyperexcitability is an important pathophysiological feature of amyotrophic lateral sclerosis (ALS), but the contribution of long-latency inhibitory circuits and their relationship to short-latency inhibitory and facilitatory mechanisms remain incompletely defined. Threshold-tracking transcranial magnetic stimulation was used to assess short-interval intracortical inhibition (SICI), short-interval intracortical facilitation (SICF), long-interval intracortical inhibition (LICI), cortical silent period (CSP) duration, and motor-evoked potential (MEP) amplitude(MEP/CMAP ratio) in 28 patients with ALS and 17 neuromuscular disease controls. The temporal profile of LICI differed significantly between ALS and neuromuscular disease controls (diagnosis × ISI interaction, F₅,₂₁₅ = 2.756, P = 0.020), without a significant main effect of diagnosis (F₁,₄₃ = 3.192, P = 0.081). SICI was markedly reduced across interstimulus intervals of 1-7 ms (P < 0.001), with maximal separation at 3 ms (P < 0.001). CSP duration was shortened and SICF enhanced (both P < 0.001), while MEP/CMAP ratio was increased (P = 0.021). SICI correlated with SICF and CSP duration but not with LICI. A composite model incorporating SICI, LICI, and CSP showed excellent discriminatory performance, driven principally by SICI. Cortical hyperexcitability in ALS is characterised by a non-uniform disturbance of intracortical inhibitory and facilitatory circuits, with predominant impairment of short-latency inhibition, an altered temporal profile of long-latency inhibition and enhanced facilitation.",
       "mesh_terms": [],
       "keywords": [
         "Amyotrophic lateral sclerosis",
@@ -331,7 +490,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43250878",
@@ -364,7 +523,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43250687",
@@ -400,7 +559,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43243099",
@@ -919,7 +1078,7 @@
       "keywords": [],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43241661",
@@ -1177,6 +1336,43 @@
       "collected_at": "2026-12-21T06:04:39Z",
       "first_seen_at": "2026-12-21T06:04:39Z",
       "last_seen_at": "2026-12-23T06:25:13Z"
+    },
+    {
+      "id": "43257381",
+      "event_key": "pubmed:43257381",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Generation and Functional Characterization of TDP-43 Mutant Amyotrophic Lateral Sclerosis iPSC-Derived Neuromuscular Junction Organoids.",
+      "authors": [
+        "Wenyan Li",
+        "Mingye Wang",
+        "Wenwen Cui",
+        "Yanan Wang",
+        "Mengnan Li",
+        "Yunlong Hou"
+      ],
+      "journal": "Journal of visualized experiments : JoVE",
+      "publication_date": "2026-12-18",
+      "pmid": "43257381",
+      "doi": "10.3791/76872",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43257381/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is characterized by the degeneration of motor neurons, with TDP&#8209;43 proteinopathies being its most common subtype. Degeneration of the neuromuscular junction (NMJ) represents an early and critical event; however, models that faithfully recapitulate human NMJ pathology remain scarce. This study generated neuromuscular junction organoids (NMOs) from human induced pluripotent stem cells (iPSCs) derived from patients carrying TDP&#8209;43 mutations, and compared them to control and salidroside-treated groups, assessing contractile function, acetylcholine receptor expression, and mitochondrial alterations in glial cells. These results demonstrate that TDP&#8209;43 mutations significantly reduce NMOs contractile frequency and disrupt its rhythmic pattern, whereas salidroside dose-dependently restores contractile function, promotes recovery of acetylcholine receptor cluster density, and enhances the expression of cytochrome c oxidase subunit I in astrocytic mitochondria. Taken together, this study is the first to show that salidroside ameliorates NMJ dysfunction caused by TDP&#8209;43 mutations through multiple mechanisms, restoring contractile activity, facilitating synaptic structural reorganization, and protecting glial cell mitochondria, thereby providing a powerful tool for investigating ALS pathogenesis and for drug screening.",
+      "mesh_terms": [
+        "Humans",
+        "Neuromuscular Junction",
+        "Amyotrophic Lateral Sclerosis",
+        "Induced Pluripotent Stem Cells",
+        "Mutation",
+        "DNA-Binding Proteins",
+        "Organoids",
+        "Phenols",
+        "Glucosides"
+      ],
+      "keywords": [],
+      "collected_at": "2026-12-31T07:06:10Z",
+      "first_seen_at": "2026-12-31T07:06:10Z",
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43223098",
@@ -1619,6 +1815,78 @@
       "last_seen_at": "2026-12-19T05:37:50Z"
     },
     {
+      "id": "43255895",
+      "event_key": "pubmed:43255895",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Microglia at sensory and motor interfaces in the developing spinal cord.",
+      "authors": [
+        "Komugi Tsuruta",
+        "Yuki Hattori"
+      ],
+      "journal": "Frontiers in cell and developmental biology",
+      "publication_date": "2026-12-15",
+      "pmid": "43255895",
+      "doi": "10.3389/fcell.2026.2020801",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255895/",
+      "abstract": "Microglia colonize the spinal cord early in embryonic development and transiently accumulate at distinct sites associated with developing sensory and motor circuits. In the embryonic dorsolateral spinal cord, microglia are found near the growing central projections of dorsal root ganglion neurons. Depletion studies implicate macrophage-lineage cells in sensory neuron development, but the specific contribution of dorsolateral microglia remains unclear. After birth, microglia contribute to the refinement of primary sensory projections in the dorsal horn. At the embryonic motor interface, microglia accumulate near dying motor neurons and engulf apoptotic material, although their involvement in initiating neuronal death remains uncertain. During postnatal development, astrocyte-derived interleukin-33 promotes microglial synaptic engulfment in the ventral spinal cord, and the complement protein C1q is required for normal refinement of proprioceptive inputs onto motor neurons. This review brings together anatomical, molecular, and functional studies across species to assess where microglia accumulate at developing sensory and motor interfaces and what the available evidence reveals about their roles at these sites. The molecular states of microglia that transiently accumulate at these sites during embryonic development, and their contributions to circuit formation, remain poorly defined. We discuss how tracking microglial movements and differentiation alongside local cellular interactions could help address these gaps. We also consider how these developmental findings may inform our understanding of microglial roles after spinal cord injury and in motor neuron disease.",
+      "mesh_terms": [],
+      "keywords": [
+        "development",
+        "embryo",
+        "macrophage",
+        "microglia",
+        "motor neuron",
+        "neuron",
+        "sensory neuron",
+        "spinal cord"
+      ],
+      "collected_at": "2026-12-31T07:06:10Z",
+      "first_seen_at": "2026-12-31T07:06:10Z",
+      "last_seen_at": "2026-12-31T07:06:10Z"
+    },
+    {
+      "id": "43255784",
+      "event_key": "pubmed:43255784",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Uncovering the damage response gap between resilience and vulnerability: a new frontier from nerve injury to neurodegenerative diseases.",
+      "authors": [
+        "Sumiko Kiryu-Seo"
+      ],
+      "journal": "Frontiers in neural circuits",
+      "publication_date": "2026-12-15",
+      "pmid": "43255784",
+      "doi": "10.3389/fncir.2026.1914275",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255784/",
+      "abstract": "Mature neurons are highly susceptible to insults, whether from acute traumatic injury or chronic neurodegenerative disease. Emerging evidence suggests that, regardless of their resilience, damaged neurons share a set of convergent damage responses. Recent transcriptional and epigenetic analyses indicate that full sets of damage responses drive neurons toward a rejuvenating state to acquire resilience and regenerative ability. In the context of neurodegeneration, damaged neurons may partially or entirely lose these damage responses. Bridging this \"response gap\" at multiple levels is essential for understanding how damaged neurons acquire resilience. Because damage response mechanisms operate through continuous crosstalk with surrounding cells, in vivo studies are necessary to elucidate the underlying mechanisms. Recently developed injury-induced genetically manipulated mouse models provide a powerful tool for exploring the missing link between resilience and vulnerability. This review introduces these unique mouse lines and highlights recent advances in our understanding of proteostatic damage response mechanisms. A nerve injury model coupled with an injury-induced genetically manipulated mouse system has revealed a surprising emergency mechanism in damaged motor neurons: the injury-induced, proteasome-mediated disassembly of the axon initial segment-a specialized structure in mature neurons and a transport bottleneck at the beginning of the axon-fuels axons with a massive influx of mitochondria to sustain metabolic demand and prevent degeneration. Early in amyotrophic lateral sclerosis, pathologically damaged motor neurons with proteasome dysfunction fail to activate this response, leading to axon degeneration. Elucidating the fundamental mechanism bridging the \"response gap\" may open new windows for therapeutic interventions to restore neuronal integrity.",
+      "mesh_terms": [
+        "Animals",
+        "Neurodegenerative Diseases",
+        "Humans",
+        "Mice",
+        "Nerve Regeneration",
+        "Motor Neurons",
+        "Peripheral Nerve Injuries",
+        "Disease Models, Animal"
+      ],
+      "keywords": [
+        "ATF3",
+        "amyotrophic lateral sclerosis (ALS)",
+        "mitochondria",
+        "nerve degeneration",
+        "nerve injury",
+        "nerve regeneration",
+        "plasticity",
+        "proteostasis"
+      ],
+      "collected_at": "2026-12-31T07:06:10Z",
+      "first_seen_at": "2026-12-31T07:06:10Z",
+      "last_seen_at": "2026-12-31T07:06:10Z"
+    },
+    {
       "id": "43191359",
       "event_key": "pubmed:43191359",
       "source_id": "pubmed",
@@ -1771,6 +2039,36 @@
       "last_seen_at": "2026-12-05T08:15:39Z"
     },
     {
+      "id": "43255316",
+      "event_key": "pubmed:43255316",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "RMeDPower2: accessible design, diagnostics and power analysis for repeated-measures experiments in biology.",
+      "authors": [
+        "Julia Kaye",
+        "Steve Finkbeiner",
+        "Reuben Thomas",
+        "Min-Gyoung Shin",
+        "Naufa Amirani",
+        "Stephanie Lam",
+        "Noura Al Bistami",
+        "Krishna Raja",
+        "Edward Vertudes"
+      ],
+      "journal": "Research square",
+      "publication_date": "2026-12-14",
+      "pmid": "43255316",
+      "doi": "10.21203/rs.3.rs-11516863/v1",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43255316/",
+      "abstract": "Poor reproducibility in biomedical research often stems from underpowered experiments and inappropriate statistical tests. Many biological experiments have a multi-level or repeated-measures designs, in which multiple measurements come from the same cell line, animal or batch and are therefore not independent, yet they are routinely analyzed with t-tests or ANOVA, which assume independence and inflate false-discovery rates. We present RMeDPower2 that is built on generalized linear mixed-effects models (GLMMs). It checks model assumptions, identifies outliers, estimates statistical power for sample-size planning, and estimates and visualizes the effect of interest. Using pilot studies of iPSC-derived motor neurons (iMNs) from sporadic ALS patients and controls, we show that RMeDPower2 avoids the false positives produced by t-tests and detects reduced neurite branching in ALS iMNs. RMeDPower2 applies broadly, from single-cell RNA-seq to electrophysiology and animal behavior.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2026-12-31T07:06:10Z",
+      "first_seen_at": "2026-12-31T07:06:10Z",
+      "last_seen_at": "2026-12-31T07:06:10Z"
+    },
+    {
       "id": "43249696",
       "event_key": "pubmed:43249696",
       "source_id": "pubmed",
@@ -1816,7 +2114,7 @@
       ],
       "collected_at": "2026-12-29T07:34:31Z",
       "first_seen_at": "2026-12-29T07:34:31Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43188780",
@@ -2261,7 +2559,7 @@
       ],
       "collected_at": "2026-12-29T07:34:31Z",
       "first_seen_at": "2026-12-29T07:34:31Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43246779",
@@ -2302,7 +2600,7 @@
       ],
       "collected_at": "2026-12-29T07:34:31Z",
       "first_seen_at": "2026-12-29T07:34:31Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43170924",
@@ -4514,6 +4812,36 @@
       "collected_at": "2026-12-02T21:55:12Z",
       "first_seen_at": "2026-12-02T21:55:12Z",
       "last_seen_at": "2026-12-05T08:15:39Z"
+    },
+    {
+      "id": "43256383",
+      "event_key": "pubmed:43256383",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Clinical Term Extraction using Open-Source Small Language Models.",
+      "authors": [
+        "Noah Marchal",
+        "William E Janes",
+        "Mihail Popescu",
+        "Xing Song"
+      ],
+      "journal": "AMIA ... Annual Symposium proceedings. AMIA Symposium",
+      "publication_date": "2026-12-01",
+      "pmid": "43256383",
+      "doi": "",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43256383/",
+      "abstract": "Clinical information for amyotrophic lateral sclerosis (ALS) care documented in unstructured clinical notes limits downstream analysis without extraction into structured formats. Open-source small language models with few-shot prompting for detecting the presence of ALS-relevant clinical terms in patient documentation were evaluated without task-specific training data. The detection task targeted 17 categories spanning functional scores, respiratory measures, medications, and related clinical and non-clinical attributes. Clinical note content was normalized from JSON-encoded discharge summaries and processed with a prompt template having structured JSON outputs. We compared 26 open-source models using aggregate, label-level, and manual-validation multilabel classification metrics. Manual validation showed that a regex rule baseline had higher overall micro-F1 and lower Hamming loss than any single SLM or TF-IDF baseline, while Qwen3-4B-Instruct-2507 was the highest-performing SLM by micro-F1. Model rankings varied by metric and label category, with the TF-IDF baseline showing high recall but low precision, some SLMs showing higher precision but lower recall, and Hammer2.1-7b showing strong performance for ALSFRS-R subscore detection. These findings support targeted hybrid extraction workflows rather than replacement of existing rule-based methods.",
+      "mesh_terms": [
+        "Humans",
+        "Natural Language Processing",
+        "Amyotrophic Lateral Sclerosis",
+        "Electronic Health Records"
+      ],
+      "keywords": [],
+      "collected_at": "2026-12-31T07:06:10Z",
+      "first_seen_at": "2026-12-31T07:06:10Z",
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "43215770",
@@ -22998,7 +23326,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-30T07:02:38Z"
+      "last_seen_at": "2026-12-31T07:06:10Z"
     },
     {
       "id": "42843275",
