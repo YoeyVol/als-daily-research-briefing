@@ -1,14 +1,11 @@
 {
-  "updated_at": "2026-12-31T07:06:11Z",
+  "updated_at": "2027-01-01T07:29:25Z",
   "new_keys": [
-    "pubmed:43258555",
-    "pubmed:43257946",
-    "pubmed:43256690",
-    "pubmed:43257381",
-    "pubmed:43255895",
-    "pubmed:43255784",
-    "pubmed:43255316",
-    "pubmed:43256383"
+    "pubmed:43263144",
+    "pubmed:43262221",
+    "pubmed:43262076",
+    "pubmed:43262779",
+    "pubmed:43259734"
   ],
   "items": [
     {
@@ -183,6 +180,149 @@
       "last_seen_at": "2026-12-14T14:44:42Z"
     },
     {
+      "id": "43263144",
+      "event_key": "pubmed:43263144",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "SEC62 biomolecular condensation shapes the endoplasmic reticulum for quality control under stress and is linked to ALS.",
+      "authors": [
+        "Qiang Peng",
+        "Shan Sun",
+        "Siqian Chen",
+        "Ningning Li",
+        "Yingping Zhang",
+        "Haiyan Yi",
+        "Keying Yu",
+        "Xuli Li",
+        "Hongfeng Wang",
+        "Zheng Ying"
+      ],
+      "journal": "Developmental cell",
+      "publication_date": "2026-12-31",
+      "pmid": "43263144",
+      "doi": "10.1016/j.devcel.2026.12.005",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43263144/",
+      "abstract": "Endoplasmic reticulum (ER) quality-control systems, including ER shaping machinery, ER-associated degradation, and ER-phagy, play crucial roles in ER structure, function, dynamics, and homeostasis. Here, we show that SEC62 acts as an ER stress sensor that reshapes the ER into whorl-like structures in human cell lines under stress, thereby preventing rapid ER turnover and leading to the accumulation of ER mass. SEC62 drives ER whorl formation through low-complexity domain-mediated biomolecular condensation governed by mixed-charge interactions, whereas the microtubule network restrains excessive ER whorl formation. The accumulated ER is subsequently degraded by autophagy during stress recovery. Amyotrophic lateral sclerosis (ALS)-linked SOD1G93A interacts with SEC62 and impairs ER whorl assembly. A cell-permeable peptide that blocks this interaction restores ER whorl formation in stressed human iPSC-derived motor neurons and shows beneficial effects in ALS-linked SOD1G93A mouse model. These findings link SEC62-mediated condensation to ER membrane shaping and quality control during stress and in ALS.",
+      "mesh_terms": [],
+      "keywords": [
+        "ER shaping",
+        "ER whorl",
+        "ER-phagy",
+        "condensation",
+        "phase separation"
+      ],
+      "collected_at": "2027-01-01T07:29:24Z",
+      "first_seen_at": "2027-01-01T07:29:24Z",
+      "last_seen_at": "2027-01-01T07:29:24Z"
+    },
+    {
+      "id": "43262221",
+      "event_key": "pubmed:43262221",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Drug Development",
+      "title": "Ketamine-Assisted Psychotherapy for a Patient with Advanced Amyotrophic Lateral Sclerosis and Existential Distress: A Case Report.",
+      "authors": [
+        "Alexander Prosserman",
+        "Sheila Russek",
+        "Emma Hapke",
+        "Daniel Rosenbaum"
+      ],
+      "journal": "Journal of palliative medicine",
+      "publication_date": "2026-12-31",
+      "pmid": "43262221",
+      "doi": "10.1177/10966218261520905",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262221/",
+      "abstract": "Amyotrophic lateral sclerosis (ALS) is a progressive neurodegenerative disease characterized by worsening muscle weakness, paralysis, and eventual death. We present the case of a 38-year-old man with advanced ALS who was quadriplegic and who communicated using an eye gaze device. The patient sought relief of demoralization and depressive symptoms through psychedelic-assisted therapy, along with peace and meaning, prior to his death via Medical Assistance in Dying. The patient underwent two sessions of 75 mg (0.67 mg/kg) intramuscular ketamine, along with preparation and integration therapy sessions, in his hospital room with ongoing ventilation and continuous monitoring of his vital signs. There were no complications, and the intervention led to improvements in his psychological symptoms. To the best of our knowledge, this represents the first documented case of ketamine-assisted psychotherapy for a patient with advanced ALS, which warrants further study as part of holistic palliative care for this population.",
+      "mesh_terms": [],
+      "keywords": [
+        "amyotrophic lateral sclerosis (ALS)",
+        "case report",
+        "existential distress",
+        "ketamine",
+        "ketamine-assisted psychotherapy",
+        "medical assistance in dying (MAiD)",
+        "palliative care",
+        "psychedelic-assisted therapy (PAT)"
+      ],
+      "collected_at": "2027-01-01T07:29:24Z",
+      "first_seen_at": "2027-01-01T07:29:24Z",
+      "last_seen_at": "2027-01-01T07:29:24Z"
+    },
+    {
+      "id": "43262076",
+      "event_key": "pubmed:43262076",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "TBK1-associated ALS in a Norwegian population-based cohort.",
+      "authors": [
+        "Helle Høyer",
+        "Morten Andreas Horn",
+        "Magnus Evjensvold",
+        "Elin Dahl",
+        "Natasha Demic",
+        "Marianne Lund",
+        "Vetle Nilsen Malmberg",
+        "Camilla Novy",
+        "Åse Hagen Morsund",
+        "Cathrine Goberg Olsen",
+        "Grethe Kleveland",
+        "Trygve Holmøy"
+      ],
+      "journal": "Amyotrophic lateral sclerosis & frontotemporal degeneration",
+      "publication_date": "2026-12-31",
+      "pmid": "43262076",
+      "doi": "10.1080/21678421.2026.2784613",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262076/",
+      "abstract": "Objective: TBK1 variants, inherited in an autosomal dominant manner, are an established cause of amyotrophic lateral sclerosis (ALS) and frontotemporal dementia (FTD), with considerable clinical heterogeneity. Although TBK1 plays a central role in inflammation and rare biallelic variants have been linked to autoinflammation with arthritis and vasculitis, vascular or inflammatory CNS manifestations have not previously been reported in TBK1-associated ALS/FTD. This study aimed to characterize the clinical and genetic features of ALS patients carrying TBK1 variants in a Norwegian population-based cohort and to explore associated neuroimaging findings. Methods: Patients were recruited from the nationwide GAIN study (2019-2024). Genetic testing included exome sequencing and C9orf72 analysis. Clinical data were obtained from structured questionnaires, medical records, and assessments by treating neurologists. All available brain magnetic resonance imaging (MRI) scans were reevaluated by an experienced neuroradiologist. Results: Among 605 ALS patients, nine carried six different low-frequency TBK1 variants, of whom seven patients (1.2%) carried likely pathogenic or pathogenic variants. Clinical presentation was variable, with both bulbar and spinal onset and cognitive defects in several patients, including two with clear frontotemporal dementia features. Most patients reported a family history of ALS and/or cognitive disorders. MRI was normal or showed only mild age-related changes in most cases. One patient demonstrated progressive white matter changes and microbleeds, suggestive of vasculopathy. Conclusion: Our findings provide additional clinical and neuroimaging observations in TBK1-associated ALS. The observed neuroimaging abnormalities in one patient require confirmation in independent cohorts.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis",
+        "TBK1",
+        "clinic",
+        "neuroimaging"
+      ],
+      "collected_at": "2027-01-01T07:29:24Z",
+      "first_seen_at": "2027-01-01T07:29:24Z",
+      "last_seen_at": "2027-01-01T07:29:24Z"
+    },
+    {
+      "id": "43262779",
+      "event_key": "pubmed:43262779",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Depressive symptoms and illness-related coping in ALS: Exploratory analysis of survival by symptom severity in a two-center cohort study.",
+      "authors": [
+        "S Vogt",
+        "R Schiemann",
+        "N Domke",
+        "S Petri",
+        "K Geue",
+        "S Schreiber",
+        "S Vielhaber",
+        "F Junne"
+      ],
+      "journal": "Journal of psychosomatic research",
+      "publication_date": "2026-12-30",
+      "pmid": "43262779",
+      "doi": "10.1016/j.jpsychores.2026.113087",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43262779/",
+      "abstract": "BACKGROUND: Patients with amyotrophic lateral sclerosis (ALS) are at increased risk of experiencing depressive symptoms. Examining depressive symptoms in relation to illness-related coping and survival using disease-specific patient-reported outcomes may provide further insight into these associations.\n\nOBJECTIVES: To investigate depressive symptoms in relation to illness-related coping using disease-specific patient-reported outcomes, and to explore their association with survival, stratified by symptom severity.\n\nMETHODS: In a cross-sectional study, patients with ALS completed validated instruments assessing depressive symptoms (ALS-Depression Inventory), coping with illness (Motor Neuron Disease-Coping Scale), physical functioning (ALS-Functional Rating Scale-Extension), and health-related quality of life (ALS-Assessment Questionnaire). Correlation and multiple regression analyses identified coping strategies associated with depressive symptoms. Exploratory survival analysis included Kaplan-Meier estimates, log-rank tests, and Cox regression model comparing patients with no, mild, and clinically relevant depressive symptoms.\n\nRESULTS: Of the 125 patients with ALS, 36.6% reported mild and 26% clinically relevant depressive symptoms. Adaptive coping strategies, including independence, positive action, and acceptance, as well as the maladaptive strategy of emotional avoidance, explained 61.1% of the variance in depressive symptoms (p < .001). Kaplan-Meier analysis suggested differences in survival between patients with and without depressive symptoms. Cox regression analysis indicated associations between reduced survival and clinically relevant depressive symptoms, along with bulbar onset and age.\n\nCONCLUSION: Depressive symptoms are prevalent and associated with both adaptive and maladaptive illness-related coping strategies. Exploratory findings indicate a potential link with survival. Longitudinal studies are warranted to clarify the prognostic impact of depressive symptoms on survival.",
+      "mesh_terms": [],
+      "keywords": [
+        "Amyotrophic lateral sclerosis (ALS)",
+        "Coping strategies",
+        "Depressive symptoms",
+        "Survival"
+      ],
+      "collected_at": "2027-01-01T07:29:24Z",
+      "first_seen_at": "2027-01-01T07:29:24Z",
+      "last_seen_at": "2027-01-01T07:29:24Z"
+    },
+    {
       "id": "43258555",
       "event_key": "pubmed:43258555",
       "source_id": "pubmed",
@@ -247,7 +387,7 @@
       ],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43257946",
@@ -301,7 +441,7 @@
       ],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43256690",
@@ -339,7 +479,7 @@
       ],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43254272",
@@ -382,7 +522,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43253546",
@@ -423,7 +563,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43252825",
@@ -455,7 +595,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43250917",
@@ -490,7 +630,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43250878",
@@ -523,7 +663,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43250687",
@@ -559,7 +699,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43243099",
@@ -1078,7 +1218,7 @@
       "keywords": [],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43241661",
@@ -1372,7 +1512,7 @@
       "keywords": [],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43223098",
@@ -1844,7 +1984,7 @@
       ],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43255784",
@@ -1884,7 +2024,7 @@
       ],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43191359",
@@ -2066,7 +2206,7 @@
       "keywords": [],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43249696",
@@ -2876,6 +3016,46 @@
       "collected_at": "2026-12-11T15:36:46Z",
       "first_seen_at": "2026-12-11T15:36:46Z",
       "last_seen_at": "2026-12-13T13:45:03Z"
+    },
+    {
+      "id": "43259734",
+      "event_key": "pubmed:43259734",
+      "source_id": "pubmed",
+      "source_name": "PubMed",
+      "category": "Research",
+      "title": "Uncovering the Biology of Pre-symptomatic ALS: From Compensation to Collapse.",
+      "authors": [
+        "Christophe A C Freyre",
+        "Oleksandr Dergai",
+        "Joanne Wuu",
+        "Adrian Moliere",
+        "Michael Twarog",
+        "Wael Tadros",
+        "Zhaohui S Qin",
+        "Volkan Granit",
+        "Nathan Carberry",
+        "Yindi Li",
+        "Anne-Laure Grignon",
+        "Anne Cooley",
+        "Alexandra Orr",
+        "Kyra Johnson",
+        "Sophie Lemire",
+        "Magdalena Koziczak",
+        "Robert Baloh",
+        "Lucie Bruijn",
+        "Michael Benatar"
+      ],
+      "journal": "medRxiv : the preprint server for health sciences",
+      "publication_date": "2026-12-09",
+      "pmid": "43259734",
+      "doi": "10.64898/2026.12.08.26369462",
+      "url": "https://pubmed.ncbi.nlm.nih.gov/43259734/",
+      "abstract": "Phenoconversion to clinically manifest amyotrophic lateral sclerosis (ALS) is preceded by a stage of neuroaxonal degeneration. An understanding of other aspects of the biology of pre-symptomatic disease is, however, is just beginning to emerge. In this longitudinal SomaScan ® platform proteomic study, 517 cerebrospinal fluid (CSF) and 1,649 plasma samples from 38 phenoconverters, 70 patients with ALS, 137 pre-symptomatic pathogenic variant carriers and 163 controls were included. We identified 46 CSF and 103 plasma proteins whose levels changed prior to phenoconversion; characterized the longitudinal trajectory of these proteins; and annotated these proteins to inform the biology of pre-symptomatic disease. We also evaluated small panels of proteins for their utility in predicting phenoconversion. These results support the idea of a long compensatory stage of disease - characterized by synaptic and network remodeling, immune/inflammatory signaling, and proteostatic activity in the central nervous system, as well as a systemic shift in metabolic/endocrine, immune/inflammatory, proteostatic activity, and extracellular matrix remodeling. This stage of disease extends at least as far back as 10 years before phenoconversion. As these compensatory mechanisms fail, there is evidence of neuroaxonal loss, followed by secondary microglial activation centrally and skeletal muscle injury peripherally. Collectively, these results add to our understanding of the biology of pre-symptomatic ALS.",
+      "mesh_terms": [],
+      "keywords": [],
+      "collected_at": "2027-01-01T07:29:24Z",
+      "first_seen_at": "2027-01-01T07:29:24Z",
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43236315",
@@ -4841,7 +5021,7 @@
       "keywords": [],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "43215770",
@@ -23326,7 +23506,7 @@
       ],
       "collected_at": "2026-12-30T07:02:38Z",
       "first_seen_at": "2026-12-30T07:02:38Z",
-      "last_seen_at": "2026-12-31T07:06:10Z"
+      "last_seen_at": "2027-01-01T07:29:24Z"
     },
     {
       "id": "42843275",
