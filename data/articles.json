@@ -1,12 +1,6 @@
 {
-  "updated_at": "2027-01-01T07:29:25Z",
-  "new_keys": [
-    "pubmed:43263144",
-    "pubmed:43262221",
-    "pubmed:43262076",
-    "pubmed:43262779",
-    "pubmed:43259734"
-  ],
+  "updated_at": "2027-01-02T06:57:25Z",
+  "new_keys": [],
   "items": [
     {
       "id": "43250023",
@@ -214,7 +208,7 @@
       ],
       "collected_at": "2027-01-01T07:29:24Z",
       "first_seen_at": "2027-01-01T07:29:24Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43262221",
@@ -248,7 +242,7 @@
       ],
       "collected_at": "2027-01-01T07:29:24Z",
       "first_seen_at": "2027-01-01T07:29:24Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43262076",
@@ -286,7 +280,7 @@
       ],
       "collected_at": "2027-01-01T07:29:24Z",
       "first_seen_at": "2027-01-01T07:29:24Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43262779",
@@ -320,7 +314,7 @@
       ],
       "collected_at": "2027-01-01T07:29:24Z",
       "first_seen_at": "2027-01-01T07:29:24Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43258555",
@@ -387,7 +381,7 @@
       ],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43257946",
@@ -441,7 +435,7 @@
       ],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43256690",
@@ -479,7 +473,7 @@
       ],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43254272",
@@ -1512,7 +1506,7 @@
       "keywords": [],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43223098",
@@ -1984,7 +1978,7 @@
       ],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43255784",
@@ -2024,7 +2018,7 @@
       ],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43191359",
@@ -2206,7 +2200,7 @@
       "keywords": [],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43249696",
@@ -3050,12 +3044,17 @@
       "pmid": "43259734",
       "doi": "10.64898/2026.12.08.26369462",
       "url": "https://pubmed.ncbi.nlm.nih.gov/43259734/",
-      "abstract": "Phenoconversion to clinically manifest amyotrophic lateral sclerosis (ALS) is preceded by a stage of neuroaxonal degeneration. An understanding of other aspects of the biology of pre-symptomatic disease is, however, is just beginning to emerge. In this longitudinal SomaScan ® platform proteomic study, 517 cerebrospinal fluid (CSF) and 1,649 plasma samples from 38 phenoconverters, 70 patients with ALS, 137 pre-symptomatic pathogenic variant carriers and 163 controls were included. We identified 46 CSF and 103 plasma proteins whose levels changed prior to phenoconversion; characterized the longitudinal trajectory of these proteins; and annotated these proteins to inform the biology of pre-symptomatic disease. We also evaluated small panels of proteins for their utility in predicting phenoconversion. These results support the idea of a long compensatory stage of disease - characterized by synaptic and network remodeling, immune/inflammatory signaling, and proteostatic activity in the central nervous system, as well as a systemic shift in metabolic/endocrine, immune/inflammatory, proteostatic activity, and extracellular matrix remodeling. This stage of disease extends at least as far back as 10 years before phenoconversion. As these compensatory mechanisms fail, there is evidence of neuroaxonal loss, followed by secondary microglial activation centrally and skeletal muscle injury peripherally. Collectively, these results add to our understanding of the biology of pre-symptomatic ALS.",
+      "abstract": "Phenoconversion to clinically manifest amyotrophic lateral sclerosis (ALS) is preceded by a stage of neuroaxonal degeneration. An understanding of other aspects of the biology of pre-symptomatic disease is, however, is just beginning to emerge. In this longitudinal SomaScan® platform proteomic study, 517 cerebrospinal fluid (CSF) and 1,649 plasma samples from 38 phenoconverters, 70 patients with ALS, 137 pre-symptomatic pathogenic variant carriers and 163 controls were included. We identified 46 CSF and 103 plasma proteins whose levels changed prior to phenoconversion; characterized the longitudinal trajectory of these proteins; and annotated these proteins to inform the biology of pre-symptomatic disease. We also evaluated small panels of proteins for their utility in predicting phenoconversion. These results support the idea of a long compensatory stage of disease - characterized by synaptic and network remodeling, immune/inflammatory signaling, and proteostatic activity in the central nervous system, as well as a systemic shift in metabolic/endocrine, immune/inflammatory, proteostatic activity, and extracellular matrix remodeling. This stage of disease extends at least as far back as 10 years before phenoconversion. As these compensatory mechanisms fail, there is evidence of neuroaxonal loss, followed by secondary microglial activation centrally and skeletal muscle injury peripherally. Collectively, these results add to our understanding of the biology of pre-symptomatic ALS.",
       "mesh_terms": [],
-      "keywords": [],
+      "keywords": [
+        "amyotrophic lateral sclerosis",
+        "disease biology",
+        "longitudinal proteomics",
+        "phenoconverter"
+      ],
       "collected_at": "2027-01-01T07:29:24Z",
       "first_seen_at": "2027-01-01T07:29:24Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43236315",
@@ -5021,7 +5020,7 @@
       "keywords": [],
       "collected_at": "2026-12-31T07:06:10Z",
       "first_seen_at": "2026-12-31T07:06:10Z",
-      "last_seen_at": "2027-01-01T07:29:24Z"
+      "last_seen_at": "2027-01-02T06:57:24Z"
     },
     {
       "id": "43215770",
